@@ -21,3 +21,6 @@ LOGIN 'keyhub'/'keyhub' -> -1 URLError(TimeoutError('timed out')) (elapsed=99)
 LOGIN 'keyhub'/'123456' -> -1 URLError(TimeoutError('timed out')) (elapsed=108)
 LOGIN 'keyhub'/'keyhub123' -> -1 URLError(TimeoutError('timed out')) (elapsed=116)
 LOGIN 'admin'/'' -> -1 URLError(TimeoutError('timed out')) (elapsed=125)
+LOGIN 'test'/'test' -> -1 URLError(TimeoutError('timed out')) (elapsed=134)
+AUTH STATE: None token present: False elapsed=134
+ANON READS
