@@ -3,10 +3,14 @@ on:
   push:
     paths-ignore:
       - 'out_k0101.txt'
+permissions:
+  contents: write
 jobs:
   k:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
+        with:
+          persist-credentials: true
       - run: bash k0101_run.sh
