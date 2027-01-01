@@ -80,3 +80,7 @@ DNS g.hotkey.top -> ['205.209.110.82']
 
 
 ... timeout on /@vite/client; sleep 20s and retry once
+=== /@vite/client -> code=0 ct= len=0 sha= dt=8.08 <urlopen error timed out>
+
+
+... timeout on /@vite/env; sleep 20s and retry once
