@@ -1,15 +1,15 @@
 name: g540
 on:
-  workflow_dispatch:
+  push:
+    branches: [ g540 ]
+permissions:
+  contents: write
 jobs:
   run:
     runs-on: ubuntu-latest
-    permissions:
-      contents: write
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
-        with:
-          ref: g540
       - name: run
         run: python3 -u g540probe.py > g540_out.txt 2>&1 || true
       - name: commit
@@ -18,5 +18,4 @@ jobs:
           git config user.name "ci"
           git add g540_out.txt
           git commit -m "g540 out" || true
-          git pull --rebase || true
-          git push || true
+          for i in 1 2 3; do git pull --rebase -q || true; git push && break || sleep 3; done || true
