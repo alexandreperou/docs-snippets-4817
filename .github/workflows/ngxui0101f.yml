@@ -11,6 +11,8 @@ jobs:
         with:
           fetch-depth: 0
       - name: run
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: python3 ngxui0101f.py > ngxui0101f_out.txt 2>&1 || true
       - name: commit
         run: |
