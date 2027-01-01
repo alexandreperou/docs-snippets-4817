@@ -2,3 +2,4 @@ V4 SHARD=1/6 creds=7 ts=2027-01-01T18:36:16Z
 LOGIN 'admin'/'admin123' -> 429 {"detail":"登录失败次数过多，请 282 秒后再试"} (shard=1 elapsed=0)
 LOGIN 'root'/'12345678' -> 400 {"detail":"账号或密码错误"} (shard=1 elapsed=4)
 LOGIN 'manager'/'123456' -> 400 {"detail":"账号或密码错误"} (shard=1 elapsed=8)
+== ts 2027-01-01T18:37:02Z done
