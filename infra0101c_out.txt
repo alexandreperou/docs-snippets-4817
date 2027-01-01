@@ -1,0 +1,136 @@
+=== 1. richguyone texts (from runner)
+--- https://richguyone.com/robots.txt
+User-Agent: *
+Disallow: /internal-ops/status
+Disallow: /api/v1/vault/channels
+Disallow: /api/v1/settlements/raw-export
+Disallow: /ops-backup/portal-dump.sql
+Disallow: /openapi.json
+Disallow: /console/channels
+
+
+--- https://richguyone.com/.git/config
+[core]
+	repositoryformatversion = 0
+	filemode = true
+	bare = false
+	logallrefupdates = true
+[remote "origin"]
+	url = ssh://git@internal-git.richguyone.local:2222/core/supplier-portal-9e782ee1.git
+	fetch = +refs/heads/*:refs/remotes/origin/*
+[branch "main"]
+	remote = origin
+	merge = refs/heads/main
+
+--- https://richguyone.com/.git/HEAD
+ref: refs/heads/main
+
+--- root html head <!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/><link rel="stylesheet" href="/_next/static/css/b93391bfb69e9741.css" nonce="Y2IzZGI5ZTktYTQ1Ni00ZDc5LThjNmUtYzZhZTJkNTUxYTAz" data-precedence="next"/><link rel="stylesheet" href="/_next/static/css/e543ebd1f95a9ec6.css" nonce="Y2IzZGI5ZTktYTQ1Ni00ZDc5LThjNmUtYzZhZTJkNTUxYTAz" data-precedence="next"/><link rel="preload" as="script" fetchPriority="low" nonce="Y2IzZGI5ZTktYTQ1Ni00ZDc5LThjNmUtYzZhZTJkNTUxYTAz" href="/_next/static/chunks/webpack-b805fe056de0caad.js"/><script src="/_next/static/chunks/4bd1b696-8cd12253b448cc13.js" async="" nonce="Y2IzZGI5ZTktYTQ1Ni00ZDc5LThjNmUtYzZhZTJkNTUxYTAz"></script><script src="/_next/stat
+--- root html scripts: [' async=', ' async=', ' async=', ' async=', ' async=', ' async=', ' async=']
+--- html contains _next: True buildId: None
+=== 2. origin hunt: Host:1keys.ai / apikey.im on owner IPs
+47.88.78.218 http Host=1keys.ai -> 000 sz=0 srv= title='richguy · 供应商渠道管理' | <!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><
+47.88.78.218 https Host=1keys.ai -> 000 sz=0 srv= title='richguy · 供应商渠道管理' | <!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><
+47.88.78.218 http Host=www.1keys.ai -> 000 sz=0 srv= title='richguy · 供应商渠道管理' | <!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><
+47.88.78.218 https Host=www.1keys.ai -> 000 sz=0 srv= title='richguy · 供应商渠道管理' | <!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><
+47.88.78.218 http Host=www.apikey.im -> 000 sz=0 srv= title='richguy · 供应商渠道管理' | <!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><
+47.88.78.218 https Host=www.apikey.im -> 000 sz=0 srv= title='richguy · 供应商渠道管理' | <!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><
+47.88.78.218 http Host=apikey.im -> 000 sz=0 srv= title='richguy · 供应商渠道管理' | <!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><
+47.88.78.218 https Host=apikey.im -> 000 sz=0 srv= title='richguy · 供应商渠道管理' | <!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><
+38.145.218.130 http Host=1keys.ai -> 000 sz=0 srv= title='richguy · 供应商渠道管理' | <!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><
+38.145.218.130 https Host=1keys.ai -> 000 sz=0 srv= title='richguy · 供应商渠道管理' | <!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><
+38.145.218.130 http Host=www.1keys.ai -> 000 sz=0 srv= title='richguy · 供应商渠道管理' | <!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><
+38.145.218.130 https Host=www.1keys.ai -> 000 sz=0 srv= title='richguy · 供应商渠道管理' | <!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><
+38.145.218.130 http Host=www.apikey.im -> 000 sz=0 srv= title='richguy · 供应商渠道管理' | <!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><
+38.145.218.130 https Host=www.apikey.im -> 000 sz=0 srv= title='richguy · 供应商渠道管理' | <!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><
+38.145.218.130 http Host=apikey.im -> 000 sz=0 srv= title='richguy · 供应商渠道管理' | <!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><
+38.145.218.130 https Host=apikey.im -> 000 sz=0 srv= title='richguy · 供应商渠道管理' | <!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><
+162.35.56.10 http Host=1keys.ai -> 000 sz=0 srv= title='richguy · 供应商渠道管理' | <!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><
+162.35.56.10 https Host=1keys.ai -> 000 sz=0 srv= title='richguy · 供应商渠道管理' | <!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><
+162.35.56.10 http Host=www.1keys.ai -> 000 sz=0 srv= title='richguy · 供应商渠道管理' | <!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><
+162.35.56.10 https Host=www.1keys.ai -> 000 sz=0 srv= title='richguy · 供应商渠道管理' | <!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><
+162.35.56.10 http Host=www.apikey.im -> 000 sz=0 srv= title='richguy · 供应商渠道管理' | <!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><
+162.35.56.10 https Host=www.apikey.im -> 000 sz=0 srv= title='richguy · 供应商渠道管理' | <!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><
+162.35.56.10 http Host=apikey.im -> 000 sz=0 srv= title='richguy · 供应商渠道管理' | <!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><
+162.35.56.10 https Host=apikey.im -> 000 sz=0 srv= title='richguy · 供应商渠道管理' | <!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><
+205.209.110.82 http Host=1keys.ai -> 000 sz=0 srv= title='richguy · 供应商渠道管理' | <!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><
+205.209.110.82 https Host=1keys.ai -> 000 sz=0 srv= title='richguy · 供应商渠道管理' | <!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><
+205.209.110.82 http Host=www.1keys.ai -> 000 sz=0 srv= title='richguy · 供应商渠道管理' | <!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><
+205.209.110.82 https Host=www.1keys.ai -> 000 sz=0 srv= title='richguy · 供应商渠道管理' | <!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><
+205.209.110.82 http Host=www.apikey.im -> 000 sz=0 srv= title='richguy · 供应商渠道管理' | <!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><
+205.209.110.82 https Host=www.apikey.im -> 000 sz=0 srv= title='richguy · 供应商渠道管理' | <!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><
+205.209.110.82 http Host=apikey.im -> 000 sz=0 srv= title='richguy · 供应商渠道管理' | <!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><
+205.209.110.82 https Host=apikey.im -> 000 sz=0 srv= title='richguy · 供应商渠道管理' | <!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><
+80.244.15.2 http Host=1keys.ai -> 000 sz=0 srv= title='richguy · 供应商渠道管理' | <!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><
+80.244.15.2 https Host=1keys.ai -> 000 sz=0 srv= title='richguy · 供应商渠道管理' | <!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><
+80.244.15.2 http Host=www.1keys.ai -> 000 sz=0 srv= title='richguy · 供应商渠道管理' | <!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><
+80.244.15.2 https Host=www.1keys.ai -> 000 sz=0 srv= title='richguy · 供应商渠道管理' | <!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><
+80.244.15.2 http Host=www.apikey.im -> 000 sz=0 srv= title='richguy · 供应商渠道管理' | <!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><
+80.244.15.2 https Host=www.apikey.im -> 000 sz=0 srv= title='richguy · 供应商渠道管理' | <!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><
+80.244.15.2 http Host=apikey.im -> 000 sz=0 srv= title='richguy · 供应商渠道管理' | <!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><
+80.244.15.2 https Host=apikey.im -> 000 sz=0 srv= title='richguy · 供应商渠道管理' | <!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><
+38.145.220.252 http Host=1keys.ai -> 000 sz=0 srv= title='richguy · 供应商渠道管理' | <!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><
+38.145.220.252 https Host=1keys.ai -> 000 sz=0 srv= title='richguy · 供应商渠道管理' | <!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><
+38.145.220.252 http Host=www.1keys.ai -> 000 sz=0 srv= title='richguy · 供应商渠道管理' | <!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><
+38.145.220.252 https Host=www.1keys.ai -> 000 sz=0 srv= title='richguy · 供应商渠道管理' | <!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><
+38.145.220.252 http Host=www.apikey.im -> 000 sz=0 srv= title='richguy · 供应商渠道管理' | <!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><
+38.145.220.252 https Host=www.apikey.im -> 000 sz=0 srv= title='richguy · 供应商渠道管理' | <!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><
+38.145.220.252 http Host=apikey.im -> 000 sz=0 srv= title='richguy · 供应商渠道管理' | <!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><
+38.145.220.252 https Host=apikey.im -> 000 sz=0 srv= title='richguy · 供应商渠道管理' | <!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><
+39.96.68.228 http Host=1keys.ai -> 200 sz=1707 srv=nginx/1.24.0 (Ubuntu) title='New API' | <!doctype html> <html lang="en">   <head>     <meta charset=
+39.96.68.228 https Host=1keys.ai -> 200 sz=1707 srv=nginx/1.24.0 (Ubuntu) title='New API' | <!doctype html> <html lang="en">   <head>     <meta charset=
+39.96.68.228 http Host=www.1keys.ai -> 200 sz=1707 srv=nginx/1.24.0 (Ubuntu) title='New API' | <!doctype html> <html lang="en">   <head>     <meta charset=
+39.96.68.228 https Host=www.1keys.ai -> 200 sz=1707 srv=nginx/1.24.0 (Ubuntu) title='New API' | <!doctype html> <html lang="en">   <head>     <meta charset=
+39.96.68.228 http Host=www.apikey.im -> 200 sz=1707 srv=nginx/1.24.0 (Ubuntu) title='New API' | <!doctype html> <html lang="en">   <head>     <meta charset=
+39.96.68.228 https Host=www.apikey.im -> 200 sz=1707 srv=nginx/1.24.0 (Ubuntu) title='New API' | <!doctype html> <html lang="en">   <head>     <meta charset=
+39.96.68.228 http Host=apikey.im -> 200 sz=1707 srv=nginx/1.24.0 (Ubuntu) title='New API' | <!doctype html> <html lang="en">   <head>     <meta charset=
+39.96.68.228 https Host=apikey.im -> 200 sz=1707 srv=nginx/1.24.0 (Ubuntu) title='New API' | <!doctype html> <html lang="en">   <head>     <meta charset=
+35.209.141.132 http Host=1keys.ai -> 308 sz=0 srv=Caddy title='' | 
+35.209.141.132 https Host=1keys.ai -> 000 sz=0 srv= title='' | 
+35.209.141.132 http Host=www.1keys.ai -> 308 sz=0 srv=Caddy title='' | 
+35.209.141.132 https Host=www.1keys.ai -> 000 sz=0 srv= title='' | 
+35.209.141.132 http Host=www.apikey.im -> 308 sz=0 srv=Caddy title='' | 
+35.209.141.132 https Host=www.apikey.im -> 000 sz=0 srv= title='' | 
+35.209.141.132 http Host=apikey.im -> 308 sz=0 srv=Caddy title='' | 
+35.209.141.132 https Host=apikey.im -> 000 sz=0 srv= title='' | 
+193.112.173.152 http Host=1keys.ai -> 200 sz=615 srv=nginx/1.24.0 (Ubuntu) title='Welcome to nginx!' | <!DOCTYPE html> <html> <head> <title>Welcome to nginx!</titl
+193.112.173.152 https Host=1keys.ai -> 307 sz=6420 srv=nginx/1.24.0 (Ubuntu) title='API 供应商资源管理系统' | <!DOCTYPE html><html id="__next_error__"><head><meta charSet
+193.112.173.152 http Host=www.1keys.ai -> 200 sz=615 srv=nginx/1.24.0 (Ubuntu) title='Welcome to nginx!' | <!DOCTYPE html> <html> <head> <title>Welcome to nginx!</titl
+193.112.173.152 https Host=www.1keys.ai -> 307 sz=6420 srv=nginx/1.24.0 (Ubuntu) title='API 供应商资源管理系统' | <!DOCTYPE html><html id="__next_error__"><head><meta charSet
+193.112.173.152 http Host=www.apikey.im -> 200 sz=615 srv=nginx/1.24.0 (Ubuntu) title='Welcome to nginx!' | <!DOCTYPE html> <html> <head> <title>Welcome to nginx!</titl
+193.112.173.152 https Host=www.apikey.im -> 307 sz=6420 srv=nginx/1.24.0 (Ubuntu) title='API 供应商资源管理系统' | <!DOCTYPE html><html id="__next_error__"><head><meta charSet
+193.112.173.152 http Host=apikey.im -> 200 sz=615 srv=nginx/1.24.0 (Ubuntu) title='Welcome to nginx!' | <!DOCTYPE html> <html> <head> <title>Welcome to nginx!</titl
+193.112.173.152 https Host=apikey.im -> 307 sz=6420 srv=nginx/1.24.0 (Ubuntu) title='API 供应商资源管理系统' | <!DOCTYPE html><html id="__next_error__"><head><meta charSet
+101.33.239.89 http Host=1keys.ai -> 301 sz=169 srv=nginx/1.31.9 title='301 Moved Permanently' | <html> <head><title>301 Moved Permanently</title></head> <
+101.33.239.89 https Host=1keys.ai -> 000 sz=0 srv= title='301 Moved Permanently' | <html> <head><title>301 Moved Permanently</title></head> <
+101.33.239.89 http Host=www.1keys.ai -> 301 sz=169 srv=nginx/1.31.9 title='301 Moved Permanently' | <html> <head><title>301 Moved Permanently</title></head> <
+101.33.239.89 https Host=www.1keys.ai -> 000 sz=0 srv= title='301 Moved Permanently' | <html> <head><title>301 Moved Permanently</title></head> <
+101.33.239.89 http Host=www.apikey.im -> 301 sz=169 srv=nginx/1.31.9 title='301 Moved Permanently' | <html> <head><title>301 Moved Permanently</title></head> <
+101.33.239.89 https Host=www.apikey.im -> 000 sz=0 srv= title='301 Moved Permanently' | <html> <head><title>301 Moved Permanently</title></head> <
+101.33.239.89 http Host=apikey.im -> 301 sz=169 srv=nginx/1.31.9 title='301 Moved Permanently' | <html> <head><title>301 Moved Permanently</title></head> <
+101.33.239.89 https Host=apikey.im -> 000 sz=0 srv= title='301 Moved Permanently' | <html> <head><title>301 Moved Permanently</title></head> <
+43.198.49.37 http Host=1keys.ai -> 308 sz=0 srv=Caddy title='' | 
+43.198.49.37 https Host=1keys.ai -> 000 sz=0 srv= title='' | 
+43.198.49.37 http Host=www.1keys.ai -> 308 sz=0 srv=Caddy title='' | 
+43.198.49.37 https Host=www.1keys.ai -> 000 sz=0 srv= title='' | 
+43.198.49.37 http Host=www.apikey.im -> 308 sz=0 srv=Caddy title='' | 
+43.198.49.37 https Host=www.apikey.im -> 000 sz=0 srv= title='' | 
+43.198.49.37 http Host=apikey.im -> 308 sz=0 srv=Caddy title='' | 
+43.198.49.37 https Host=apikey.im -> 000 sz=0 srv= title='' | 
+43.166.144.181 http Host=1keys.ai -> 301 sz=169 srv=nginx/1.31.0 title='301 Moved Permanently' | <html> <head><title>301 Moved Permanently</title></head> <
+43.166.144.181 https Host=1keys.ai -> 200 sz=1168 srv=nginx/1.31.0 title='FledgeAI' | <!doctype html> <html lang="en">   <head>     <meta charset=
+43.166.144.181 http Host=www.1keys.ai -> 301 sz=169 srv=nginx/1.31.0 title='301 Moved Permanently' | <html> <head><title>301 Moved Permanently</title></head> <
+43.166.144.181 https Host=www.1keys.ai -> 200 sz=1168 srv=nginx/1.31.0 title='FledgeAI' | <!doctype html> <html lang="en">   <head>     <meta charset=
+43.166.144.181 http Host=www.apikey.im -> 301 sz=169 srv=nginx/1.31.0 title='301 Moved Permanently' | <html> <head><title>301 Moved Permanently</title></head> <
+43.166.144.181 https Host=www.apikey.im -> 200 sz=1168 srv=nginx/1.31.0 title='FledgeAI' | <!doctype html> <html lang="en">   <head>     <meta charset=
+43.166.144.181 http Host=apikey.im -> 301 sz=169 srv=nginx/1.31.0 title='301 Moved Permanently' | <html> <head><title>301 Moved Permanently</title></head> <
+43.166.144.181 https Host=apikey.im -> 200 sz=1168 srv=nginx/1.31.0 title='FledgeAI' | <!doctype html> <html lang="en">   <head>     <meta charset=
+=== 3. extra ports/services on candidate ips
+38.145.218.130 9000 http: ['CODE:200 SIZE:4875'] <!DOCTYPE html> <html lang="en">  <head>   <meta charset="UTF-8" />   <link href="./favicon.ico" rel
+38.145.220.252 25 http: ['CODE:000 SIZE:0'] <!DOCTYPE html> <html lang="en">  <head>   <meta charset="UTF-8" />   <link href="./favicon.ico" rel
+39.96.68.228 8780 http: ['Server: nginx/1.24.0 (Ubuntu)', 'CODE:301 SIZE:178'] <html> <head><title>301 Moved Permanently</title></head> <body> <center><h1>301 Moved Permanently
+101.33.239.89 8000 http: ['Server: nginx/1.31.9', 'CODE:400 SIZE:255'] <html> <head><title>400 The plain HTTP request was sent to HTTPS port</title></head> <body> <cent
+smtp 38.145.220.252:25 -> Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    import socket;s=socket.create_connection(('38.145.220.252',25),5);s.settimeout(4);print(s.recv(200))
+                    ~
