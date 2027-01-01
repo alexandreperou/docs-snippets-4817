@@ -29,9 +29,5 @@ KW token 8
 KW /api/ 1
     const x=window.setTimeout(()=>g.abort(),1e4);try{const j=await fetch(`/api/version?t=${Date.now()}`,{cache:"no-store",signal:g.signal});if(!j.ok)return;const v=await j.json(),S=v&&typeof v=="object"&&
 gm index 403 5868
-CDX 200 561 [["urlkey","timestamp","original","mimetype","statuscode","digest","length"],
-["com,harmonysteep,gm)/","20261212034717","https://gm.harmonysteep.com/","text/html","403","MOYTJIFB5M4ACQX6WSYGKYUTQVFK2SZW","4493"],
-["com,harmonysteep,gm)/api/version","20261216163159","https://gm.harmonysteep.com/api/version","text/html","403","KUH4AV757D7S2SBZR24KZA4C4X2KI6JP","4517"],
-["com,harmonysteep,gm)/assets/index-dogqc0vt.js","20261216163144","https://gm.harmonysteep.com/assets/index-DOgqC0VT.js","text/javascript","200","ROYAA6NML3WU2ML2PKMNNZ2VSBGFRGWF","187414"]]
-
+CDX 0 44 TimeoutError('The read operation timed out')
 DONE
