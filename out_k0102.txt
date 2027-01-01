@@ -2,3 +2,5 @@ K0102 ORACLE START ts=2027-01-01T19:28:18Z
 RUNNER_IP 20.169.68.244
 TURNSTILE_CONFIG 200 {"enabled":true,"site_key":"0x4AAAAAAHK9qYR0do3aw5Db","scopes":["super_admin","employee"],"action":"login"}
 LOGIN admin/oracle-probe-1 -> 400 {"detail":"该账号已开启真人验证，请完成真人验证后登录"}
+LOGIN zz_nonexist_91827/wrongpw -> 400 {"detail":"账号或密码错误"}
+LOGIN lisi/123456 -> 400 {"detail":"账号或密码错误"} (t=25)
