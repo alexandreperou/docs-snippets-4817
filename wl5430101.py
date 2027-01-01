@@ -47,7 +47,7 @@ def create(fields, fname='../../probe543.png'):
          'verifyMethod': 'password_history', 'category': 'other', 'priority': 'normal',
          'guestAccountRef': '', 'guestHistoricalPassword': '', 'guestAgentRef': '',
          'guestContact': '', 'relatedTaskName': '', 'relatedChannelRef': '',
-         'title': 'probe', 'body': 'probe'}
+         'title': 'probe', 'body': 'probe body long enough text 12345'}
     d.update(fields)
     body = b''.join(part(k, v) for k, v in d.items())
     if fname is not None:
@@ -61,10 +61,8 @@ def create(fields, fname='../../probe543.png'):
     return st, b[:800].decode('utf-8', 'replace'), q
 
 attempts = [
-    ('A contact-only', {'guestContact': 'probe@example.com'}),
-    ('B contact+admin/admin', {'guestContact': 'probe@example.com', 'guestAccountRef': 'admin', 'guestHistoricalPassword': 'admin'}),
-    ('C contact+test/test', {'guestContact': 'probe@example.com', 'guestAccountRef': 'test', 'guestHistoricalPassword': 'test'}),
-    ('D contact, verifyMethod empty', {'guestContact': 'probe@example.com', 'verifyMethod': ''}),
+    ('E contact+admin/admin+body', {'guestContact': 'probe@example.com', 'guestAccountRef': 'admin', 'guestHistoricalPassword': 'admin'}),
+    ('F contact+test/test+body', {'guestContact': 'probe@example.com', 'guestAccountRef': 'test', 'guestHistoricalPassword': 'test'}),
 ]
 for name, f in attempts:
     r = create(f)
