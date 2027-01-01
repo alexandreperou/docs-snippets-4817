@@ -9,3 +9,4 @@ LOGIN 'admin'/'admin123' -> 400 {"detail":"该账号已开启真人验证，请�
 LOGIN 'admin'/'password' -> 400 {"detail":"该账号已开启真人验证，请完成真人验证后登录"} (elapsed=4)
 LOGIN 'admin'/'admin888' -> -1 URLError(TimeoutError('timed out')) (elapsed=13)
 LOGIN 'admin'/'12345678' -> -1 URLError(TimeoutError('timed out')) (elapsed=21)
+LOGIN 'admin'/'Admin@123' -> -1 URLError(TimeoutError('timed out')) (elapsed=30)
