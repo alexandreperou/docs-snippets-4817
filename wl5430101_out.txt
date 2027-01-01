@@ -1,5 +1,3 @@
-ATTEMPT A contact-only 400 {"error":"必须填写平台登录用户名及曾经使用过的历史密码（或当前密码）才可提交工单"} Q=26 + 18 = ?
-ATTEMPT B contact+admin/admin 400 {"error":"请详细描述情况（至少 8 个字，建议说明被改密账号、代理及经过）"} Q=25 - 6 = ?
-ATTEMPT C contact+test/test 400 {"error":"请详细描述情况（至少 8 个字，建议说明被改密账号、代理及经过）"} Q=12 - 4 = ?
-ATTEMPT D contact, verifyMethod empty 400 {"error":"必须填写平台登录用户名及曾经使用过的历史密码（或当前密码）才可提交工单"} Q=25 + 18 = ?
+ATTEMPT E contact+admin/admin+body 429 {"error":"提交速度过快，请确认信息后再提交"} Q=13 - 9 = ?
+ATTEMPT F contact+test/test+body 429 {"error":"提交速度过快，请确认信息后再提交"} Q=10 - 9 = ?
 DONE
