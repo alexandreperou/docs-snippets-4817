@@ -1,10 +1,8 @@
-SQLI245726 R4 START 2027-01-01 23:54:43
-[base] 401 0.29s :: '{"detail":"Invalid username or password"}'
-[quote] 401 0.21s :: '{"detail":"Invalid username or password"}'
-[dq] 401 0.12s :: '{"detail":"Invalid username or password"}'
-[pg_sleep] 401 0.13s :: '{"detail":"Invalid username or password"}'
-[mysql_sleep] 401 0.12s :: '{"detail":"Invalid username or password"}'
-[pw_sleep] 401 0.13s :: '{"detail":"Invalid username or password"}'
-[comment] 401 0.13s :: '{"detail":"Invalid username or password"}'
-[or_true] 401 0.13s :: '{"detail":"Invalid username or password"}'
-SQLI245726 DONE 2027-01-01 23:56:07
+SQLI245726 R5 START 2027-01-01 23:57:22
+[session_nocookie] 404 0.77s :: '<!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/><link rel="stylesheet" href="/_next/static/css/b93391bfb69e9741.css" data-precedence="next"/><link rel="preload" as="script" fetchPriority="low" href="/_next/static/chunks/webpack'
+[reg_empty] 404 0.75s :: '<!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/><link rel="stylesheet" href="/_next/static/css/b93391bfb69e9741.css" data-precedence="next"/><link rel="preload" as="script" fetchPriority="low" href="/_next/static/chunks/webpack'
+[reg_u] 404 0.72s :: '<!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/><link rel="stylesheet" href="/_next/static/css/b93391bfb69e9741.css" data-precedence="next"/><link rel="preload" as="script" fetchPriority="low" href="/_next/static/chunks/webpack'
+[reg_up] 404 0.77s :: '<!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/><link rel="stylesheet" href="/_next/static/css/b93391bfb69e9741.css" data-precedence="next"/><link rel="preload" as="script" fetchPriority="low" href="/_next/static/chunks/webpack'
+[reg_upe] 404 0.73s :: '<!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/><link rel="stylesheet" href="/_next/static/css/b93391bfb69e9741.css" data-precedence="next"/><link rel="preload" as="script" fetchPriority="low" href="/_next/static/chunks/webpack'
+[login_get] 404 0.75s :: '<!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/><link rel="stylesheet" href="/_next/static/css/b93391bfb69e9741.css" data-precedence="next"/><link rel="preload" as="script" fetchPriority="low" href="/_next/static/chunks/webpack'
+SQLI245726 DONE 2027-01-01 23:57:31
