@@ -33,3 +33,6 @@ import{n as $,x as I,z as q,aP as S,o as E,c as R,a as g,a9 as w,aa as b,a4 as V
 @@ settings-api-keys-anon :: GET /api/settings/api-keys -> 401 (elapsed=43)
 {"detail":"未登录"}
 @@ END settings-api-keys-anon
+@@ openapi-root :: GET /openapi/v1 -> -1 (elapsed=57)
+URLError(TimeoutError('timed out'))
+@@ END openapi-root
