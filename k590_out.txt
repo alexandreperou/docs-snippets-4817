@@ -1,41 +1,35 @@
-K590 START 2027-01-01 22:09:13
-[0] GET /api/turnstile-config -> 200 (0.3s) {"enabled":true,"site_key":"0x4AAAAAAHK_YMJD5It-MwD_","require_all_scopes":false,"action":"login"} 
-[0] GET /api/session -> 401 (0.3s) {"error":"请先登录","login_required":true} 
-[L0] POST /api/login u=admin -> 400 (0.2s) {"error":"该账号已开启真人验证，请完成真人验证后登录"} 
-[L1] POST /api/login u=zzz_nouser_9x -> 401 (0.3s) {"error":"账号或密码错误"} 
-[L2] POST /api/login u=supplier -> 401 (0.3s) {"error":"账号或密码错误"} 
-[L3] POST /api/login u=hotkey -> 401 (0.3s) {"error":"账号或密码错误"} 
-[L4] POST /api/login u=owner -> 401 (0.3s) {"error":"账号或密码错误"} 
-[L5] POST /api/login u=admin1 -> 429 (0.3s) {"error":"登录失败次数过多，请稍后再试"} 
-[L6] POST /api/login u=vendor -> 429 (0.3s) {"error":"登录失败次数过多，请稍后再试"} 
-[L8] POST /api/login {} -> 429 (0.3s) <html> <head><title>429 Too Many Requests</title></head> <body> <center><h1>429 Too Many Requests</h1></center> <hr><center>nginx</center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable MSIE and Ch
-[L9] POST /api/login notoken -> 429 (0.3s) <html> <head><title>429 Too Many Requests</title></head> <body> <center><h1>429 Too Many Requests</h1></center> <hr><center>nginx</center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable MSIE and Ch
-[E0] GET /api/accounts -> 401 (0.3s) {"error":"请先登录","login_required":true} 
-[E1] GET /api/imports -> 401 (0.3s) {"error":"请先登录","login_required":true} 
-[E2] GET /api/imports/1 -> 401 (0.2s) {"error":"请先登录","login_required":true} 
-[E3] GET /api/accounts/1 -> 401 (0.3s) {"error":"请先登录","login_required":true} 
-[E4] GET /api/accounts/1001 -> 401 (0.2s) {"error":"请先登录","login_required":true} 
-[E5] GET /api/accounts?owner=1&page=1&page_size=1 -> 401 (0.2s) {"error":"请先登录","login_required":true} 
-[E6] GET /api/accounts?owner=0 -> 401 (0.2s) {"error":"请先登录","login_required":true} 
-[E7] GET /api/accounts?member=1 -> 401 (0.2s) {"error":"请先登录","login_required":true} 
-[E8] GET /api/reports/member-usage/1/keys -> 401 (0.2s) {"error":"请先登录","login_required":true} 
-[E9] GET /api/accounts/import-tokens -> 401 (0.2s) {"error":"请先登录","login_required":true} 
-[E10] GET /api/accounts/owner-options -> 401 (0.2s) {"error":"请先登录","login_required":true} 
-[E11] GET /api/api-tokens -> 401 (0.2s) {"error":"请先登录","login_required":true} 
-[E12] GET /api/service-account-key -> 401 (0.3s) {"error":"请先登录","login_required":true} 
-[E13] GET /api/dashboard -> 401 (0.2s) {"error":"请先登录","login_required":true} 
-[E14] GET /api/usage/summary -> 401 (0.2s) {"error":"请先登录","login_required":true} 
-[V0] GET /api/me [vks bogus] -> 401 (0.3s) {"error":"访问令牌无效"} 
-[V1] GET /api/accounts [vks bogus] -> 401 (0.2s) {"error":"访问令牌无效"} 
-[V2] GET /api/imports [vks bogus] -> 401 (0.2s) {"error":"访问令牌无效"} 
-[V3] GET /api/api-tokens [vks bogus] -> 401 (0.3s) {"error":"访问令牌无效"} 
-[W0] POST /api/accounts/import-tokens [vks bogus owner_id=1] -> 401 (0.2s) {"error":"访问令牌无效"} 
-[W1] POST /api/accounts/import-tokens [anon owner_id=1] -> 401 (0.2s) {"error":"请先登录","login_required":true} 
-[K0] GET /api/user/vendors/as/credentials @1keys -> 401 (0.2s) {"detail":"未登录或凭据已过期"}
-[K1] GET /api/user/vendors/as/credentials?user_id=1 @1keys -> 401 (0.1s) {"detail":"未登录或凭据已过期"}
-[K2] GET /api/supplier/accounts @1keys -> 401 (0.1s) {"detail":"未登录或凭据已过期"}
-[K3] GET /api/supplier/vendor-credentials?user_id=1 @1keys -> 401 (0.1s) {"detail":"未登录或凭据已过期"}
-[K4] GET /api/supplier/subusers @1keys -> 401 (0.2s) {"detail":"未登录或凭据已过期"}
-[K5] GET /api/accounts @1keys -> 404 (0.1s) 404 page not found
-[K6] GET /api/imports @1keys -> 404 (0.1s) 404 page not found
-K590 DONE 2027-01-01 22:09:46
+K590R2 START 2027-01-01 22:12:54
+[WH0] POST /api/webhooks/bgg/settlement {} -> 403 (0.2s) <html> <head><title>403 Forbidden</title></head> <body> <center><h1>403 Forbidden</h1></center> <hr><center>nginx</center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-
+[WH1] POST /api/webhooks/bgg/settlement {"id": 1} -> 403 (0.2s) <html> <head><title>403 Forbidden</title></head> <body> <center><h1>403 Forbidden</h1></center> <hr><center>nginx</center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-
+[WH2] POST /api/webhooks/bgg/settlement {"settlement_id": 1} -> 403 (0.2s) <html> <head><title>403 Forbidden</title></head> <body> <center><h1>403 Forbidden</h1></center> <hr><center>nginx</center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-
+[WH3] POST /api/webhooks/bgg/settlement {"account_id": 1, "status": "paid"} -> 403 (0.2s) <html> <head><title>403 Forbidden</title></head> <body> <center><h1>403 Forbidden</h1></center> <hr><center>nginx</center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-
+[WH4] POST /api/webhooks/bgg/settlement {"event": "settlement", "data": {"id": 1}} -> 403 (0.2s) <html> <head><title>403 Forbidden</title></head> <body> <center><h1>403 Forbidden</h1></center> <hr><center>nginx</center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-
+[WH5] POST /api/webhooks/bgg/settlement "notjson" -> 403 (0.2s) <html> <head><title>403 Forbidden</title></head> <body> <center><h1>403 Forbidden</h1></center> <hr><center>nginx</center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-
+[WHg] GET /api/webhooks/bgg/settlement -> 403 (0.2s) <html> <head><title>403 Forbidden</title></head> <body> <center><h1>403 Forbidden</h1></center> <hr><center>nginx</center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-
+[GE0] POST /api/auth/google/exchange {} -> 401 (0.2s) {"error":"请先登录","login_required":true} 
+[GE1] POST /api/auth/google/exchange {"code": "abc"} -> 401 (0.2s) {"error":"请先登录","login_required":true} 
+[GE2] POST /api/auth/google/exchange {"code": "abc", "state": "x"} -> 401 (0.2s) {"error":"请先登录","login_required":true} 
+[GE3] POST /api/auth/google/exchange {"id_token": "x"} -> 401 (0.2s) {"error":"请先登录","login_required":true} 
+[GEu] GET /api/auth/google/url -> 401 (0.2s) {"error":"请先登录","login_required":true} 
+[GEc] GET /api/auth/google/config -> 401 (0.2s) {"error":"请先登录","login_required":true} 
+[UK0] POST /api/upload-key -> 401 (0.2s) {"error":"请先登录","login_required":true} 
+[UK1] POST /api/upload-key -> 401 (0.2s) {"error":"请先登录","login_required":true} 
+[UK2] GET /api/upload-key -> 401 (0.2s) {"error":"请先登录","login_required":true} 
+[UK3] POST /api/gemini-test -> 401 (0.2s) {"error":"请先登录","login_required":true} 
+[UK4] GET /api/gemini-test -> 401 (0.2s) {"error":"请先登录","login_required":true} 
+[UK5] GET /api/upload-settings -> 401 (0.2s) {"error":"请先登录","login_required":true} 
+[UK6] POST /api/upload-settings -> 401 (0.2s) {"error":"请先登录","login_required":true} 
+[UK7] GET /api/pending-uploads -> 401 (0.2s) {"error":"请先登录","login_required":true} 
+[UK8] POST /api/pending-uploads -> 401 (0.2s) {"error":"请先登录","login_required":true} 
+[UK9] GET /api/announcements -> 401 (0.2s) {"error":"请先登录","login_required":true} 
+[K0] POST /api/user/oauth/onboard -> 401 (0.2s) {"detail":"未登录或凭据已过期"}
+[K1] POST /api/user/oauth/onboard -> 401 (0.1s) {"detail":"未登录或凭据已过期"}
+[K2] GET /api/user/vendors/credentials/1 -> 404 (0.1s) 404 page not found
+[K3] PUT /api/user/vendors/credentials/1/notes -> 401 (0.1s) {"detail":"未登录或凭据已过期"}
+[K4] POST /api/user/accounts/1/check-billing?mode=vt -> 401 (0.1s) {"detail":"未登录或凭据已过期"}
+[K5] GET /api/user/oauth/url?mode=vt -> 401 (0.1s) {"detail":"未登录或凭据已过期"}
+[K6] POST /api/auth/direct -> 401 (0.1s) {"detail":"直登码无效或已失效"}
+[K7] POST /api/auth/direct -> 401 (0.1s) {"detail":"直登码无效或已失效"}
+[K8] GET /api/auth/me -> 401 (0.1s) {"detail":"未登录或凭据已过期"}
+[K9] GET /api/supplier/subusers/1 -> 404 (0.1s) 404 page not found
+K590R2 DONE 2027-01-01 22:13:17
