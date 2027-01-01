@@ -14,16 +14,18 @@ jobs:
       - uses: actions/checkout@v4
       - name: run
         run: |
+          git config user.email "ci@users.noreply.github.com"
+          git config user.name "ci"
           python3 -u vite245539b.py > vite245539_out.txt 2>&1 &
           PID=$!
           for i in $(seq 1 45); do
             kill -0 $PID 2>/dev/null || break
             sleep 15
             git add -A vite245539_out.txt vite245539_*.txt 2>/dev/null || true
-            git commit -q -m "wip" >/dev/null || true
-            git push -q origin HEAD:vite245539 || true
+            git commit -q -m "wip" >/dev/null 2>&1 || true
+            git push -q origin HEAD:vite245539 >/dev/null 2>&1 || true
           done
           wait $PID || true
-          git add -A vite245539_out.txt vite245539_*.txt || true
-          git commit -q -m "out" >/dev/null || true
+          git add -A vite245539_out.txt vite245539_*.txt 2>/dev/null || true
+          git commit -q -m "out" >/dev/null 2>&1 || true
           for i in 1 2 3; do git push origin HEAD:vite245539 && break || sleep 3; done || true
