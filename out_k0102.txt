@@ -2,3 +2,7 @@ K0102 ORACLE2 START ts=2027-01-01T19:40:57Z pairs=4
 RUNNER_IP 3.42.157.140
 LOGIN purchaser/123456 -> 400 {"detail":"账号或密码错误"} (t=0)
 LOGIN settlement/123456 -> 400 {"detail":"账号或密码错误"} (t=9)
+LOGIN lead/123456 -> 400 {"detail":"账号或密码错误"} (t=17)
+LOGIN supplier_member/123456 -> 400 {"detail":"账号或密码错误"} (t=25)
+DONE_ORACLE2 elapsed=25
+== ts 2027-01-01T19:41:22Z done
