@@ -43,3 +43,7 @@ ANON stations-capabilities /api/stations/capabilities -> -1 URLError(TimeoutErro
 ANON watched-customers /api/watched-customers -> -1 URLError(TimeoutError('timed out'))
 ANON settings-proxy-groups /api/settings/proxy-groups -> -1 URLError(TimeoutError('timed out'))
 ANON openapi-root /openapi/v1 -> -1 URLError(TimeoutError('timed out'))
+ANON key-types-openapi /openapi/v1/key-types -> -1 URLError(TimeoutError('timed out'))
+ANON suppliers-openapi /openapi/v1/suppliers -> -1 URLError(TimeoutError('timed out'))
+DONE elapsed=309
+== ts 2027-01-01T18:27:40Z done
