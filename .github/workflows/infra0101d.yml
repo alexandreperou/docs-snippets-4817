@@ -1,0 +1,18 @@
+name: infra0101d
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  infra0101d:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: run
+        run: |
+          timeout 900 python3 infra0101d.py > infra0101d_out.txt 2>&1
+          git config user.email ci@example.com
+          git config user.name ci
+          git add infra0101d_out.txt
+          git commit -m infra0101d_out || true
+          git push || true
