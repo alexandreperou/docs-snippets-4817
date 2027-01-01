@@ -1,0 +1,24 @@
+POST /api/login pp1                                      -> 400 len=34 | {"error":"该账号已开启真人验证，请完成真人验证后登录"} 
+POST /api/login pp2                                      -> 400 len=34 | {"error":"该账号已开启真人验证，请完成真人验证后登录"} 
+POST /api/login pp3                                      -> 401 len=20 | {"error":"账号或密码错误"} 
+POST /api/login pp4                                      -> 400 len=33 | {"error":"invalid JSON request"} 
+POST /api/login pp5                                      -> 400 len=34 | {"error":"该账号已开启真人验证，请完成真人验证后登录"} 
+GET /api/turnstile-config?x={{7*7}}                      -> 200 len=99 | {"enabled":true,"site_key":"0x4AAAAAAHK_YMJD5It-MwD_","require_all_scopes":false,"action":"login"} 
+   has49= False hasP= False
+GET /api/health?x={{7*7}}                                -> 200 len=16 | {"status":"ok"} 
+   has49= False hasP= False
+GET /api/announcement/latest?x={{7*7}}                   -> 200 len=7499 | {"announcement":{"id":4,"title":"【重要通知】「访问令牌」功能已上线，请自动化脚本尽快切换（登录功能即将安全加固）","content":"各位供应商及合作伙伴：\n系统现已正式上线「访问令牌（vks_）」功能。近期我们将对网页登录功能进行安全加固升级，届时依赖模拟网页登录（账号密码 / Cookie）的自动化脚本和外部工具可能会被拦截或失效。\n为避免影响您的批量导号、状态查询与跑量统计，请尽快完成切换：\n创建令牌：登录后台后，点击左侧菜单「访问令牌」，新建并复制您的 vks_ 
+   has49= False hasP= False
+GET /api/announcement/latest?lang={{7*7}}                -> 200 len=7499 | {"announcement":{"id":4,"title":"【重要通知】「访问令牌」功能已上线，请自动化脚本尽快切换（登录功能即将安全加固）","content":"各位供应商及合作伙伴：\n系统现已正式上线「访问令牌（vks_）」功能。近期我们将对网页登录功能进行安全加固升级，届时依赖模拟网页登录（账号密码 / Cookie）的自动化脚本和外部工具可能会被拦截或失效。\n为避免影响您的批量导号、状态查询与跑量统计，请尽快完成切换：\n创建令牌：登录后台后，点击左侧菜单「访问令牌」，新建并复制您的 vks_ 
+   has49= False hasP= False
+GET /api/announcement/latest?callback={{7*7}}            -> 200 len=7499 | {"announcement":{"id":4,"title":"【重要通知】「访问令牌」功能已上线，请自动化脚本尽快切换（登录功能即将安全加固）","content":"各位供应商及合作伙伴：\n系统现已正式上线「访问令牌（vks_）」功能。近期我们将对网页登录功能进行安全加固升级，届时依赖模拟网页登录（账号密码 / Cookie）的自动化脚本和外部工具可能会被拦截或失效。\n为避免影响您的批量导号、状态查询与跑量统计，请尽快完成切换：\n创建令牌：登录后台后，点击左侧菜单「访问令牌」，新建并复制您的 vks_ 
+   has49= False hasP= False
+POST bgg settlement plain                                -> 403 len=548 | <html> <head><title>403 Forbidden</title></head> <body> <center><h1>403 Forbidden</h1></center> <hr><center>nginx</center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable MSIE and Chrome frien
+POST bgg settlement xff127                               -> 403 len=548 | <html> <head><title>403 Forbidden</title></head> <body> <center><h1>403 Forbidden</h1></center> <hr><center>nginx</center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable MSIE and Chrome frien
+POST bgg settlement xreal127                             -> 403 len=548 | <html> <head><title>403 Forbidden</title></head> <body> <center><h1>403 Forbidden</h1></center> <hr><center>nginx</center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable MSIE and Chrome frien
+POST bgg settlement xff127+xreal                         -> 403 len=548 | <html> <head><title>403 Forbidden</title></head> <body> <center><h1>403 Forbidden</h1></center> <hr><center>nginx</center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable MSIE and Chrome frien
+POST import Bearer vks_aaaaaaaa                          -> 401 len=19 | {"error":"访问令牌无效"} 
+POST import Bearer vks_aaaaaaaa                          -> 401 len=19 | {"error":"访问令牌无效"} 
+POST import Bearer vks_11111111                          -> 401 len=19 | {"error":"访问令牌无效"} 
+POST /api/login form                                     -> 415 len=36 | {"error":"请求必须使用 application/json"} 
+DONE 10.6s
