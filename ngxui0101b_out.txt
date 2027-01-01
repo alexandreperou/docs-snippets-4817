@@ -1,0 +1,77 @@
+index len 4875 title: Nginx UI
+META <meta charset="UTF-8" />
+META <meta content="width=device-width,initial-scale=1.0,user-scalable=0" name="viewport">
+META <meta name="theme-color" content="#ffffff">
+META <meta name="apple-mobile-web-app-capable" content="yes">
+META <meta name="apple-mobile-web-app-status-bar-style" content="default">
+META <meta name="apple-mobile-web-app-title" content="Nginx UI">
+META <meta name="mobile-web-app-capable" content="yes">
+META <meta name="msapplication-TileColor" content="#ffffff">
+META <meta name="msapplication-config" content="./browserconfig.xml">
+manifest 200 {
+  "name": "Nginx UI",
+  "short_name": "Nginx UI",
+  "description": "Yet another Nginx Web UI",
+  "theme_color": "#ffffff",
+  "background_color": "#ffffff",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "scope": "/",
+  "start_url": "/",
+  "lang": "en",
+  "categories": ["productivity", "utilities"],
+  "icons": [
+    {
+      "src": "/favicon.ico",
+      "sizes": "any",
+      "type": "image/x-icon",
+      "purpose": "any"
+    },
+    {
+      "src": "/favicon-32x32.png",
+      "s
+html js count 46
+chunks discovered in entry: 0
+total js files 46 bytes 2626927
+PATH-LITERALS: 7
+/api | /api/analytic | /api/analytic/nodes | /api/events | /api/upstream/availability_ws | /icp_settings | /login
+CTX[debug]: ntainer)??null}),D(()=>e.getContainer,()=>{o.value=dn(e.getContainer)??null});let[s,c]=Kt(g(()=>!(!a.value||o.value)),e.debug);Ut(c);let l=g(()=>o.value??s);ln(g(()=>!!(e.autoLock&&e.open&&W()&&(l.value===s||l.value===document.body)))),en(g(()=>!!e.open),(...t)=>{e.onEsc?.(...t)}
+CTX[debug]: :!1,default:void 0},autoLock:{type:Boolean,required:!1,default:void 0},onEsc:{type:Function,required:!1,default:void 0},debug:{type:String,required:!1,default:void 0}},{autoDestroy:!0,getContainer:void 0}),name:`Portal`,inheritAttrs:!1});s(),x();var pn=t((e,{slots:t})=>{let[r,i,a
+CTX[debug]: {})}function k1(e,t){return t.map(e=>e.split(`.`)).reduce((e,t)=>D1(e,t),e)}function A1(e,{storage:t,serializer:n,key:r,debug:i,pick:a,omit:o,beforeHydrate:s,afterHydrate:c},l,u=!0){try{u&&s?.(l);let i=t.getItem(r);if(i){let t=n.deserialize(i),r=a?O1(t,a):t,s=o?k1(r,o):r;e.$patch
+CTX[debug]: (s)}u&&c?.(l)}catch(e){i&&console.error(`[pinia-plugin-persistedstate]`,e)}}function j1(e,{storage:t,serializer:n,key:r,debug:i,pick:a,omit:o}){try{let i=a?O1(e,a):e,s=o?k1(i,o):i,c=n.serialize(s);t.setItem(r,c)}catch(e){i&&console.error(`[pinia-plugin-persistedstate]`,e)}}functi
+CTX[debug]: ached:!0})})}function P1(e={}){return function(t){N1(t,n=>{let r=M1(n.key,t.store.$id);return{key:(e.key?e.key:e=>e)(r),debug:n.debug??e.debug??!1,serializer:n.serializer??e.serializer??{serialize:e=>JSON.stringify(e),deserialize:e=>JSON.parse(e)},storage:n.storage??e.storage??wi
+CTX[debug]: })})}function P1(e={}){return function(t){N1(t,n=>{let r=M1(n.key,t.store.$id);return{key:(e.key?e.key:e=>e)(r),debug:n.debug??e.debug??!1,serializer:n.serializer??e.serializer??{serialize:e=>JSON.stringify(e),deserialize:e=>JSON.parse(e)},storage:n.storage??e.storage??window.loc
+### term decrypt hits 3
+    this.n=this.p.multiply(this.q),this.d=i.modInverse(c),this.dmp1=this.d.mod(o),this.dmq1=this.d.mod(s),this.coeff=this.q.modInverse(this.p);break}}},e.prototype.decrypt=function(e){var t=D8(e,16),n=this.doPrivate(t);return n==null?null:m5(n,this.n.bitLength()+7>>3)},e.prototype.generateAsync=function(e,t,n){var r=new K8,i=e>>1;this.e=parseInt(t,16);var a=new 
+    og&&console.error(`A key was not set.`)},e.prototype.setPrivateKey=function(e){this.setKey(e)},e.prototype.setPublicKey=function(e){this.setKey(e)},e.prototype.decrypt=function(e){try{return this.getKey().decrypt(r8(e))}catch{return!1}},e.prototype.encrypt=function(e){try{return n8(this.getKey().encrypt(e))}catch{return!1}},e.prototype.encryptOAEP=function(e
+    ototype.setPrivateKey=function(e){this.setKey(e)},e.prototype.setPublicKey=function(e){this.setKey(e)},e.prototype.decrypt=function(e){try{return this.getKey().decrypt(r8(e))}catch{return!1}},e.prototype.encrypt=function(e){try{return n8(this.getKey().encrypt(e))}catch{return!1}},e.prototype.encryptOAEP=function(e){try{return n8(this.getKey().encrypt(e,f5))}
+### term encrypt hits 12
+    &(s=p[1].csz)),je(n,s,c,r,p),n.l=m}return r}function je(e,t,n,r,i){e.l+=2;var s=e.read_shift(2),c=e.read_shift(2),l=a(e);if(s&8257)throw Error(`Unsupported ZIP encryption`);for(var u=e.read_shift(4),d=e.read_shift(4),f=e.read_shift(4),p=e.read_shift(2),m=e.read_shift(2),h=``,g=0;g<p;++g)h+=String.fromCharCode(e[e.l++]);if(m){var _=o(e.slice(e.l,e.l+m));(_[21
+    ession}):e.generate(n);if(typeof Deno<`u`&&typeof i==`string`){if(t.type==`binary`||t.type==`base64`)return i;i=new Uint8Array(vj(i))}return t.password&&typeof encrypt_agile<`u`?SW(encrypt_agile(i,t.password),t):t.type===`file`?zM(t.file,i):t.type==`string`?jN(i):i}function EW(e,t){var n=t||{};return SW(UH(e,n),n)}function DW(e,t,n){n||=``;var r=n+e;switch(t
+    );if(typeof Deno<`u`&&typeof i==`string`){if(t.type==`binary`||t.type==`base64`)return i;i=new Uint8Array(vj(i))}return t.password&&typeof encrypt_agile<`u`?SW(encrypt_agile(i,t.password),t):t.type===`file`?zM(t.file,i):t.type==`string`?jN(i):i}function EW(e,t){var n=t||{};return SW(UH(e,n),n)}function DW(e,t,n){n||=``;var r=n+e;switch(t.type){case`base64`:r
+    e.setPublic=function(e,t){e!=null&&t!=null&&e.length>0&&t.length>0?(this.n=D8(e,16),this.e=parseInt(t,16)):console.error(`Invalid RSA public key`)},e.prototype.encrypt=function(e,t){t===void 0&&(t=l5);var n=this.n.bitLength()+7>>3,r=t(e,n);if(r==null)return null;var i=this.doPublic(r);if(i==null)return null;for(var a=i.toString(16),o=a.length,s=0;s<n*2-o;s++
+    y(e)},e.prototype.setPublicKey=function(e){this.setKey(e)},e.prototype.decrypt=function(e){try{return this.getKey().decrypt(r8(e))}catch{return!1}},e.prototype.encrypt=function(e){try{return n8(this.getKey().encrypt(e))}catch{return!1}},e.prototype.encryptOAEP=function(e){try{return n8(this.getKey().encrypt(e,f5))}catch{return!1}},e.prototype.sign=function(e
+### term publicKey hits 9
+    ect.defineProperty(this,"code",{enumerable:!0,configurable:!0,writable:!0,value:void 0}),this.name=r??n.name,this.code=t}};function j5({error:e,options:t}){let{publicKey:n}=t;if(!n)throw Error(`options was missing required publicKey property`);if(e.name===`AbortError`){if(t.signal instanceof AbortSignal)return new A5({message:`Registration ceremony was sent 
+    ritable:!0,value:void 0}),this.name=r??n.name,this.code=t}};function j5({error:e,options:t}){let{publicKey:n}=t;if(!n)throw Error(`options was missing required publicKey property`);if(e.name===`AbortError`){if(t.signal instanceof AbortSignal)return new A5({message:`Registration ceremony was sent an abort signal`,code:`ERROR_CEREMONY_ABORTED`,cause:e})}else i
+    let r={...t,challenge:T5(t.challenge),user:{...t.user,id:T5(t.user.id)},excludeCredentials:t.excludeCredentials?.map(O5)},i={};n&&(i.mediation=`conditional`),i.publicKey=r,i.signal=M5.createNewAbortSignal();let a;try{a=await navigator.credentials.create(i)}catch(e){throw j5({error:e,options:i})}if(!a)throw Error(`Registration was not completed`);let{id:o,raw
+    (e){I5(`getAuthenticatorData()`,e)}return{id:o,rawId:w5(s),response:{attestationObject:w5(c.attestationObject),clientDataJSON:w5(c.clientDataJSON),transports:u,publicKeyAlgorithm:d,publicKey:f,authenticatorData:p},type:l,clientExtensionResults:a.getClientExtensionResults(),authenticatorAttachment:P5(a.authenticatorAttachment)}}function I5(e,t){console.warn(`
+    torData()`,e)}return{id:o,rawId:w5(s),response:{attestationObject:w5(c.attestationObject),clientDataJSON:w5(c.clientDataJSON),transports:u,publicKeyAlgorithm:d,publicKey:f,authenticatorData:p},type:l,clientExtensionResults:a.getClientExtensionResults(),authenticatorAttachment:P5(a.authenticatorAttachment)}}function I5(e,t){console.warn(`The browser extension
+### term public_key hits 4
+    sArray(r?.params)?r.params.map(String):void 0}}var{setRequestInterceptor:xie,setResponseInterceptor:Sie}=xi(),Cie=vie();async function wie(e){let t=await L6(),{public_key:n}=await await Ri.post(`/crypto/public_key`,{timestamp:(0,Eh.default)().unix(),fingerprint:t}),r=new S5;return r.setPublicKey(n),JSON.stringify({encrypted_params:r.encrypt(JSON.stringify(e)
+     0}}var{setRequestInterceptor:xie,setResponseInterceptor:Sie}=xi(),Cie=vie();async function wie(e){let t=await L6(),{public_key:n}=await await Ri.post(`/crypto/public_key`,{timestamp:(0,Eh.default)().unix(),fingerprint:t}),r=new S5;return r.setPublicKey(n),JSON.stringify({encrypted_params:r.encrypt(JSON.stringify(e))})}async function Tie(e){let t=await L6(),
+    nix(),fingerprint:t}),r=new S5;return r.setPublicKey(n),JSON.stringify({encrypted_params:r.encrypt(JSON.stringify(e))})}async function Tie(e){let t=await L6(),{public_key:n}=await await Ri.post(`/crypto/public_key`,{timestamp:(0,Eh.default)().unix(),fingerprint:t}),r={},i=new FormData;for(let[t,n]of e.entries())typeof n!=`string`&&(n instanceof File||n insta
+    PublicKey(n),JSON.stringify({encrypted_params:r.encrypt(JSON.stringify(e))})}async function Tie(e){let t=await L6(),{public_key:n}=await await Ri.post(`/crypto/public_key`,{timestamp:(0,Eh.default)().unix(),fingerprint:t}),r={},i=new FormData;for(let[t,n]of e.entries())typeof n!=`string`&&(n instanceof File||n instanceof Blob)?i.append(t,n):r[t]=n;let a=new 
+### term BEGIN PUBLIC KEY hits 1
+     PRIVATE KEY----- `;return e+=t.wordwrap(this.getPrivateBaseKeyB64())+` `,e+=`-----END RSA PRIVATE KEY-----`,e},t.prototype.getPublicKey=function(){var e=`-----BEGIN PUBLIC KEY----- `;return e+=t.wordwrap(this.getPublicBaseKeyB64())+` `,e+=`-----END PUBLIC KEY-----`,e},t.hasPublicKeyProperty=function(e){return e||={},e.hasOwnProperty(`n`)&&e.hasOwnProperty(`
+### term RSA hits 8
+    nction s5(e,t){var n=(e&65535)+(t&65535);return(e>>16)+(t>>16)+(n>>16)<<16|n&65535}function c5(e,t){if(t<e.length+22)return console.error(`Message too long for RSA`),null;for(var n=t-e.length-6,r=``,i=0;i<n;i+=2)r+=`ff`;return D8(`0001`+r+`00`+e,16)}function l5(e,t){if(t<e.length+11)return console.error(`Message too long for RSA`),null;for(var n=[],r=e.lengt
+    ull;for(var n=t-e.length-6,r=``,i=0;i<n;i+=2)r+=`ff`;return D8(`0001`+r+`00`+e,16)}function l5(e,t){if(t<e.length+11)return console.error(`Message too long for RSA`),null;for(var n=[],r=e.length-1;r>=0&&t>0;){var i=e.charCodeAt(r--);i<128?n[--t]=i:i>127&&i<2048?(n[--t]=i&63|128,n[--t]=i>>6|192):(n[--t]=i&63|128,n[--t]=i>>6&63|128,n[--t]=i>>12|224)}n[--t]=0;f
+    i&4278190080)>>24,(i&16711680)>>16,(i&65280)>>8,i&255]))),i+=1;return r}var d5=32;function f5(e,t){var n=d5,r=q8;if(e.length+2*n+2>t)throw`Message too long for RSA`;for(var i=``,a=0;a<t-e.length-2*n-2;a+=1)i+=`\0`;var o=r(``)+i+``+e,s=Array(n);new K8().nextBytes(s);var c=u5(s,o.length,r),l=[];for(a=0;a<o.length;a+=1)l[a]=o.charCodeAt(a)^c.charCodeAt(a);var 
+    ply(this.q).add(n)},e.prototype.setPublic=function(e,t){e!=null&&t!=null&&e.length>0&&t.length>0?(this.n=D8(e,16),this.e=parseInt(t,16)):console.error(`Invalid RSA public key`)},e.prototype.encrypt=function(e,t){t===void 0&&(t=l5);var n=this.n.bitLength()+7>>3,r=t(e,n);if(r==null)return null;var i=this.doPublic(r);if(i==null)return null;for(var a=i.toString(
+    ,e.prototype.setPrivate=function(e,t,n){e!=null&&t!=null&&e.length>0&&t.length>0?(this.n=D8(e,16),this.e=parseInt(t,16),this.d=D8(n,16)):console.error(`Invalid RSA private key`)},e.prototype.setPrivateEx=function(e,t,n,r,i,a,o,s){e!=null&&t!=null&&e.length>0&&t.length>0?(this.n=D8(e,16),this.e=parseInt(t,16),this.d=D8(n,16),this.p=D8(r,16),this.q=D8(i,16),th
+### term JSEncrypt hits 0
+### term AES hits 0
+VER nginx[-_ ]?ui[^"\'`]{0,20}?([0-9]+\.[0-9]+\.[0-9]+) []
+VER "version":"([0-9.]+)" []
+VER version[\'"]?\s*[:=]\s*[\'"]([0-9]+\.[0-9]+\.[0-9]+) []
