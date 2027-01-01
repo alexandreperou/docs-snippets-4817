@@ -1,0 +1,5 @@
+V4 SHARD=0/6 creds=7 ts=2027-01-01T18:35:54Z
+@@ turnstile-config :: GET /api/auth/turnstile-config -> 200 (elapsed=0)
+{"enabled":true,"site_key":"0x4AAAAAAHK9qYR0do3aw5Db","scopes":["super_admin","employee"],"action":"login"}
+LOGIN 'admin'/'admin' -> 400 {"detail":"该账号已开启真人验证，请完成真人验证后登录"} (shard=0 elapsed=4)
+LOGIN 'root'/'admin' -> 400 {"detail":"账号或密码错误"} (shard=0 elapsed=8)
