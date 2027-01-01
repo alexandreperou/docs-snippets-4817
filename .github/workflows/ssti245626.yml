@@ -1,0 +1,25 @@
+name: ssti245626
+on:
+  push:
+    branches: [ ssti245626 ]
+    paths-ignore:
+      - 'pe_out_245626.txt'
+permissions:
+  contents: write
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: run
+        run: |
+          python3 probe_ssti245626.py > pe_out_245626.txt 2>&1 || true
+          wc -c pe_out_245626.txt
+      - name: commit
+        run: |
+          git config user.email "ci@users.noreply.github.com"
+          git config user.name "ci"
+          git add pe_out_245626.txt anti_root.html a_root.html ast0_root.html 2>/dev/null || git add pe_out_245626.txt
+          git commit -m "out" || true
+          for i in 1 2 3; do git push origin HEAD:ssti245626 && break || sleep 3; done || true
