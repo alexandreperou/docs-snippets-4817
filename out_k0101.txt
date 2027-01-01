@@ -38,3 +38,5 @@ ANON settings-usage-sync-alert /api/settings/usage-sync-alert -> -1 URLError(Tim
 ANON customers /api/customers -> -1 URLError(TimeoutError('timed out'))
 ANON auto-ops-overview /api/auto-ops/overview -> -1 URLError(TimeoutError('timed out'))
 ANON auto-ops-rules /api/auto-ops/rules -> -1 URLError(TimeoutError('timed out'))
+ANON supplier-applications-pending-count /api/supplier-applications/pending-count -> -1 URLError(TimeoutError('timed out'))
+ANON stations-capabilities /api/stations/capabilities -> -1 URLError(TimeoutError('timed out'))
