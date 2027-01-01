@@ -1,33 +1,20 @@
-JS: 200 1762650 text/javascript; charset=utf-8 1734477
-CANDPATHS 23 ['/agent/reset-key', '/api/status', '/app/logs', '/auth/change-password', '/auth/login', '/auth/me', '/cf/config', '/cf/nodes/alias', '/etc/letsencrypt/live/mux.la/privkey.pem', '/fail2ban/config', '/godaddy/config', '/ipv6-proxy', '/ipv6proxy/export', '/ipv6proxy/overview', '/login', '/nodes', '/opt/muxla/{name}/logs', '/registry/config', '/registry/sync-login', '/var/log/nginx/error.log', '/var/log/nginx/f2b_custom.log', '/var/log/nginx/f2b_ops_login.log', '/var/log/nginx/security.json.log']
-AXIOSCALLS ['/agent/enroll-command', '/agent/reset-key', '/auth/change-password', '/auth/login', '/auth/me', '/certificates', '/certificates/${Ke.id}', '/certificates/${Y.id}/sync', '/certificates/${be.id}', '/certificates/${be.id}/issue?async=true', '/certificates/${se.id}', '/cf/analytics?zone_id=${encodeURIComponent(Je)}${Se?', '/cf/autoprotect', '/cf/autoprotect/restore', '/cf/config', '/cf/events', '/cf/lbs/${Q.id}?zone_id=${t}', '/cf/lbs/${ge.id}?zone_id=${b}', '/cf/lbs/${h.id}?zone_id=${t}', '/cf/lbs?zone_id=${t}', '/cf/live', '/cf/monitors', '/cf/monitors/${Q.id}', '/cf/monitors/${z.id}', '/cf/nodes/${encodeURIComponent(ge)}', '/cf/nodes/alias', '/cf/pools', '/cf/pools/${Q.id}', '/cf/pools/${ge.pool_id}/origins', '/cf/pools/${ge}/weight-by-memory', '/cf/pools/${w.id}', '/cf/snapshot?${Ne.toString()}', '/cf/whitelist/${M}?zone_id=${r}', '/cf/whitelist?zone_id=${r}', '/containers', '/containers/${k.id}/action', '/containers/${k.id}/logs', '/containers/${k.id}/upstream', '/dashboard/overview', '/dns-providers', '/dns-providers/${Ke.id}', '/fail2ban/config', '/fail2ban/nodes/${Ie.id}/import', '/fail2ban/nodes/${Ie.id}/install', '/fail2ban/nodes/${Ie.id}/preview', '/fail2ban/nodes/${Ie.id}/sync', '/fail2ban/nodes/${Ie}/ban', '/fail2ban/nodes/${Ie}/status', '/fail2ban/nodes/${Ie}/unban', '/fail2ban/rules', '/fail2ban/rules/${Ie.id}', '/fail2ban/rules/${Z.id}/test', '/fail2ban/rules/${k.id}', '/godaddy/check', '/godaddy/config', '/godaddy/domains', '/godaddy/domains/${Le}/records', '/godaddy/domains/${ce}/records', '/godaddy/domains/${encodeURIComponent(te)}/records', '/ipv6proxy/export', '/ipv6proxy/nodes/${K.node_id}/deploy', '/ipv6proxy/nodes/${Pe.node_id}/service', '/ipv6proxy/nodes/${Pe}/status', '/ipv6proxy/overview', '/nginx/nodes/${U.id}/security-baseline', '/nginx/nodes/${be}/security-baseline', '/nginx/sites', '/nginx/sites/${O.id}', '/nginx/sites/${be.id}/apply', '/nginx/sites/${be.id}/preview', '/nginx/sites/${be.id}/revisions', '/nginx/sites/${be}', '/nginx/sites/${nn.id}/apply', '/nginx/sites/batch-from-lines', '/nginx/sites/render-preview', '/nodes', '/nodes/${H.id}/recommend-port', '/nodes/${Oe.id}/probe', '/nodes/${Oe.id}/scan-containers', '/nodes/${Oe}', '/nodes/${Q.id}/docker-login', '/nodes/${be}/install-acme', '/nodes/${p.id}', '/nodes/${z.id}/adopt-batch', '/nodes/${z.id}/adopt-container', '/registry/check', '/registry/config', '/registry/repositories', '/registry/sync-login', '/registry/tag-detail', '/registry/tags', '/rollouts', '/rollouts/${ee}/cancel', '/rollouts/${ee}/run-now', '/rollouts/${s.id}', '/rollouts/${s.id}/schedule', '/rollouts/preview', '/service-lines', '/service-lines/${W}', '/service-lines/${p.id}', '/service-lines/batch', 'authorization', 'batch_from_lines', 'content-type', 'deploy', 'hover', 'image', 'index', 'scan_node_id', 'service_line_id', 'set-cookie', 'target_image', 'task_id']
-LS: create:oue}=Ir,pc="muxla_ops_token",ut=Ir.create({baseURL:"/api",timeout:18e4});ut.interceptors.request.use(e=>{const t=localStorage.getItem(pc);return t&&(e.headers.Authorization=`Bearer ${t}`),e});ut.interceptors.response.use(e=>e,e=>{var
-LS: }),children:"重试加载"})}):this.props.children}}const nce=()=>{const[e,t]=o.useState(null),[n,r]=o.useState(()=>{try{return localStorage.getItem(XE)==="1"}catch{return!1}}),[a,i]=o.useState(!1),[l,s]=o.useState(!1),[d]=he.useForm(),f=co(),p=bi(
-LS: pp(),g=v=>{r(v);try{localStorage.setItem(XE,v?"1":"0")}catch{}};o.useEffect(()=>{ut.get("/auth/me").then(v=>{var S;t(v.data.user),(S=v.data.user)!=null&&S.must_c
-LS: orage.removeItem(pc),p("/login")},b=async v=>{s(!0);try{const{data:S}=await ut.post("/auth/change-password",v);S.token&&localStorage.setItem(pc,S.token),t(S.user),i(!1),d.resetFields(),h.success("管理员密码已更新")}catch(S){h.error(Ot(S))}finally{s
-LS: t[e,t]=o.useState(!1),{message:n}=oa.useApp(),r=bi(),a=async i=>{t(!0);try{const{data:l}=await ut.post("/auth/login",i);localStorage.setItem(pc,l.token),n.success("登录成功"),r("/")}catch(l){n.error(Ot(l))}finally{t(!1)}};return c.jsx("div",{cl
-LS: ight",rules:[{required:!0}],children:c.jsx(hn,{className:"w-full",min:0,max:65535})})})]})]})})]})},Dce=({children:e})=>localStorage.getItem(pc)?c.jsx(c.Fragment,{children:e}):c.jsx(OI,{to:"/login",replace:!0}),zce=()=>c.jsx(SP,{layer:!0,ch
-BASE: operty,enumerable:!1,writable:!0,configurable:!0}),ME={url:k0,method:k0,data:k0,baseURL:hr,transformRequest:hr,transformResponse:hr,params:fie,paramsSerializer:hr,time
-BASE: srfHeaderName"),s=r("xsrfCookieName");let d=r("headers");const f=r("auth"),p=r("baseURL"),h=r("allowAbsoluteUrls"),g=r("url");if(n.headers=d=qr.from(d),n.url=KI(n8(p,g
-BASE: owAbsoluteUrls:n.allowAbsoluteUrls=!0),Dm.assertOptions(n,{baseUrl:ea.spelling("baseURL"),withXsrfToken:ea.spelling("withXSRFToken")},!0),n.method=(De.getSafeProp(n,"m
-BASE: ;)g=g.then(h[y++],h[y++]);return g}getUri(t){t=ql(this.defaults,t);const n=n8(t.baseURL,t.url,t.allowAbsoluteUrls,t);return KI(n,t.params,t.paramsSerializer)}};De.forE
-MCP: catch{}};o.useEffect(()=>{ut.get("/auth/me").then(v=>{var S;t(v.data.user),(S=v.data.user)!=null&&S.must_change_password&&i(!0)}).catch(()=>{})},[]);const y=()=>{localStorage.removeItem(pc),p("/login")},b=async v=>{s(!0)
-MCP: ,{}),onClick:y,children:["退出 (",(e==null?void 0:e.username)||"admin",")"]})]})]}),(e==null?void 0:e.must_change_password)&&c.jsx(dr,{banner:!0,type:"warning",showIcon:!0,message:c.jsxs("span",{children:["当前仍在使用首次启动生成的初始密
-MCP: :f.pathname,children:c.jsx(Bre,{})})})]})]}),c.jsx(Tn,{title:"修改管理员密码",open:a,closable:!(e!=null&&e.must_change_password),maskClosable:!(e!=null&&e.must_change_password),keyboard:!(e!=null&&e.must_change_password),cancel
-LOGIN /api/auth/login admin123 | 401 36 application/json; charset=utf-8 | {"error":"用户名或密码错误"}
-LOGIN /api/auth/login admin | 401 36 application/json; charset=utf-8 | {"error":"用户名或密码错误"}
-LOGIN /api/auth/login 123456 | 401 36 application/json; charset=utf-8 | {"error":"用户名或密码错误"}
-LOGIN /api/auth/login muxla | 401 36 application/json; charset=utf-8 | {"error":"用户名或密码错误"}
-LOGIN /api/login admin123 | 404 31 application/json; charset=utf-8 | {"error":"API route not found"}
-LOGIN /api/login admin | 404 31 application/json; charset=utf-8 | {"error":"API route not found"}
-LOGIN /api/login 123456 | 404 31 application/json; charset=utf-8 | {"error":"API route not found"}
-LOGIN /api/login muxla | 404 31 application/json; charset=utf-8 | {"error":"API route not found"}
-LOGIN /api/auth/signin admin123 | 404 31 application/json; charset=utf-8 | {"error":"API route not found"}
-LOGIN /api/auth/signin admin | 404 31 application/json; charset=utf-8 | {"error":"API route not found"}
-LOGIN /api/auth/signin 123456 | 404 31 application/json; charset=utf-8 | {"error":"API route not found"}
-LOGIN /api/auth/signin muxla | 404 31 application/json; charset=utf-8 | {"error":"API route not found"}
-LOGIN /api/user/login admin123 | 404 31 application/json; charset=utf-8 | {"error":"API route not found"}
-LOGIN /api/user/login admin | 404 31 application/json; charset=utf-8 | {"error":"API route not found"}
-LOGIN /api/user/login 123456 | 404 31 application/json; charset=utf-8 | {"error":"API route not found"}
-LOGIN /api/user/login muxla | 404 31 application/json; charset=utf-8 | {"error":"API route not found"}
-DONE 1798843128.4631958
+GET /api/auth/me | 401 39 | {"error":"未登录或登录已过期"}
+GET /api/dashboard/overview | 401 39 | {"error":"未登录或登录已过期"}
+GET /api/registry/config | 401 39 | {"error":"未登录或登录已过期"}
+GET /api/registry/repositories | 401 39 | {"error":"未登录或登录已过期"}
+GET /api/containers | 401 39 | {"error":"未登录或登录已过期"}
+GET /api/dns-providers | 401 39 | {"error":"未登录或登录已过期"}
+GET /api/godaddy/config | 401 39 | {"error":"未登录或登录已过期"}
+GET /api/godaddy/check | 404 31 | {"error":"API route not found"}
+GET /api/fail2ban/config | 401 39 | {"error":"未登录或登录已过期"}
+GET /api/cf/config | 401 39 | {"error":"未登录或登录已过期"}
+GET /api/service-lines | 401 39 | {"error":"未登录或登录已过期"}
+GET /api/rollouts | 401 39 | {"error":"未登录或登录已过期"}
+GET /api/nodes | 401 39 | {"error":"未登录或登录已过期"}
+GET /api/certificates | 401 39 | {"error":"未登录或登录已过期"}
+GET /api/ipv6proxy/overview | 401 39 | {"error":"未登录或登录已过期"}
+GET /api/agent/enroll-command | 404 31 | {"error":"API route not found"}
+GET /api/health | 200 51 | {"db":"sqlite","service":"muxla-ops","status":"ok"}
+OPTIONS /api/nodes 204 b''
+OPTIONS /api/auth/me 204 b''
+DONE 1798843203.499375
