@@ -5,3 +5,5 @@ LOGIN 'principal'/'123456' -> 400 {"detail":"账号或密码错误"} (shard=4 el
 LOGIN 'staff'/'staff123' -> 400 {"detail":"账号或密码错误"} (shard=4 elapsed=11)
 LOGIN 'keyhub'/'123456' -> 400 {"detail":"账号或密码错误"} (shard=4 elapsed=15)
 LOGIN 'bgg'/'bgg' -> -1 URLError(TimeoutError('timed out')) (shard=4 elapsed=29)
+DONE SHARD=4 elapsed=32
+== ts 2027-01-01T18:36:26Z done
