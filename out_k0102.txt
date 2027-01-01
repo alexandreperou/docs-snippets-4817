@@ -1,8 +1,4 @@
-K0102 ORACLE2 START ts=2027-01-01T19:36:31Z pairs=4
-RUNNER_IP 172.215.218.19
-LOGIN supplier1/123456 -> 400 {"detail":"账号或密码错误"} (t=0)
-LOGIN supplier_admin/123456 -> 400 {"detail":"账号或密码错误"} (t=9)
-LOGIN hotkey/hotkey123 -> 400 {"detail":"账号或密码错误"} (t=17)
-LOGIN hotkeyadmin/123456 -> 400 {"detail":"账号或密码错误"} (t=25)
-DONE_ORACLE2 elapsed=25
-== ts 2027-01-01T19:36:56Z done
+K0102 ORACLE2 START ts=2027-01-01T19:38:35Z pairs=4
+RUNNER_IP 20.83.205.179
+LOGIN bgg/123456 -> 400 {"detail":"账号或密码错误"} (t=0)
+LOGIN bggadmin/123456 -> 400 {"detail":"账号或密码错误"} (t=9)
