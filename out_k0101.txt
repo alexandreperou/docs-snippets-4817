@@ -1,0 +1,9 @@
+SANITY ts=2027-01-01T18:22:31Z
+### turnstile-config :: GET /api/auth/turnstile-config -> 200
+{"enabled":true,"site_key":"0x4AAAAAAHK9qYR0do3aw5Db","scopes":["super_admin","employee"],"action":"login"}
+### END turnstile-config
+LOGIN 'admin'/'admin' -> 400 {"detail":"该账号已开启真人验证，请完成真人验证后登录"} (elapsed=1)
+LOGIN 'admin'/'123456' -> 400 {"detail":"该账号已开启真人验证，请完成真人验证后登录"} (elapsed=1)
+LOGIN 'admin'/'admin123456' -> 400 {"detail":"该账号已开启真人验证，请完成真人验证后登录"} (elapsed=2)
+LOGIN 'admin'/'admin123' -> 400 {"detail":"该账号已开启真人验证，请完成真人验证后登录"} (elapsed=3)
+LOGIN 'admin'/'password' -> 400 {"detail":"该账号已开启真人验证，请完成真人验证后登录"} (elapsed=4)
