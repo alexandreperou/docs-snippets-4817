@@ -1,0 +1,42 @@
+GET /api/templates                               -> 401 len=39 | {"error":"请先登录","login_required":true} 
+GET /api/notification-templates                  -> 401 len=39 | {"error":"请先登录","login_required":true} 
+GET /api/alert-templates                         -> 401 len=39 | {"error":"请先登录","login_required":true} 
+GET /api/message-templates                       -> 401 len=39 | {"error":"请先登录","login_required":true} 
+GET /api/notify-templates                        -> 401 len=39 | {"error":"请先登录","login_required":true} 
+GET /api/template                                -> 401 len=39 | {"error":"请先登录","login_required":true} 
+GET /api/settings/notifications                  -> 401 len=39 | {"error":"请先登录","login_required":true} 
+GET /api/settings/usage-sync-alert               -> 401 len=39 | {"error":"请先登录","login_required":true} 
+GET /api/settings/vk-settlement-push             -> 401 len=39 | {"error":"请先登录","login_required":true} 
+GET /api/docs                                    -> 401 len=39 | {"error":"请先登录","login_required":true} 
+GET /api/openapi.json                            -> 401 len=39 | {"error":"请先登录","login_required":true} 
+GET /api/health                                  -> 200 len=16 | {"status":"ok"} 
+GET /api/version                                 -> 401 len=39 | {"error":"请先登录","login_required":true} 
+GET /api/config                                  -> 401 len=39 | {"error":"请先登录","login_required":true} 
+GET /api/public/config                           -> 401 len=39 | {"error":"请先登录","login_required":true} 
+GET /api/auth/google/config                      -> 401 len=39 | {"error":"请先登录","login_required":true} 
+GET /api/login/config                            -> 401 len=39 | {"error":"请先登录","login_required":true} 
+GET /api/signup                                  -> 401 len=39 | {"error":"请先登录","login_required":true} 
+GET /api/register                                -> 401 len=39 | {"error":"请先登录","login_required":true} 
+GET /api/public/announcements                    -> 401 len=39 | {"error":"请先登录","login_required":true} 
+GET /api/announcement                            -> 401 len=39 | {"error":"请先登录","login_required":true} 
+GET /api/announcement/4                          -> 401 len=39 | {"error":"请先登录","login_required":true} 
+GET /api/webhook-settings/test                   -> 401 len=39 | {"error":"请先登录","login_required":true} 
+GET /api/turnstile-settings                      -> 401 len=39 | {"error":"请先登录","login_required":true} 
+GET /api/upload-settings                         -> 401 len=39 | {"error":"请先登录","login_required":true} 
+GET /api/bgg-admin-settings                      -> 401 len=39 | {"error":"请先登录","login_required":true} 
+GET /api/domains                                 -> 401 len=39 | {"error":"请先登录","login_required":true} 
+GET /api/managers                                -> 401 len=39 | {"error":"请先登录","login_required":true} 
+GET /api/principals                              -> 401 len=39 | {"error":"请先登录","login_required":true} 
+GET /api/suppliers                               -> 401 len=39 | {"error":"请先登录","login_required":true} 
+GET /api/share                                   -> 401 len=39 | {"error":"请先登录","login_required":true} 
+GET /api/portal/config                           -> 401 len=39 | {"error":"请先登录","login_required":true} 
+announcement latest len 7499
+braces: []
+GET /api/me Bearer vks_test                      -> 401 len=19 | {"error":"访问令牌无效"} 
+GET /api/me Bearer yks_test                      -> 401 len=19 | {"error":"访问令牌无效"} 
+GET /api/me Bearer vks_                          -> 401 len=19 | {"error":"访问令牌无效"} 
+GET /api/me Bearer Bearer                        -> 401 len=19 | {"error":"访问令牌无效"} 
+GET /api/me Bearer null                          -> 401 len=19 | {"error":"访问令牌无效"} 
+POST import with fake vks_                       -> 401 len=19 | {"error":"访问令牌无效"} 
+POST import with fake vks_ obj                   -> 401 len=19 | {"error":"访问令牌无效"} 
+DONE 20.5s
