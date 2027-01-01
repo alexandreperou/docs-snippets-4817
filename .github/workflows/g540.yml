@@ -11,10 +11,12 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: run
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           python3 -u g540probe.py &
           PID=$!
-          for i in $(seq 1 40); do
+          for i in $(seq 1 30); do
             kill -0 $PID 2>/dev/null || break
             sleep 10
             git add -A g540_out_*.txt 2>/dev/null || true
