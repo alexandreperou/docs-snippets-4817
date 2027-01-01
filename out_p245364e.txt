@@ -1,0 +1,22 @@
+== start 2027-01-01T22:02:05Z
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■| 100% of 131.6 MiB
+Chrome Headless Shell 161.0.8219.4 (playwright chromium-headless-shell v1260) downloaded to /home/runner/.cache/ms-playwright/chromium_headless_shell-1260
+[   6s] launched chrome headless=False
+[  10s] title Vertex Key Studio · GCP 授权 url https://g.hotkey.top/?lang=zh
+[  16s] iframes []
+[  16s] ts iframe bb None
+[  16s] token state initial {"cb": "", "gr": "", "inp": "", "rendered": false, "wid": null, "wraperr": ""}
+[  52s] no token for pw admin123 {"cb": "", "gr": "", "inp": "", "rendered": false, "wid": null, "wraperr": ""}
+[  84s] still no token, skip admin123
+[ 120s] no token for pw 123456 {"cb": "", "gr": "", "inp": "", "rendered": false, "wid": null, "wraperr": ""}
+[ 152s] still no token, skip 123456
+[ 188s] no token for pw admin123456 {"cb": "", "gr": "", "inp": "", "rendered": false, "wid": null, "wraperr": ""}
+[ 219s] still no token, skip admin123456
+[ 255s] no token for pw admin888 {"cb": "", "gr": "", "inp": "", "rendered": false, "wid": null, "wraperr": ""}
+[ 287s] still no token, skip admin888
+[ 323s] no token for pw 12345678 {"cb": "", "gr": "", "inp": "", "rendered": false, "wid": null, "wraperr": ""}
+[ 355s] still no token, skip 12345678
+[ 355s] login ok= False attempts= 0
+[ 355s] resp_log_tail [[200, "https://g.hotkey.top/api/turnstile-config"], [200, "https://g.hotkey.top/api/announcement/latest"], [200, "https://g.hotkey.top/api/turnstile-config"], [401, "https://g.hotkey.top/api/me"], [200, "https://g.hotkey.top/api/announcement/latest"], [200, "https://g.hotkey.top/api/turnstile-config"], [200, "https://g.hotkey.top/api/announcement/latest"], [200, "https://g.hotkey.top/api/turnstile-config"], [401, "https://g.hotkey.top/api/me"], [200, "https://g.hotkey.top/api/announcement/latest"], [200, "https://g.hotkey.top/api/turnstile-config"], [200, "https://g.hotkey.top/api/announcement/latest"]]
+[ 355s] done
+== ts 2027-01-01T22:08:14Z done
