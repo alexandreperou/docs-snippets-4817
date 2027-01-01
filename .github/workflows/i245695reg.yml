@@ -1,0 +1,23 @@
+name: i245695reg
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  reg:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: run
+        run: |
+          OUTFILE=i245695reg_out.txt timeout 600 python3 i245695reg.py > i245695reg_log.txt 2>&1 || true
+          git config user.email ci@example.com
+          git config user.name ci
+          for i in 1 2 3 4 5 6; do
+            git fetch origin main
+            git reset --mixed origin/main
+            git add i245695reg_out.txt i245695reg_log.txt || true
+            git commit -m i245695reg_out || true
+            if git push origin HEAD:main; then echo PUSHED; break; fi
+            sleep 6
+          done
