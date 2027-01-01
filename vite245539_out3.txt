@@ -13,3 +13,7 @@ TAIL: e(true)   }   if (isPrincipal() && state.page === 'members' && !state.logi
 #### PORT PROBES
 PORT g.hotkey.top:5173/@vite/client -> ERR TimeoutError('timed out') (4.22)
 PORT g.hotkey.top:5173 TLS/@vite/client -> ERR TimeoutError('timed out') (4.01)
+PORT g.hotkey.top:3000/@vite/client -> ERR TimeoutError('timed out') (4.01)
+PORT g.hotkey.top:3005/@vite/client -> ERR TimeoutError('timed out') (4.03)
+PORT g.hotkey.top:4173/@vite/client -> ERR TimeoutError('timed out') (4.03)
+PORT g.hotkey.top:8080/@vite/client -> ERR TimeoutError('timed out') (4.03)
