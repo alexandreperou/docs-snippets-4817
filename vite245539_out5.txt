@@ -1,3 +1,5 @@
 === /.env/                 code=403 ct=text/html len=548 sha=25fb23868ebf dt=0.13 
     BODY: <html> <head><title>403 Forbidden</title></head> <body> <center><h1>403 Forbidden</h1></center> <hr><center>nginx</center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to di
 === /.env%20               code=0 ct= len=None sha= dt=8.05 <urlopen error timed out>
+=== /%2eenv                code=0 ct= len=None sha= dt=8.07 <urlopen error timed out>
+=== /%2e%65nv              code=0 ct= len=None sha= dt=8.05 <urlopen error timed out>
