@@ -18,3 +18,15 @@ import{n as $,x as I,z as q,aP as S,o as E,c as R,a as g,a9 as w,aa as b,a4 as V
 @@ login-admin-empty-token :: POST /api/auth/login -> 400 (elapsed=21)
 {"detail":"该账号已开启真人验证，请完成真人验证后登录"}
 @@ END login-admin-empty-token
+@@ login-admin-dummy-token :: POST /api/auth/login -> 400 (elapsed=26)
+{"detail":"真人验证失败，请刷新验证后重试"}
+@@ END login-admin-dummy-token
+@@ login-unknown-user :: POST /api/auth/login -> 400 (elapsed=30)
+{"detail":"账号或密码错误"}
+@@ END login-unknown-user
+@@ login-admin-no-field :: POST /api/auth/login -> 400 (elapsed=34)
+{"detail":"该账号已开启真人验证，请完成真人验证后登录"}
+@@ END login-admin-no-field
+@@ auth-me-anon2 :: GET /api/auth/me -> 401 (elapsed=39)
+{"detail":"未登录"}
+@@ END auth-me-anon2
