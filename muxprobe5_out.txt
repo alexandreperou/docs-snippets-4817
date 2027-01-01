@@ -1,0 +1,27 @@
+LOGIN 200 at_len 392
+SELFKEYS ['aff_code', 'aff_count', 'aff_history_quota', 'aff_quota', 'available_credit_quota', 'discord_id', 'display_name', 'email', 'fixed_credit_quota', 'github_id', 'group', 'has_password', 'id', 'inviter_id', 'linux_do_id', 'oidc_id', 'permissions', 'quota', 'recharge_quota', 'request_count', 'role', 'setting', 'sidebar_modules', 'status', 'stripe_customer', 'telegram_id', 'used_quota', 'username', 'wechat_id']
+SELF id = 284
+SELF username = mike_wilson
+SELF quota = 0
+SELF used_quota = 0
+SELF request_count = 0
+SELF group = default
+SELF available_credit_quota = 0
+SELF fixed_credit_quota = 0
+SELF aff_quota = 0
+SELF role = 1
+GET /api/token/182/key 404 {"error":{"message":"Invalid URL (GET /api/token/182/key)","type":"invalid_request_error","param":"","code":""}}
+POST /api/token/182/key 200 {"data":{"key":"WLg58tmhUtvVTHy7YGljDgkz91RgAdFJdezhWk9Eawvl36bC"},"message":"","success":true}
+GET /api/token/182/secret 404 {"error":{"message":"Invalid URL (GET /api/token/182/secret)","type":"invalid_request_error","param":"","code":""}}
+POST /api/token/182/reveal 404 {"error":{"message":"Invalid URL (POST /api/token/182/reveal)","type":"invalid_request_error","param":"","code":""}}
+POST /api/token/reveal 404 {"error":{"message":"Invalid URL (POST /api/token/reveal)","type":"invalid_request_error","param":"","code":""}}
+GET /api/token/182?full=true 200 {"data":{"id":182,"user_id":284,"key":"WLg5**********36bC","status":1,"name":"k1","created_time":1798832635,"accessed_time":1798832635,"expired_time":-1,"remain_quota":500000,"unlimited_quota":true,"model_limits_enabled":false,"model_limits":"","allow_ips":"","used_quota":0,"group":"","cross_group_r
+GET /api/token/?p=1&size=20&full=true 200 {"data":{"page":1,"page_size":20,"total":1,"items":[{"id":182,"user_id":284,"key":"WLg5**********36bC","status":1,"name":"k1","created_time":1798832635,"accessed_time":1798832635,"expired_time":-1,"remain_quota":500000,"unlimited_quota":true,"model_limits_enabled":false,"model_limits":"","allow_ips"
+JS index 200 4951586
+MASK count 0
+TOKEN_OCC 7
+TP /token
+TP /token/
+KW reveal name:"MjNotifyEnabled",label:n("Allow upstream callbacks"),description:n("When enabled, MjProxy callbacks are accepted (reveals server IP).")},{name:"MjAccountFilterEnabled",label:n("Allow accountFilter parameter"),description:n("Keep enabled if you need to proxy requests for dif
+KW plain  public in mainland China, you will fulfill legal obligations including filing, security assessment, content safety, complaint handling, generated content labeling, log retention, and personal information protection."),v("You commit not to use this system to implement, assist wit
+DONE 2027-01-01T19:49:48Z
