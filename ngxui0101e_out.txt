@@ -1,0 +1,91 @@
+BASELINE403 headers: {"Content-Type": "application/json; charset=utf-8", "Request-Id": "4b1791f4-21ac-4313-93ef-3445155f5b7e", "Set-Cookie": "_nginx_ui_secure_session_http=74d83071628fb0e980e3d49b41fc96dd; Path=/; HttpOnly; SameSite=Lax", "Date": "Fri, 01 Jan 2027 23:28:32 GMT", "Content-Length": "34", "Connection": "close"}
+baseline /api/settings -> 403 {"message":"Authorization failed"}
+P /api/settings/ 403 {"message":"Authorization failed"}
+P /api//settings 404 {"message":"not found"}
+P /api/./settings 404 {"message":"not found"}
+P /api/settings%2f 403 {"message":"Authorization failed"}
+P /api/settings%20 404 {"message":"not found"}
+P /api/Settings 404 {"message":"not found"}
+P /api/settings?x=1 403 {"message":"Authorization failed"}
+P /settings 404 {"message":"not found"}
+P /api/v1/settings 404 {"message":"not found"}
+P /api/settings/. 404 {"message":"not found"}
+P /api/settings%00 404 {"message":"not found"}
+P /api/settings; 404 {"message":"not found"}
+P /api/settings%2F..%2Fsettings 404 {"message":"not found"}
+P //api/settings 404 {"message":"not found"}
+P /api/../api/settings 404 {"message":"not found"}
+P /api/settings.json 404 {"message":"not found"}
+P /api/settingss 404 {"message":"not found"}
+P /api/./settings/ 404 {"message":"not found"}
+H {"X-Forwarded-For": "127.0.0.1"} -> 403 {"message":"Authorization failed"}
+H {"X-Real-IP": "127.0.0.1"} -> 403 {"message":"Authorization failed"}
+H {"X-Forwarded-For": "127.0.0.1", "X-Forwarded-Host": "localhost"} -> 403 {"message":"Authorization failed"}
+H {"Host": "localhost"} -> 403 {"message":"Authorization failed"}
+H {"Host": "localhost:9000"} -> 403 {"message":"Authorization failed"}
+H {"Host": "127.0.0.1"} -> 403 {"message":"Authorization failed"}
+H {"X-Original-URL": "/api/settings"} -> 403 {"message":"Authorization failed"}
+H {"X-Rewrite-URL": "/api/settings"} -> 403 {"message":"Authorization failed"}
+H {"X-Forwarded-Prefix": "/api"} -> 403 {"message":"Authorization failed"}
+H {"Authorization": "null"} -> 403 {"message":"Authorization failed"}
+H {"Authorization": "undefined"} -> 403 {"message":"Authorization failed"}
+H {"Authorization": "Bearer null"} -> 403 {"message":"Authorization failed"}
+H {"Authorization": "0"} -> 403 {"message":"Authorization failed"}
+H {"Authorization": "true"} -> 403 {"message":"Authorization failed"}
+H {"Cookie": "_nginx_ui_secure_session_http=null"} -> 403 {"message":"Authorization failed"}
+H {"Referer": "http://38.145.218.130:9000/", "Origin": "http://38.145.218.130:9000"} -> 403 {"message":"Authorization failed"}
+H {"X-Node-ID": "1"} -> 403 {"message":"Authorization failed"}
+H {"X-Secure-Session-ID": "1"} -> 403 {"message":"Authorization failed"}
+M OPTIONS /api/settings -> 404 {"message":"not found"}
+M HEAD /api/settings -> 404 
+M PUT /api/settings -> 404 {"message":"not found"}
+M POST /api/settings -> 403 {"message":"Authorization failed"}
+SSE /api/events -> 403 {"Content-Type": "application/json; charset=utf-8", "Request-Id": "bae22653-e068-45a0-b66e-df74e4557347", "Set-Cookie": "_nginx_ui_secure_session_http=4cfc5ad7f99a35f65975bfbc669e8480; Path=/; HttpOnly; SameSite=Lax", "Date": "Fri, 01 Jan 2027 23:28:40 GMT", "Content-Length": "34", "Connection": "close"} {"message":"Authorization failed"}
+WS /api/upstream/availability_ws -> 403 {"Content-Type": "application/json; charset=utf-8", "Request-Id": "bd2918f6-1ce6-4d16-bdde-3f2d8914479b", "Set-Cookie": "_nginx_ui_secure_session_http=532c3806cc517b7052ef7e350e66be84; Path=/; HttpOnly; SameSite=Lax", "Date": "Fri, 01 Jan 2027 23:28:40 GMT", "Content-Length": "34", "Connection": "close"} b'{"message":"Authorization failed"}'
+E /api/install 200 {"lock":true,"timeout":false}
+E /api/install/ 200 {"lock":true,"timeout":false}
+E /api/debug/requests 403 {"message":"Authorization failed"}
+E /api/debug/requests/1 404 {"message":"not found"}
+E /api/debug/request-trace 404 {"message":"not found"}
+E /api/debug/request_trace 404 {"message":"not found"}
+E /api/debug/traces 404 {"message":"not found"}
+E /api/debug/trace 404 {"message":"not found"}
+E /api/nginx/status 403 {"message":"Authorization failed"}
+E /api/nginx/test 404 {"message":"not found"}
+E /api/nginx/reload 404 {"message":"not found"}
+E /api/nginx/config 404 {"message":"not found"}
+E /api/nginx/configuration 404 {"message":"not found"}
+E /api/sites 403 {"message":"Authorization failed"}
+E /api/streams 403 {"message":"Authorization failed"}
+E /api/certs 403 {"message":"Authorization failed"}
+E /api/users 403 {"message":"Authorization failed"}
+E /api/analytic 403 {"message":"Authorization failed"}
+E /api/analytic/nodes 403 {"message":"Authorization failed"}
+E /api/node 403 {"message":"Authorization failed"}
+E /api/nodes 403 {"message":"Authorization failed"}
+E /api/upstreams 403 {"message":"Authorization failed"}
+E /api/user 403 {"message":"Authorization failed"}
+E /api/settings 403 {"message":"Authorization failed"}
+E /api/tokens 404 {"message":"not found"}
+E /api/api-tokens 404 {"message":"not found"}
+E /api/settings/reload 404 {"message":"not found"}
+E /api/auth 404 {"message":"not found"}
+E /api/user/2fa 404 {"message":"not found"}
+E /api/llm 404 {"message":"not found"}
+E /api/llm/test 404 {"message":"not found"}
+E /api/version 404 {"message":"not found"}
+E /api/nginx/status/ 403 {"message":"Authorization failed"}
+E /api/events 403 {"message":"Authorization failed"}
+E /api/upstream/availability_ws 403 {"message":"Authorization failed"}
+pubkey 200 -----BEGIN RSA PUBLIC KEY----- MIIBCgKCAQEApoaMwPU
+LOGIN admin/muxla -> 500 {"scope":"user","code":40301,"message":"password incorrect"}
+LOGIN admin/mux.la -> 500 {"scope":"user","code":40301,"message":"password incorrect"}
+LOGIN admin/hotkey -> 500 {"scope":"user","code":40301,"message":"password incorrect"}
+LOGIN admin/hotkey.top -> 500 {"scope":"user","code":40301,"message":"password incorrect"}
+LOGIN admin/1keys -> 500 {"scope":"user","code":40301,"message":"password incorrect"}
+LOGIN admin/1keys.ai -> 500 {"scope":"user","code":40301,"message":"password incorrect"}
+LOGIN admin/harmonysteep -> 500 {"scope":"user","code":40301,"message":"password incorrect"}
+LOGIN admin/apikey.im -> 500 {"scope":"user","code":40301,"message":"password incorrect"}
+LOGIN admin/Muxla@2026 -> 500 {"scope":"user","code":40301,"message":"password incorrect"}
+LOGIN admin/muxla2026 -> 500 {"scope":"user","code":40301,"message":"password incorrect"}
+no token
