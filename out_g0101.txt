@@ -895,3 +895,99 @@ GITPUSH variant_pw_0
 VARIANT_DONE pw solved False logged False
 === g_solve done 2027-01-01T19:36:31Z
 == g_run done 2027-01-01T19:36:31Z
+== g_run start 2027-01-01T19:38:39Z
+=== g_solve start 2027-01-01T19:38:39Z variants ['wait', 'cdp', 'pw'] cands 3
+APIJS 90678 hits 0
+VARIANT wait browser 159.0.8154.112
+CONSOLE error Failed to load resource: the server responded with a status of 401 (Unauthorized)
+CF 302 https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit 
+CF 200 https://challenges.cloudflare.com/turnstile/v0/g/17ee31ac63b7/api.js 
+CONSOLE warning No available adapters.
+CF 200 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rch/ap3fx/0x4AAAAAAHK_YMJD5It-MwD_/light/fbE/new/normal?lan <!DOCTYPE HTML><html lang="en-US"><head><meta http-equiv="x-ua-compatible" content="IE=Edge,chrome=1"><meta http-equiv="content-security-policy" content="default-src &#39;none&#39;; script-src &#39;no
+CF 200 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/fo/3515367114:1798830618:KUyc6VqypfsrbeFSzrnE3y75ll2Z_e0ViDjqgfLUJPE/a733fc 
+CF 200 blob:https://challenges.cloudflare.com/cf5268fb-f338-491e-94eb-cf97a9c3b9a1 
+CF 200 blob:https://challenges.cloudflare.com/cf5268fb-f338-491e-94eb-cf97a9c3b9a1 
+CONSOLE startGroupCollapsed 
+CONSOLE debug Error
+CF 401 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/pat/a733fc5e8b4deb3a/1798832322785/cc54a0ff9be4087f71987776f75a0ee7333eb9db J
+CONSOLE debug %c%o font-size:0;color:transparent Error
+CONSOLE debug %c%o font-size:0;color:transparent Error
+CONSOLE debug %c%o font-size:0;color:transparent Error
+CONSOLE debug %c%o font-size:0;color:transparent Error
+CONSOLE debug %c%o font-size:0;color:transparent Error
+CONSOLE debug %c%o font-size:0;color:transparent Error
+CONSOLE debug %c%o font-size:0;color:transparent Error
+CONSOLE debug %c%o font-size:0;color:transparent Error
+CONSOLE debug %c%o font-size:0;color:transparent Error
+CONSOLE debug %c%o font-size:0;color:transparent Error
+CONSOLE debug %c%o font-size:0;color:transparent Error
+CONSOLE debug %c%o font-size:0;color:transparent Error
+CONSOLE debug %c%o font-size:0;color:transparent Error
+CONSOLE debug %c%o font-size:0;color:transparent Error
+CONSOLE debug %c%o font-size:0;color:transparent []
+CONSOLE debug %c%o font-size:0;color:transparent []
+CONSOLE debug %c%o font-size:0;color:transparent []
+CONSOLE debug %c%o font-size:0;color:transparent []
+CONSOLE debug %c%o font-size:0;color:transparent []
+CONSOLE debug %c%o font-size:0;color:transparent []
+CONSOLE log /.*.*=.*/
+CONSOLE log /.*.*=.*/
+CONSOLE log function(nk,nm,nq,no,nS,nD,np,nX){var nr;return nr=0,No(nO,nj,!nr,wP===this?void nr:this,nk,nm,nq,no,nS,nD,np,nX)}
+CONSOLE log function(nk,nm,nq,no,nS,nD,np,nX){var nr;return nr=0,No(nO,nj,!nr,wP===this?void nr:this,nk,nm,nq,no,nS,nD,np,nX)}
+CONSOLE log JSHandle@node
+CONSOLE log JSHandle@node
+CONSOLE count  : 1
+CONSOLE count  : 1
+CONSOLE count %c%o: 1
+CONSOLE count %c%o: 1
+CONSOLE debug %c%d font-size:0;color:transparent NaN
+CONSOLE debug %c%d font-size:0;color:transparent NaN
+CONSOLE debug %c%o font-size:0;color:transparent {}
+CONSOLE debug %c%o font-size:0;color:transparent {}
+CONSOLE dir  Error
+CONSOLE dir  Error
+CONSOLE dir %c%o font-size:0;color:transparent {}
+CONSOLE dir %c%o font-size:0;color:transparent {}
+CONSOLE dirxml %c%d font-size:0;color:transparent Error
+CONSOLE dirxml %c%d font-size:0;color:transparent Error
+CONSOLE dirxml %c%o font-size:0;color:transparent {}
+CONSOLE dirxml %c%o font-size:0;color:transparent {}
+CONSOLE error %c%d font-size:0;color:transparent NaN
+CONSOLE error %c%d font-size:0;color:transparent NaN
+CONSOLE error %c%o font-size:0;color:transparent {}
+CONSOLE error %c%o font-size:0;color:transparent {}
+CONSOLE info %c%d font-size:0;color:transparent NaN
+CONSOLE info %c%d font-size:0;color:transparent NaN
+CONSOLE info %c%o font-size:0;color:transparent {}
+CONSOLE info %c%o font-size:0;color:transparent {}
+CONSOLE log %c%d font-size:0;color:transparent NaN
+CONSOLE log %c%d font-size:0;color:transparent NaN
+CONSOLE log %c%o font-size:0;color:transparent {}
+CONSOLE log %c%o font-size:0;color:transparent {}
+CONSOLE table %c%d font-size:0;color:transparent Error
+CONSOLE table %c%d font-size:0;color:transparent Error
+CONSOLE table %c%o font-size:0;color:transparent {}
+CONSOLE table %c%o font-size:0;color:transparent {}
+CONSOLE trace %c%d font-size:0;color:transparent NaN
+CONSOLE trace %c%d font-size:0;color:transparent NaN
+CONSOLE trace %c%o font-size:0;color:transparent {}
+CONSOLE trace %c%o font-size:0;color:transparent {}
+CONSOLE warning %c%d font-size:0;color:transparent NaN
+CONSOLE warning %c%d font-size:0;color:transparent NaN
+CONSOLE warning %c%o font-size:0;color:transparent {}
+CONSOLE warning %c%o font-size:0;color:transparent {}
+CONSOLE endGroup console.groupEnd
+CF 200 blob:https://challenges.cloudflare.com/cf5268fb-f338-491e-94eb-cf97a9c3b9a1 
+CONSOLE warning WebGL: INVALID_VALUE: getVertexAttrib: index out of range
+CONSOLE warning [.WebGL-0x2564036a2c00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+CONSOLE warning [.WebGL-0x2564036a2c00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+CONSOLE warning No available adapters.
+CONSOLE warning OTS parsing error: Size of decompressed WOFF 2.0 is less than compressed size
+CF 200 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/di/a733fc5e8b4deb3a/1798832322787/CrNLnvBcMvML03naf0m3xFhqqFL7NB4fczqpcLF_Q �PNG     IHDR   W   \    >dvs   tEXtr <�Ю��A�  �IDAT�_�                                                                                                                                         
+CF 200 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/fo/3515367114:1798830618:KUyc6VqypfsrbeFSzrnE3y75ll2Z_e0ViDjqgfLUJPE/a733fc 
+CF 200 blob:https://challenges.cloudflare.com/2b8dd4a1-b6ae-411b-aa73-5842725705db 
+FRAME t8 https://g.hotkey.top/?lang=zh | ⚠️ 【重要通知】「访问令牌」功能已上线，请自动化脚本尽快切换（登录功能即将安全加固） 2026/12/31 15:05:54 各位供应商及合作伙伴： 系统现已正式上线「访问令牌（vks_）」功能。近期我们将对网页登录功能进行安全加固升级，届时依赖模拟网页登录（账号密码 / Cookie）的自动化脚本和外部工具可能会被拦截或失效。 为避免影响您的批量导号、状态查询与跑量统计，请尽快完成切换： 创建 |HTML <!DOCTYPE html><html lang="zh-CN"><head>     <meta charset="UTF-8">     <meta name="viewport" content="width=device-width, initial-scale=1.0">     <meta name="theme-color" content="#f4f7fb">     <link rel="stylesheet" href="/src/styles.css">     <title>Vertex Key Studio · GCP 授权</title>   <script src="https://challenges.cloudflare.com/turnstile/v0/
+FRAME t8 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rch/ap3fx/0x4AAAAAA |  |HTML <!DOCTYPE html><html lang="zh-cn" dir="ltr"><head><meta http-equiv="x-ua-compatible" content="IE=Edge,chrome=1"><meta http-equiv="content-security-policy" content="default-src 'none'; script-src 'nonce-mEzOkox7fzf117gkOgkmi6' 'unsafe-eval'; script-src-attr 'none'; worker-src blob:; style-src 'unsafe-inline'; img-src 'self'; connect-src 'self' data:
+FRAME end https://g.hotkey.top/?lang=zh | ⚠️ 【重要通知】「访问令牌」功能已上线，请自动化脚本尽快切换（登录功能即将安全加固） 2026/12/31 15:05:54 各位供应商及合作伙伴： 系统现已正式上线「访问令牌（vks_）」功能。近期我们将对网页登录功能进行安全加固升级，届时依赖模拟网页登录（账号密码 / Cookie）的自动化脚本和外部工具可能会被拦截或失效。 为避免影响您的批量导号、状态查询与跑量统计，请尽快完成切换： 创建 |HTML <!DOCTYPE html><html lang="zh-CN"><head>     <meta charset="UTF-8">     <meta name="viewport" content="width=device-width, initial-scale=1.0">     <meta name="theme-color" content="#f4f7fb">     <link rel="stylesheet" href="/src/styles.css">     <title>Vertex Key Studio · GCP 授权</title>   <script src="https://challenges.cloudflare.com/turnstile/v0/
+FRAME end https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rch/ap3fx/0x4AAAAAA |  |HTML <!DOCTYPE html><html lang="zh-cn" dir="ltr"><head><meta http-equiv="x-ua-compatible" content="IE=Edge,chrome=1"><meta http-equiv="content-security-policy" content="default-src 'none'; script-src 'nonce-mEzOkox7fzf117gkOgkmi6' 'unsafe-eval'; script-src-attr 'none'; worker-src blob:; style-src 'unsafe-inline'; img-src 'self'; connect-src 'self' data:
+TOKEN wait 0 admin len=0 t=40.4 
