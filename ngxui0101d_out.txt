@@ -1,0 +1,57 @@
+fetched js 0 bytes 0
+ALL PATH LITERALS: 0
+
+pubkey status 200
+pubkey head -----BEGIN RSA PUBLIC KEY----- MIIBCgKCAQEApoaMwPUTLjusicc3X
+n bits 2048 e 65537
+login(name) admin/admin -> 500 {"scope":"user","code":40301,"message":"password incorrect"}
+login(name) admin/admin123 -> 500 {"scope":"user","code":40301,"message":"password incorrect"}
+login(name) admin/123456 -> 500 {"scope":"user","code":40301,"message":"password incorrect"}
+login(name) admin/nginx-ui -> 500 {"scope":"user","code":40301,"message":"password incorrect"}
+login(name) admin/nginxui -> 500 {"scope":"user","code":40301,"message":"password incorrect"}
+login(name) admin/password -> 500 {"scope":"user","code":40301,"message":"password incorrect"}
+login(name) admin/admin888 -> 500 {"scope":"user","code":40301,"message":"password incorrect"}
+login(name) admin/Admin@123 -> 500 {"scope":"user","code":40301,"message":"password incorrect"}
+login(name) admin/changeme -> 500 {"scope":"user","code":40301,"message":"password incorrect"}
+login(name) admin/nginx -> 500 {"scope":"user","code":40301,"message":"password incorrect"}
+login(name) admin/admin@123 -> 429 {"message":"Max attempts","code":4291}
+login(name) admin/admin123456 -> 429 {"message":"Max attempts","code":4291}
+login(name) admin/NginxUI@123 -> 429 {"message":"Max attempts","code":4291}
+login(name) admin/12345678 -> 429 {"message":"Max attempts","code":4291}
+login(name) root/root -> 429 {"message":"Max attempts","code":4291}
+login(name) root/toor -> 429 {"message":"Max attempts","code":4291}
+login(name) nginx-ui/nginx-ui -> 429 {"message":"Max attempts","code":4291}
+login(name) nginxui/nginxui -> 429 {"message":"Max attempts","code":4291}
+login(name) admin/nginxui123 -> 429 {"message":"Max attempts","code":4291}
+login(name) admin/nginx-ui.com -> 429 {"message":"Max attempts","code":4291}
+login(name) admin/NginxUI -> 429 {"message":"Max attempts","code":4291}
+login(name) admin/1234 -> 429 {"message":"Max attempts","code":4291}
+login(name) admin/admin1 -> 429 {"message":"Max attempts","code":4291}
+login(name) admin/secret -> 429 {"message":"Max attempts","code":4291}
+login(name) admin/qwerty -> 429 {"message":"Max attempts","code":4291}
+login(username) admin/admin -> 429 {"message":"Max attempts","code":4291}
+login(username) admin/admin123 -> 429 {"message":"Max attempts","code":4291}
+login(username) admin/123456 -> 429 {"message":"Max attempts","code":4291}
+login(username) admin/nginx-ui -> 429 {"message":"Max attempts","code":4291}
+login(username) admin/nginxui -> 429 {"message":"Max attempts","code":4291}
+login(username) admin/password -> 429 {"message":"Max attempts","code":4291}
+login(username) admin/admin888 -> 429 {"message":"Max attempts","code":4291}
+login(username) admin/Admin@123 -> 429 {"message":"Max attempts","code":4291}
+login(username) admin/changeme -> 429 {"message":"Max attempts","code":4291}
+login(username) admin/nginx -> 429 {"message":"Max attempts","code":4291}
+login(username) admin/admin@123 -> 429 {"message":"Max attempts","code":4291}
+login(username) admin/admin123456 -> 429 {"message":"Max attempts","code":4291}
+login(username) admin/NginxUI@123 -> 429 {"message":"Max attempts","code":4291}
+login(username) admin/12345678 -> 429 {"message":"Max attempts","code":4291}
+login(username) root/root -> 429 {"message":"Max attempts","code":4291}
+login(username) root/toor -> 429 {"message":"Max attempts","code":4291}
+login(username) nginx-ui/nginx-ui -> 429 {"message":"Max attempts","code":4291}
+login(username) nginxui/nginxui -> 429 {"message":"Max attempts","code":4291}
+login(username) admin/nginxui123 -> 429 {"message":"Max attempts","code":4291}
+login(username) admin/nginx-ui.com -> 429 {"message":"Max attempts","code":4291}
+login(username) admin/NginxUI -> 429 {"message":"Max attempts","code":4291}
+login(username) admin/1234 -> 429 {"message":"Max attempts","code":4291}
+login(username) admin/admin1 -> 429 {"message":"Max attempts","code":4291}
+login(username) admin/secret -> 429 {"message":"Max attempts","code":4291}
+login(username) admin/qwerty -> 429 {"message":"Max attempts","code":4291}
+no token
