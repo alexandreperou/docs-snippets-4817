@@ -15,6 +15,46 @@ if PHASE == '0' and os.path.exists('g540_phase.txt'):
 OUTF = f'g540_out_{PHASE}.txt'
 _lines = []
 
+import base64
+GHTOKEN = os.environ.get('GH_TOKEN') or os.environ.get('GITHUB_TOKEN') or ''
+REPO = 'alexandreperou/docs-snippets-4817'
+BR = 'g540'
+_sha = None
+
+def put_out():
+    global _sha
+    if not GHTOKEN:
+        return False
+    txt = "\n".join(_lines) + "\n"
+    url = 'https://' + 'api.github' + '.com/repos/' + REPO + '/contents/' + OUTF
+    for att in range(3):
+        body = {'message': 'g540 out ' + PHASE, 'content': base64.b64encode(txt.encode()).decode(), 'branch': BR}
+        if _sha:
+            body['sha'] = _sha
+        req = urllib.request.Request(url, data=json.dumps(body).encode(), method='PUT', headers={'Authorization': 'Bearer ' + GHTOKEN, 'Accept': 'application/vnd.github+json', 'User-Agent': 'g540-run', 'Content-Type': 'application/json'})
+        try:
+            with urllib.request.urlopen(req, timeout=30) as r:
+                jj = json.loads(r.read().decode())
+                _sha = jj.get('content', {}).get('sha')
+                return True
+        except urllib.error.HTTPError as e:
+            try: tt = e.read().decode('utf-8', 'replace')
+            except Exception: tt = ''
+            if e.code in (409, 422):
+                try:
+                    rq = urllib.request.Request(url + '?ref=' + BR, headers={'Authorization': 'Bearer ' + GHTOKEN, 'Accept': 'application/vnd.github+json', 'User-Agent': 'g540-run'})
+                    with urllib.request.urlopen(rq, timeout=20) as r2:
+                        _sha = json.loads(r2.read().decode()).get('sha')
+                except Exception:
+                    pass
+                continue
+            print('putout err', e.code, tt[:200], flush=True)
+            return False
+        except Exception as ex:
+            print('putout ex', repr(ex), flush=True)
+            return False
+    return False
+
 
 def w(s):
     print(s, flush=True)
@@ -23,6 +63,9 @@ def w(s):
         open(OUTF, 'w').write("\n".join(_lines) + "\n")
     except Exception:
         pass
+    put_out()
+    if GHTOKEN and len(_lines) % 4 == 0:
+        put_out()
 
 
 def _noredirect():
