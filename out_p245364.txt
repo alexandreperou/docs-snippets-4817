@@ -1,0 +1,96 @@
+/api/health | 200 | len=16 | ct=application/json; charset=utf-8 | srv=nginx
+   {"status":"ok"}\n
+/api/turnstile-config | 200 | len=99 | ct=application/json; charset=utf-8 | srv=nginx
+   {"enabled":true,"site_key":"0x4AAAAAAHK_YMJD5It-MwD_","require_all_scopes":false,"action":"login"}\n
+/api/session | 401 | len=47 | ct=application/json; charset=utf-8 | srv=nginx
+   {"error":"请先登录","login_required":true}\n
+/api/me | 401 | len=47 | ct=application/json; charset=utf-8 | srv=nginx
+   {"error":"请先登录","login_required":true}\n
+/api/projects | 401 | len=47 | ct=application/json; charset=utf-8 | srv=nginx
+   {"error":"请先登录","login_required":true}\n
+/api/billing-accounts | 401 | len=47 | ct=application/json; charset=utf-8 | srv=nginx
+   {"error":"请先登录","login_required":true}\n
+/api/accounts | 401 | len=47 | ct=application/json; charset=utf-8 | srv=nginx
+   {"error":"请先登录","login_required":true}\n
+/api/audit-logs | 401 | len=47 | ct=application/json; charset=utf-8 | srv=nginx
+   {"error":"请先登录","login_required":true}\n
+/api/suppliers | 401 | len=47 | ct=application/json; charset=utf-8 | srv=nginx
+   {"error":"请先登录","login_required":true}\n
+/api/principals | 401 | len=47 | ct=application/json; charset=utf-8 | srv=nginx
+   {"error":"请先登录","login_required":true}\n
+/api/managers | 401 | len=47 | ct=application/json; charset=utf-8 | srv=nginx
+   {"error":"请先登录","login_required":true}\n
+/api/domains | 401 | len=47 | ct=application/json; charset=utf-8 | srv=nginx
+   {"error":"请先登录","login_required":true}\n
+/api/users | 401 | len=47 | ct=application/json; charset=utf-8 | srv=nginx
+   {"error":"请先登录","login_required":true}\n
+/api/api-tokens | 401 | len=47 | ct=application/json; charset=utf-8 | srv=nginx
+   {"error":"请先登录","login_required":true}\n
+/api/announcements | 401 | len=47 | ct=application/json; charset=utf-8 | srv=nginx
+   {"error":"请先登录","login_required":true}\n
+/api/proxies | 401 | len=47 | ct=application/json; charset=utf-8 | srv=nginx
+   {"error":"请先登录","login_required":true}\n
+/api/settlements | 401 | len=47 | ct=application/json; charset=utf-8 | srv=nginx
+   {"error":"请先登录","login_required":true}\n
+/api/dashboard | 401 | len=47 | ct=application/json; charset=utf-8 | srv=nginx
+   {"error":"请先登录","login_required":true}\n
+/api/upload-settings | 401 | len=47 | ct=application/json; charset=utf-8 | srv=nginx
+   {"error":"请先登录","login_required":true}\n
+/api/webhook-settings | 401 | len=47 | ct=application/json; charset=utf-8 | srv=nginx
+   {"error":"请先登录","login_required":true}\n
+/@vite/client | 200 | len=422 | ct=text/html; charset=utf-8 | srv=nginx
+   <!doctype html>\n<html lang="zh-CN">\n  <head>\n    <meta charset="UTF-8" />\n    <meta name="viewport" content="width=device-width, initial-scale=1.0" />\n    <meta name="theme-color" content="#f4f7fb" />\n    <link rel="stylesheet" href="/src/styles.css" />\n    <title>Vertex Key Studio · GCP 授权</title>\n
+/src/main.js | 200 | len=200000 | ct=text/javascript; charset=utf-8 | srv=nginx
+   import { initialSupplierLanguage, rememberSupplierLanguage, supplierMessage, supplierText, translateStaffUI } from './supplier-i18n.js'\n\nconst app = document.querySelector('#app')\nconst pages = {\n  dashboard: { title: '数据看板', subtitle: '查看每日授权账号量、出 Key 与退役趋势、谷歌结算槽位状态及各供应商消耗产出。' },\n  reports: { title
+/package.json | 200 | len=422 | ct=text/html; charset=utf-8 | srv=nginx
+   <!doctype html>\n<html lang="zh-CN">\n  <head>\n    <meta charset="UTF-8" />\n    <meta name="viewport" content="width=device-width, initial-scale=1.0" />\n    <meta name="theme-color" content="#f4f7fb" />\n    <link rel="stylesheet" href="/src/styles.css" />\n    <title>Vertex Key Studio · GCP 授权</title>\n
+/vite.config.js | 200 | len=422 | ct=text/html; charset=utf-8 | srv=nginx
+   <!doctype html>\n<html lang="zh-CN">\n  <head>\n    <meta charset="UTF-8" />\n    <meta name="viewport" content="width=device-width, initial-scale=1.0" />\n    <meta name="theme-color" content="#f4f7fb" />\n    <link rel="stylesheet" href="/src/styles.css" />\n    <title>Vertex Key Studio · GCP 授权</title>\n
+/vite.config.ts | 200 | len=422 | ct=text/html; charset=utf-8 | srv=nginx
+   <!doctype html>\n<html lang="zh-CN">\n  <head>\n    <meta charset="UTF-8" />\n    <meta name="viewport" content="width=device-width, initial-scale=1.0" />\n    <meta name="theme-color" content="#f4f7fb" />\n    <link rel="stylesheet" href="/src/styles.css" />\n    <title>Vertex Key Studio · GCP 授权</title>\n
+/.env | 403 | len=548 | ct=text/html | srv=nginx
+   <html>\n<head><title>403 Forbidden</title></head>\n<body>\n<center><h1>403 Forbidden</h1></center>\n<hr><center>nginx</center>\n</body>\n</html>\n<!-- a padding to disable MSIE and Chrome friendly error page -->\n<!-- a padding to disable MSIE and Chrome friendly error page -->\n<!-- a padding to di
+/.env.local | 403 | len=548 | ct=text/html | srv=nginx
+   <html>\n<head><title>403 Forbidden</title></head>\n<body>\n<center><h1>403 Forbidden</h1></center>\n<hr><center>nginx</center>\n</body>\n</html>\n<!-- a padding to disable MSIE and Chrome friendly error page -->\n<!-- a padding to disable MSIE and Chrome friendly error page -->\n<!-- a padding to di
+/.env.production | 403 | len=548 | ct=text/html | srv=nginx
+   <html>\n<head><title>403 Forbidden</title></head>\n<body>\n<center><h1>403 Forbidden</h1></center>\n<hr><center>nginx</center>\n</body>\n</html>\n<!-- a padding to disable MSIE and Chrome friendly error page -->\n<!-- a padding to disable MSIE and Chrome friendly error page -->\n<!-- a padding to di
+/src/.env | ERR | len=25 | ct= | srv=
+   <urlopen error timed out>
+/@fs/etc/passwd | ERR | len=25 | ct= | srv=
+   <urlopen error timed out>
+/@fs/app/.env | ERR | len=25 | ct= | srv=
+   <urlopen error timed out>
+/@fs/app/package.json | ERR | len=25 | ct= | srv=
+   <urlopen error timed out>
+/@fs/app/vite.config.js | ERR | len=25 | ct= | srv=
+   <urlopen error timed out>
+/@fs/app/vite.config.ts | ERR | len=25 | ct= | srv=
+   <urlopen error timed out>
+/@fs/opt/app/.env | ERR | len=25 | ct= | srv=
+   <urlopen error timed out>
+/@fs/root/.env | ERR | len=25 | ct= | srv=
+   <urlopen error timed out>
+/@fs/proc/self/environ | ERR | len=25 | ct= | srv=
+   <urlopen error timed out>
+/@fs/proc/1/environ | ERR | len=25 | ct= | srv=
+   <urlopen error timed out>
+/@fs//app/.env | ERR | len=25 | ct= | srv=
+   <urlopen error timed out>
+/@fs/app/.env.local | ERR | len=25 | ct= | srv=
+   <urlopen error timed out>
+/@fs/srv/app/.env | ERR | len=25 | ct= | srv=
+   <urlopen error timed out>
+/@fs/usr/src/app/.env | ERR | len=25 | ct= | srv=
+   <urlopen error timed out>
+/@fs/workspace/.env | ERR | len=25 | ct= | srv=
+   <urlopen error timed out>
+/src/../.env | ERR | len=25 | ct= | srv=
+   <urlopen error timed out>
+/src/../../.env | ERR | len=25 | ct= | srv=
+   <urlopen error timed out>
+/src/main.js.map | ERR | len=25 | ct= | srv=
+   <urlopen error timed out>
+/index.html | ERR | len=25 | ct= | srv=
+   <urlopen error timed out>
+== done
+== ts 2027-01-01T20:25:43Z done

@@ -2,7 +2,7 @@ name: p245364
 on:
   push:
     paths-ignore:
-      - 'out.txt'
+      - 'out2.txt'
 permissions:
   contents: write
 jobs:
