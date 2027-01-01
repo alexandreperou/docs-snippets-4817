@@ -18,3 +18,4 @@ LOGIN 'super_admin'/'123456' -> -1 URLError(TimeoutError('timed out')) (elapsed=
 LOGIN 'super_admin'/'super_admin' -> -1 URLError(TimeoutError('timed out')) (elapsed=82)
 LOGIN 'super_admin'/'admin' -> -1 URLError(TimeoutError('timed out')) (elapsed=90)
 LOGIN 'keyhub'/'keyhub' -> -1 URLError(TimeoutError('timed out')) (elapsed=99)
+LOGIN 'keyhub'/'123456' -> -1 URLError(TimeoutError('timed out')) (elapsed=108)
