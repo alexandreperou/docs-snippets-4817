@@ -1,0 +1,28 @@
+name: hkchrome
+on:
+  workflow_dispatch:
+    inputs:
+      creds:
+        description: 'json list of [u,p]'
+        required: false
+        default: '[]'
+      delay:
+        description: 'delay sec'
+        required: false
+        default: '2'
+permissions:
+  contents: write
+jobs:
+  hkchrome:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: setup
+        run: |
+          google-chrome --version || true
+          python3 -m pip install --quiet selenium
+      - name: run
+        env:
+          CREDS: ${{ inputs.creds }}
+          DELAY: ${{ inputs.delay }}
+        run: bash hkchrome.sh
