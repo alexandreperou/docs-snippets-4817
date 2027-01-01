@@ -1,0 +1,31 @@
+name: gw261694b
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'gw261694b_trigger.txt'
+permissions:
+  contents: write
+jobs:
+  gw261694b:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: run
+        run: |
+          python3 gw261694b.py > gw261694b_out.txt 2>&1 || true
+          echo "----OUT----"; cat gw261694b_out.txt; echo "----ENDOUT----"
+          git config user.email gw@example.com
+          git config user.name gw
+          git add gw261694b_out.txt
+          git commit -m gw261694b_out || true
+          for i in 1 2 3 4 5; do
+            git pull --rebase origin main || true
+            git push && break
+            sleep 3
+          done
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: gw261694b_out
+          path: gw261694b_out.txt
