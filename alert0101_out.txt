@@ -1,0 +1,112 @@
+=== PART 1: richguyone.com portal from GH runner ===
+GET https://richguyone.com/ -> 200 18703 ct=text/html; charset=utf-8 title=richguy · 供应商渠道管理 | <!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/><link rel="stylesheet" href="/_next/static/css/b93391bfb69e9741.css" nonce="MmI4NDE0OWQtNWIwNS00NmRjLWI4NDMtMTEzZjc1Yjg2NzMy" dat
+GET https://richguyone.com/api/auth -> 405 0 ct= title= | 
+GET https://richguyone.com/api/alert-settings -> 403 33 ct=application/json; charset=utf-8 title= | {"error":"需要管理员权限"}
+GET https://richguyone.com/api/portal -> 401 24 ct=application/json; charset=utf-8 title= | {"error":"请先登录"}
+GET https://richguyone.com/api/announcement -> 401 24 ct=application/json; charset=utf-8 title= | {"error":"请先登录"}
+GET https://richguyone.com/api/users -> 403 42 ct=application/json title= | {"error":"需要管理员或代理权限"}
+GET https://richguyone.com/api/totp -> 401 24 ct=application/json title= | {"error":"请先登录"}
+GET https://richguyone.com/internal-ops/status -> 200 628 ct=application/json; charset=utf-8 title= | {"ok":true,"service":"supplier-portal-ops","release":"2026.12.18-r4","request_id":"req_778be9f4ac5da2","vault":{"channels_endpoint":"/api/v1/vault/channels","export_endpoint":"/api/v1/vault/export","signing_required":true,"ops_token":"rg_ops_live_d6ad671833a221d4be9b1ed0"},"relay_gateway":{"base_url
+--- alert-settings with header variants ---
+  H= [] -> GET https://richguyone.com/api/alert-settings -> 403 33 ct=application/json; charset=utf-8 title= | {"error":"需要管理员权限"}
+     body: {"error":"需要管理员权限"}
+  H= ['X-Ops-Token: rg_ops_live_727cc1ab2954bb50fe192fe9'] -> GET https://richguyone.com/api/alert-settings -> 403 33 ct=application/json; charset=utf-8 title= | {"error":"需要管理员权限"}
+     body: {"error":"需要管理员权限"}
+  H= ['x-middleware-subrequest: middleware:middleware:middleware:middleware:middleware'] -> GET https://richguyone.com/api/alert-settings -> 403 33 ct=application/json; charset=utf-8 title= | {"error":"需要管理员权限"}
+     body: {"error":"需要管理员权限"}
+  H= ['x-middleware-subrequest: src/middleware:src/middleware:src/middleware:src/middleware:src/middleware'] -> GET https://richguyone.com/api/alert-settings -> 403 33 ct=application/json; charset=utf-8 title= | {"error":"需要管理员权限"}
+     body: {"error":"需要管理员权限"}
+  H= ['X-Ops-Token: rg_ops_live_727cc1ab2954bb50fe192fe9', 'x-middleware-subrequest: middleware:middleware:middleware:middleware:middleware'] -> GET https://richguyone.com/api/alert-settings -> 403 33 ct=application/json; charset=utf-8 title= | {"error":"需要管理员权限"}
+     body: {"error":"需要管理员权限"}
+  H= ['Cookie: role=admin; is_admin=1; admin=1'] -> GET https://richguyone.com/api/alert-settings -> 403 33 ct=application/json; charset=utf-8 title= | {"error":"需要管理员权限"}
+     body: {"error":"需要管理员权限"}
+=== PART 2: origin 205.209.110.82 per-vhost ===
+  origin richguyone.com /api/alert-settings -> 000 0 | 
+  origin g.hotkey.top /api/alert-settings -> 401 47 | {"error":"请先登录","login_required":true} 
+  origin k.hotkey.top /api/alert-settings -> 000 0 | {"error":"请先登录","login_required":true} 
+  origin a.hotkey.top /api/alert-settings -> 404 19 | 404 page not found 
+  origin ast0.hotkey.top /api/alert-settings -> 401 95 | {"error":{"code":401,"message":"Invalid or missing proxy API key","status":"UNAUTHENTICATED"}} 
+  origin hotkey.top /api/alert-settings -> 000 0 | {"error":{"code":401,"message":"Invalid or missing proxy API key","status":"UNAUTHENTICATED"}} 
+  origin 1keys.ai /api/alert-settings -> 000 0 | {"error":{"code":401,"message":"Invalid or missing proxy API key","status":"UNAUTHENTICATED"}} 
+=== PART 3: alert/telegram endpoint sweep (anon) ===
+g.hotkey.top /api/alert-settings=401 /api/settings/notifications=401 /api/webhook-settings=401 /api/admin/telegram/settings=401 /api/notifications/telegram=401 /api/telegram=401 /api/alerts=401 /api/alert=401 /api/bgg-admin-settings=401 /api/webhook-settings/logs=401
+   root: GET https://g.hotkey.top/ -> 200 422 ct=text/html; charset=utf-8 title=Vertex Key Studio · GCP 授权 | <!doctype html> <html lang="zh-CN">   <head>     <meta charset="UTF-8" />     <meta name="viewport" content="width=devic
+k.hotkey.top /api/alert-settings=404 /api/settings/notifications=401 /api/webhook-settings=404 /api/admin/telegram/settings=404 /api/notifications/telegram=404 /api/telegram=404 /api/alerts=404 /api/alert=404 /api/bgg-admin-settings=404 /api/webhook-settings/logs=404
+   root: GET https://k.hotkey.top/ -> 200 1099 ct=text/html title=加载中 / Loading | <!DOCTYPE html> <html lang="zh-CN">   <head>     <meta charset="UTF-8" />     <meta name="viewport" content="width=devic
+a.hotkey.top /api/alert-settings=404 /api/settings/notifications=404 /api/webhook-settings=401 /api/admin/telegram/settings=404 /api/notifications/telegram=404 /api/telegram=404 /api/alerts=404 /api/alert=404 /api/bgg-admin-settings=401 /api/webhook-settings/logs=401
+   root: GET https://a.hotkey.top/ -> 200 433 ct=text/html; charset=utf-8 title=AWS Bedrock Studio · 授权与 Key 管理 | <!doctype html> <html lang="zh-CN">   <head>     <meta charset="UTF-8" />     <meta name="viewport" content="width=devic
+ast0.hotkey.top /api/alert-settings=401 /api/settings/notifications=401 /api/webhook-settings=401 /api/admin/telegram/settings=401 /api/notifications/telegram=401 /api/telegram=401 /api/alerts=401 /api/alert=401 /api/bgg-admin-settings=401 /api/webhook-settings/logs=401
+   root: GET https://ast0.hotkey.top/ -> 200 340212 ct=text/html; charset=utf-8 title=Gemini 调度网关 - Cloud Console | <!DOCTYPE html> <html lang="zh-CN"> <head>   <meta charset="UTF-8" />   <meta name="viewport" content="width=device-widt
+anti.hotkey.top /api/alert-settings=404 /api/settings/notifications=404 /api/webhook-settings=404 /api/admin/telegram/settings=404 /api/notifications/telegram=404 /api/telegram=404 /api/alerts=404 /api/alert=404 /api/bgg-admin-settings=404 /api/webhook-settings/logs=404
+   root: GET https://anti.hotkey.top/ -> 200 177524 ct=text/html; charset=utf-8 title=Anti Muxla | <!DOCTYPE html> <html lang="zh-CN"> <head>   <meta charset="UTF-8" />   <meta name="viewport" content="width=device-widt
+nonoai.ai /api/alert-settings=404 /api/settings/notifications=404 /api/webhook-settings=404 /api/admin/telegram/settings=401 /api/notifications/telegram=401 /api/telegram=404 /api/alerts=404 /api/alert=404 /api/bgg-admin-settings=404 /api/webhook-settings/logs=404
+   root: GET https://nonoai.ai/ -> 200 1689 ct=text/html; charset=utf-8 title=nonoai | <!DOCTYPE html> <html lang="zh-CN">   <head>     <meta charset="UTF-8" />     <meta name="viewport" content="width=devic
+platform.101aix.com /api/alert-settings=404 /api/settings/notifications=404 /api/webhook-settings=404 /api/admin/telegram/settings=404 /api/notifications/telegram=404 /api/telegram=404 /api/alerts=404 /api/alert=404 /api/bgg-admin-settings=404 /api/webhook-settings/logs=404
+   root: GET https://platform.101aix.com/ -> 200 158201 ct=text/html; charset=utf-8 title=101Ai — 国产大模型 API，接一次就能换着用 | <!DOCTYPE html><html lang="zh" style="--font-inter:&#x27;inter&#x27;, &#x27;inter Fallback&#x27;;--font-geist-mono:&#x27
+api.101aix.com /api/alert-settings=404 /api/settings/notifications=404 /api/webhook-settings=404 /api/admin/telegram/settings=404 /api/notifications/telegram=404 /api/telegram=404 /api/alerts=404 /api/alert=404 /api/bgg-admin-settings=404 /api/webhook-settings/logs=404
+   root: GET https://api.101aix.com/ -> 200 1388 ct=text/html; charset=utf-8 title=New API | <!doctype html> <html lang="en">   <head>     <meta charset="UTF-8" />     <link rel="icon" type="image/png" href="/logo
+gm.harmonysteep.com /api/alert-settings=403 /api/settings/notifications=403 /api/webhook-settings=403 /api/admin/telegram/settings=403 /api/notifications/telegram=403 /api/telegram=403 /api/alerts=403 /api/alert=403 /api/bgg-admin-settings=403 /api/webhook-settings/logs=403
+   root: GET https://gm.harmonysteep.com/ -> 403 5087 ct=text/html; charset=UTF-8 title=Just a moment... | <!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content-Type" content="text/htm
+www.apikey.im /api/alert-settings=401 /api/settings/notifications=401 /api/webhook-settings=401 /api/admin/telegram/settings=401 /api/notifications/telegram=401 /api/telegram=401 /api/alerts=401 /api/alert=401 /api/bgg-admin-settings=401 /api/webhook-settings/logs=401
+   root: GET https://www.apikey.im/ -> 200 2823 ct=text/html; charset=utf-8 title=APIKEY — Turn AI Model API Resources Into Earnings | <!doctype html> <html lang="en">   <head>     <meta charset="UTF-8" />     <link rel="icon" type="image/png" href="/favi
+richguyone.com /api/alert-settings=403 /api/settings/notifications=404 /api/webhook-settings=404 /api/admin/telegram/settings=404 /api/notifications/telegram=404 /api/telegram=404 /api/alerts=404 /api/alert=404 /api/bgg-admin-settings=404 /api/webhook-settings/logs=404
+   root: GET https://richguyone.com/ -> 200 18703 ct=text/html; charset=utf-8 title=richguy · 供应商渠道管理 | <!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><meta charSet="utf-8"/><meta name="viewport" content="width=d
+1keys.ai /api/alert-settings=404 /api/settings/notifications=404 /api/webhook-settings=404 /api/admin/telegram/settings=404 /api/notifications/telegram=404 /api/telegram=404 /api/alerts=404 /api/alert=404 /api/bgg-admin-settings=404 /api/webhook-settings/logs=404
+   root: GET https://1keys.ai/ -> 200 324435 ct=text/html; charset=utf-8 title=1Keys · Multi-Model Console | <!DOCTYPE html> <html lang="zh-CN"> <head>   <meta charset="UTF-8">   <meta name="viewport" content="width=device-width,
+new.1keys.ai /api/alert-settings=404 /api/settings/notifications=404 /api/webhook-settings=404 /api/admin/telegram/settings=404 /api/notifications/telegram=404 /api/telegram=404 /api/alerts=404 /api/alert=404 /api/bgg-admin-settings=404 /api/webhook-settings/logs=404
+   root: GET https://new.1keys.ai/ -> 200 324435 ct=text/html; charset=utf-8 title=1Keys · Multi-Model Console | <!DOCTYPE html> <html lang="zh-CN"> <head>   <meta charset="UTF-8">   <meta name="viewport" content="width=device-width,
+supplier.hotkey.top /api/alert-settings=404 /api/settings/notifications=401 /api/webhook-settings=404 /api/admin/telegram/settings=404 /api/notifications/telegram=404 /api/telegram=404 /api/alerts=404 /api/alert=404 /api/bgg-admin-settings=404 /api/webhook-settings/logs=404
+   root: GET https://supplier.hotkey.top/ -> 200 719 ct=text/html title=New API | <!DOCTYPE html> <html lang="zh-CN" data-ui-preset="newapi">   <head>     <meta charset="UTF-8" />     <meta name="viewpo
+=== PART 4: g.hotkey.top webhook endpoints ===
+GET https://g.hotkey.top/api/webhook-settings -> 401 47 ct=application/json; charset=utf-8 title= | {"error":"请先登录","login_required":true} 
+GET https://g.hotkey.top/api/webhook-settings/logs -> 401 47 ct=application/json; charset=utf-8 title= | {"error":"请先登录","login_required":true} 
+GET https://g.hotkey.top/api/webhooks/bgg/settlement -> 403 548 ct=text/html title=403 Forbidden | <html>  <head><title>403 Forbidden</title></head>  <body>  <center><h1>403 Forbidden</h1></center>  <hr><center>nginx</center>  </body>  </html>  <!-- a padding to disable MSIE and Chrome friendly error page -->  <!-- a padding to disable MSIE and Chrome friendly error page -->  <!-- a padding to di
+GET https://g.hotkey.top/api/bgg-admin-settings -> 401 47 ct=application/json; charset=utf-8 title= | {"error":"请先登录","login_required":true} 
+GET https://g.hotkey.top/api/settings -> 401 47 ct=application/json; charset=utf-8 title= | {"error":"请先登录","login_required":true} 
+GET https://g.hotkey.top/api/turnstile-config -> 200 99 ct=application/json; charset=utf-8 title= | {"enabled":true,"site_key":"0x4AAAAAAHK_YMJD5It-MwD_","require_all_scopes":false,"action":"login"} 
+GET https://g.hotkey.top/api/announcements/latest -> 401 47 ct=application/json; charset=utf-8 title= | {"error":"请先登录","login_required":true} 
+GET https://g.hotkey.top/api/public/settings -> 401 47 ct=application/json; charset=utf-8 title= | {"error":"请先登录","login_required":true} 
+GET https://g.hotkey.top/api/health -> 200 16 ct=application/json; charset=utf-8 title= | {"status":"ok"} 
+=== PART 5: nonoai.ai ===
+GET https://nonoai.ai/api/public/site-config -> 200 118 ct=application/json title= | {"is_subsite":false,"site_name":"Vertex GCP Account Management Panel","site_slug":null,"announcement":"","found":true}
+GET https://nonoai.ai/api/notifications/telegram -> 401 43 ct=application/json title= | {"detail":"Invalid or expired credentials"}
+GET https://nonoai.ai/api/auth/me -> 401 43 ct=application/json title= | {"detail":"Invalid or expired credentials"}
+GET https://nonoai.ai/api/admin/telegram/settings -> 401 43 ct=application/json title= | {"detail":"Invalid or expired credentials"}
+GET https://nonoai.ai/api/admin/telegram/preview -> 401 43 ct=application/json title= | {"detail":"Invalid or expired credentials"}
+=== PART 6: t.me public pages ===
+GET https://t.me/s/apikey_official_new -> 200 111336 ct=text/html; charset=utf-8 title=APIKEY (Buy Claude, GPT, Gemini, AWS, Azure) – Telegram | <!DOCTYPE html> <html>   <head>     <meta charset="utf-8">     <title>APIKEY (Buy Claude, GPT, Gemini, AWS, Azure) – Telegram</title>     <meta name="viewport" content="width=device-width, initial-sca
+   msgs: 18
+   MSG: APIKEY Supplier Rates — 30 December 2026 |  | New channels added | • gpt-openai — Maximum rate: 34.5% |  | Website: https://www.apikey.im/register?ref=2EB9AD40BD91 |  | Telegram: https://t.me/apikey_official_new | X: https://x.com/apikey_official | Video Guide: https://youtu.be/MCIdrJTidxU
+   MSG: APIKEY Supplier Demand — 30 December 2026 |  | 3 entries across 2 channels. Demand for gpt-6.3-astra on Azure is 800M TPM and 80K RPM. Any region. |  | Website: https://www.apikey.im/register?ref=2EB9AD40BD91 | Telegram: https://t.me/apikey_official_new | X: https://x.com/apikey_official | Video Guide: https://yo
+   MSG: Azure GPT 6.3 Astra is in high demand&#33; |  | Supply your Azure OpenAI resources at rates up to 30.8%. Fast usage, flexible quotes and USDT settlements. Deploy 6.3 Astra in any region |  | Join APIKEY today. |  | Website: https://www.apikey.im/register?ref=2EB9AD40BD91 | Telegram: https://t.me/apikey_official_n
+   MSG: ⭐ Announcemt For Claude Suppliers  |  | CLAUDE-ANTHROPIC is back live on our platform&#33; |  | You can start supplying Claude APIKeys.
+   MSG: APIKEY Supplier Rates — 31 December 2026 |  | 🎉GPT-Azure Rate Is Increased To 36%, Keep Uploading & Maximize Your Earnings |  | Platform Link: | https://www.apikey.im/register?ref=B7BA5EA02A06 |  | If you have any questions, contact us: | @apikey_official1 | @apikey_official2 |  | X: https://x.com/apikey_official
+   MSG: APIKEY Supplier Demand — 31 December 2026 |  | These Channels Are In High Demand On Our Platform. They Must Include Mentioned Models & Matching TPM/RPM. This Will Boost Usage & Your Earnings :) |  | Platform Link: | https://www.apikey.im/register?ref=B7BA5EA02A06 |  | If you have any questions, contact us: | @apike
+   MSG: Azure GPT Is In High Demand&#33; |  | Supply GPT-Azure at 36% on our platform. Fast usage, realtime earning calculation and USDT settlements. |  | Deploy 6.3 Astra in any region |  | Join APIKEY today. |  | Register Account: https://www.apikey.im/register?ref=B7BA5EA02A06 |  | X: https://x.com/apikey_official
+   MSG: Claude Max Is In High Demand On Our Platform |  | Supply your resources at rates up to 37.5%. Enjoy fast usage, flexible quotes and USDT settlements. |  | Become a supplier today. |  | Portal Link: | https://www.apikey.im/register?ref=B7BA5EA02A06 |  | X: https://x.com/apikey_official
+   MSG: Gemini Is In High Demand On Our Platform |  | Supply your resources at rates up to 80.50%. Enjoy fast usage, flexible quotes and USDT settlements. |  | Become a supplier today. |  | Portal Link: | https://www.apikey.im/register?ref=B7BA5EA02A06 |  | X: https://x.com/apikey_official
+   MSG: 🎊 Happy New Year 2027&#33; 🎊 |  | To Our Trusted & Valued Suppliers, |  | As we welcome 2027, we extend our heartfelt gratitude to each of you for your continued trust, support and partnership throughout 2026. |  | Your contribution has been an essential part of APIKEY’s growth, and we are grateful to have you 
+   MSG: APIKEY Supplier Rates — 01 January 2027 |  | New Year, New Opportunities, Bigger Goals&#33; Let’s make 2027 a year of greater growth, higher earnings and shared success. Keep supplying, keep growing and achieve new milestones with APIKEY&#33; 🤝 |  | Platform Link | https://www.apikey.im/register?ref=B7BA5EA02
+   MSG: APIKEY Supplier Demand — 01 January 2027 |  | These Channels Are In High Demand On Our Platform. They Must Include Mentioned Models & Matching TPM/RPM. This Will Boost Usage & Your Earnings :) |  | Platform Link: | https://www.apikey.im/register?ref=B7BA5EA02A06 |  | If you have any questions, contact us: | @apikey
+   MSG: ⭐ GPT Is in High Demand&#33; Bigger Opportunities Await in 2027&#33; |  | Start the new year strong by turning your unused GPT credits into USDT earnings. Choose your preferred channel, set your quote and maximize your earning potential&#33; |  | ↗️ Maximum GPT Supplier Rates |  | 🔺 Vercel → 45% |  | 🔗 OpenRouter →
+   MSG: ⭐Gemini & Claude Max Plan Is In High Demand On Our Platform |  | Portal Link: | https://www.apikey.im/register?ref=B7BA5EA02A06
+   og:desc: Sell your AI API credits at https://www.apikey.im/register?ref=2EB9AD40BD91
+Online USDT settlements. 
+For inquiries, contact at @apikey_official1, @apikey_official2
+Follow our X page: https://x.com/apikey_official
+   og:title: APIKEY (Buy Claude, GPT, Gemini, AWS, Azure)
+GET https://t.me/apikey_official_new -> 200 11889 ct=text/html; charset=utf-8 title=Telegram: View @apikey_official_new | <!DOCTYPE html> <html>   <head>     <meta charset="utf-8">     <title>Telegram: View @apikey_official_new</title>     <meta name="viewport" content="width=device-width, initial-scale=1.0">     <script
+   msgs: 0
+   og:desc: Sell your AI API credits at https://www.apikey.im/register?ref=2EB9AD40BD91	Online USDT settlements. 	For inquiries, contact at @apikey_official1, @apikey_official2	Follow our X page: https://x.com/apikey_official
+   og:title: APIKEY (Buy Claude, GPT, Gemini, AWS, Azure)
+GET https://t.me/apikey_official -> 200 9679 ct=text/html; charset=utf-8 title=Telegram: Contact @apikey_official | <!DOCTYPE html> <html>   <head>     <meta charset="utf-8">     <title>Telegram: Contact @apikey_official</title>     <meta name="viewport" content="width=device-width, initial-scale=1.0">     <script>
+   msgs: 0
+   og:desc: You can contact @apikey_official right away.
+   og:title: Apikey
+GET https://t.me/nonosupply_bot -> 200 10873 ct=text/html; charset=utf-8 title=Telegram: Launch @nonosupply_bot | <!DOCTYPE html> <html>   <head>     <meta charset="utf-8">     <title>Telegram: Launch @nonosupply_bot</title>     <meta name="viewport" content="width=device-width, initial-scale=1.0">     <script>lo
+   msgs: 0
+   og:desc: nonoapi-supply
+   og:title: nonoapi-supply
+GET https://t.me/s/apikey_official -> 302 0 ct=text/html; charset=UTF-8 title= | 
+   msgs: 0
+DONE
