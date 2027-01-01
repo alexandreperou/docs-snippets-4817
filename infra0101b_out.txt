@@ -1,0 +1,43 @@
+=== 1. richguyone from runner
+https://richguyone.com/ | HTTP/2 200  CODE:200 SIZE:18703 | <!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><meta charSet="utf-8"/><meta name="viewpo
+https://richguyone.com/robots.txt | HTTP/2 200  CODE:200 SIZE:210 | User-Agent: * Disallow: /internal-ops/status Disallow: /api/v1/vault/channels Disallow: /api/v1/sett
+https://richguyone.com/.git/HEAD | HTTP/2 200  CODE:200 SIZE:21 | ref: refs/heads/main 
+https://richguyone.com/.git/config | HTTP/2 200  CODE:200 SIZE:299 | [core] 	repositoryformatversion = 0 	filemode = true 	bare = false 	logallrefupdates = true [remote 
+https://richguyone.com/.git/index | HTTP/2 404  CODE:404 SIZE:8459 | <!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><meta charSet="utf-8"/><meta name="viewpo
+https://richguyone.com/.git/packed-refs | HTTP/2 404  CODE:404 SIZE:8465 | <!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><meta charSet="utf-8"/><meta name="viewpo
+https://richguyone.com/.git/logs/HEAD | HTTP/2 404  CODE:404 SIZE:8467 | <!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><meta charSet="utf-8"/><meta name="viewpo
+https://richguyone.com/.git/info/refs?service=git-upload-pack | HTTP/2 404  CODE:404 SIZE:8515 | <!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><meta charSet="utf-8"/><meta name="viewpo
+=== 2. hotkey vhost pages via 205.209.110.82
+--- g.hotkey.top/: HTTP/1.1 200 OK || Server: nginx || Content-Type: text/html; charset=utf-8 || X-Content-Type-Options: nosniff || X-Frame-Options: DENY
+   BODY: <!doctype html> <html lang="zh-CN">   <head>     <meta charset="UTF-8" />     <meta name="viewport" content="width=device-width, initial-scale=1.0" />     <meta name="theme-color" content="#f4f7fb" />     <link rel="stylesheet" href="/src/styles.css" />     <title>Vertex Key Studio · GCP 授权</title> 
+--- g.hotkey.top/config.json: HTTP/1.1 200 OK || Server: nginx || Content-Type: text/html; charset=utf-8 || X-Content-Type-Options: nosniff || X-Frame-Options: DENY
+   BODY: <!doctype html> <html lang="zh-CN">   <head>     <meta charset="UTF-8" />     <meta name="viewport" content="width=device-width, initial-scale=1.0" />     <meta name="theme-color" content="#f4f7fb" />     <link rel="stylesheet" href="/src/styles.css" />     <title>Vertex Key Studio · GCP 授权</title> 
+--- a.hotkey.top/: HTTP/1.1 200 OK || Server: nginx || Content-Type: text/html; charset=utf-8
+   BODY: <!doctype html> <html lang="zh-CN">   <head>     <meta charset="UTF-8" />     <meta name="viewport" content="width=device-width, initial-scale=1.0" />     <meta name="theme-color" content="#f4f7fb" />     <link rel="stylesheet" href="/src/styles.css" />     <title>AWS Bedrock Studio · 授权与 Key 管理</ti
+--- ast0.hotkey.top/: HTTP/1.1 200 OK || Server: nginx || Content-Type: text/html; charset=utf-8 || X-Content-Type-Options: nosniff || X-Frame-Options: DENY
+   BODY: <!DOCTYPE html> <html lang="zh-CN"> <head>   <meta charset="UTF-8" />   <meta name="viewport" content="width=device-width, initial-scale=1.0" />   <title>Gemini 调度网关 - Cloud Console</title>   <style>     :root {       --bg: #f8f9fa;       --surface: #ffffff;       --surface-hover: #f1f3f4;       --b
+=== 3. SNI error detail
+SNI hotkey.top -> Compression: NONE Expansion: NONE No ALPN negotiated Early data was not sent Verify return code: 0 (ok) --- 
+SNI x.hotkey.top -> Compression: NONE Expansion: NONE No ALPN negotiated Early data was not sent Verify return code: 0 (ok) --- 
+SNI www.hotkey.top -> Compression: NONE Expansion: NONE No ALPN negotiated Early data was not sent Verify return code: 0 (ok) --- 
+=== 4. HTTP 301 Location on 205.209.110.82
+['Server: nginx', 'Location: https://g.hotkey.top/']
+=== 5. SSH banners
+205.209.110.82 -> SSH-2.0-OpenSSH_10.2p1 Ubuntu-2ubuntu3.8
+38.145.220.252 -> SSH-2.0-OpenSSH_9.2p1 Debian-2+deb12u10
+35.209.141.132 -> SSH-2.0-OpenSSH_10.5p1 Ubuntu-1ubuntu3.1
+38.145.218.130 -> SSH-2.0-OpenSSH_9.6p1 Ubuntu-3ubuntu13.20
+47.88.78.218 -> SSH-2.0-OpenSSH_8.0
+=== 6. port sets other ips
+38.145.220.252 [22, 25, 80, 443]
+35.209.141.132 [22, 80, 443]
+38.145.218.130 [22, 80, 443, 9000]
+47.88.78.218 [22, 80, 443]
+=== 7. DNS
+portal.apikey.im -> 
+mail.apikey.im -> 
+test.apikey.im -> 104.21.64.157 172.67.186.171
+arth.loafhosts.com -> 172.66.41.27 172.66.42.229
+panel.loafhosts.com -> 80.244.15.2
+gm3.harmonysteep.com -> 104.26.10.128 104.26.11.128 172.67.69.169
+new.1keys.ai -> 104.21.50.117 172.67.206.20
