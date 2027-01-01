@@ -20,3 +20,5 @@ LOGIN lead/123456 -> -1 URLError(TimeoutError('timed out')) (t=322)
 LOGIN vendor/123456 -> -1 URLError(TimeoutError('timed out')) (t=347)
 LOGIN root/Root@123 -> -1 URLError(TimeoutError('timed out')) (t=372)
 LOGIN admin/admin123 -> -1 URLError(TimeoutError('timed out')) (t=397)
+DONE_ORACLE elapsed=407
+== ts 2027-01-01T19:35:05Z done
