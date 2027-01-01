@@ -42,3 +42,4 @@ ANON supplier-applications-pending-count /api/supplier-applications/pending-coun
 ANON stations-capabilities /api/stations/capabilities -> -1 URLError(TimeoutError('timed out'))
 ANON watched-customers /api/watched-customers -> -1 URLError(TimeoutError('timed out'))
 ANON settings-proxy-groups /api/settings/proxy-groups -> -1 URLError(TimeoutError('timed out'))
+ANON openapi-root /openapi/v1 -> -1 URLError(TimeoutError('timed out'))
