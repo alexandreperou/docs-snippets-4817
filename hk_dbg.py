@@ -8,26 +8,37 @@ o = Options()
 for a in ['--headless=new','--no-sandbox','--disable-dev-shm-usage','--disable-gpu','--window-size=1280,1000']:
     o.add_argument(a)
 o.add_experimental_option('excludeSwitches', ['enable-logging','enable-automation'])
-o.set_capability('goog:loggingPrefs', {'browser':'ALL','performance':'OFF'})
+o.set_capability('goog:loggingPrefs', {'browser':'ALL'})
 d = webdriver.Chrome(options=o)
 d.set_script_timeout(40)
 try:
-    for attempt in range(2):
-        d.get('https://g.hotkey.top/')
-        for i in range(40):
+    d.get('https://g.hotkey.top/')
+    time.sleep(4)
+    info = d.execute_script("""
+      var c=document.getElementById('login-turnstile-widget');
+      var r=c.getBoundingClientRect();
+      var sr=[]; 
+      (function walk(el){ if(!el) return; if(el.shadowRoot){ sr.push(el.shadowRoot.innerHTML.slice(0,200)); } el.querySelectorAll && el.querySelectorAll('*').forEach(walk); })(c);
+      return JSON.stringify({rect:{x:r.x,y:r.y,w:r.width,h:r.height}, html:c.innerHTML.slice(0,500), shadow:sr});
+    """)
+    out('INFO '+info[:1200])
+    j=json.loads(info); r=j['rect']
+    out('SHOT1')
+    d.save_screenshot('shot_before.png')
+    # try clicking checkbox positions
+    for off in [(28, 33), (30, r['h']/2), (60, r['h']/2), (150, r['h']/2)]:
+        x = r['x']+off[0]; y = r['y']+off[1]
+        d.execute_cdp_cmd('Input.dispatchMouseEvent', {'type':'mousePressed','x':x,'y':y,'button':'left','clickCount':1})
+        d.execute_cdp_cmd('Input.dispatchMouseEvent', {'type':'mouseReleased','x':x,'y':y,'button':'left','clickCount':1})
+        out('clicked %.1f,%.1f' % (x,y))
+        for i in range(10):
             time.sleep(1)
-            info = d.execute_script("""
-              var w=document.getElementById('login-turnstile-widget');
-              var ifr=Array.from(document.querySelectorAll('iframe')).map(f=>f.src||'');
-              var e=document.querySelector('input[name=\"cf-turnstile-response\"]');
-              return JSON.stringify({tt:typeof window.turnstile, wh:w?w.innerHTML.length:-1, val:e?e.value:'', ifr:ifr, title:document.title, err: (document.getElementById('login-error-slot')||{}).innerText||''});
-            """)
-            if i%5==0 or 'val' in info and '"val":"' in info and len(info.split('"val":"')[1])>0:
-                out('t=%d %s' % (i, info[:600]))
-            j=json.loads(info)
-            if j.get('val'): 
-                out('GOT TOKEN len=%d %s' % (len(j['val']), j['val'][:30])); break
-        out('CONSOLE: '+ json.dumps(d.get_log('browser'))[:1500])
-        if attempt==0: time.sleep(2)
+            v = d.execute_script("var e=document.querySelector('input[name=\"cf-turnstile-response\"]'); return e?e.value:'';")
+            if v:
+                out('GOT TOKEN len=%d %s' % (len(v), v[:50])); raise SystemExit if False else Exception('done')
+        out('no token after click')
+    out('final val=' + str(d.execute_script("var e=document.querySelector('input[name=\"cf-turnstile-response\"]'); return e?e.value:'';")))
+    out('CONSOLE ' + json.dumps(d.get_log('browser'))[:800])
 finally:
-    d.quit()
+    try: d.quit()
+    except: pass
