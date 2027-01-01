@@ -1,0 +1,88 @@
+=== PART A: HTTP vhost on 205.209.110.82 (plain)
+http g.hotkey.top -> 301 sz=162 srv=nginx ct=text/html | <html>  <head><title>301 Moved Permanently</title></head>  <body>  <center><h1>301 Moved Permanently</h1></center>  <hr>
+http a.hotkey.top -> 301 sz=162 srv=nginx ct=text/html | <html>  <head><title>301 Moved Permanently</title></head>  <body>  <center><h1>301 Moved Permanently</h1></center>  <hr>
+http ast0.hotkey.top -> 301 sz=162 srv=nginx ct=text/html | <html>  <head><title>301 Moved Permanently</title></head>  <body>  <center><h1>301 Moved Permanently</h1></center>  <hr>
+http hotkey.top -> 000 sz=0 srv= ct= | <html>  <head><title>301 Moved Permanently</title></head>  <body>  <center><h1>301 Moved Permanently</h1></center>  <hr>
+http www.hotkey.top -> 000 sz=0 srv= ct= | <html>  <head><title>301 Moved Permanently</title></head>  <body>  <center><h1>301 Moved Permanently</h1></center>  <hr>
+http k.hotkey.top -> 000 sz=0 srv= ct= | <html>  <head><title>301 Moved Permanently</title></head>  <body>  <center><h1>301 Moved Permanently</h1></center>  <hr>
+http supplier.hotkey.top -> 000 sz=0 srv= ct= | <html>  <head><title>301 Moved Permanently</title></head>  <body>  <center><h1>301 Moved Permanently</h1></center>  <hr>
+http anti.hotkey.top -> 000 sz=0 srv= ct= | <html>  <head><title>301 Moved Permanently</title></head>  <body>  <center><h1>301 Moved Permanently</h1></center>  <hr>
+http 1keys.ai -> 000 sz=0 srv= ct= | <html>  <head><title>301 Moved Permanently</title></head>  <body>  <center><h1>301 Moved Permanently</h1></center>  <hr>
+http www.1keys.ai -> 000 sz=0 srv= ct= | <html>  <head><title>301 Moved Permanently</title></head>  <body>  <center><h1>301 Moved Permanently</h1></center>  <hr>
+http new.1keys.ai -> 000 sz=0 srv= ct= | <html>  <head><title>301 Moved Permanently</title></head>  <body>  <center><h1>301 Moved Permanently</h1></center>  <hr>
+http apikey.im -> 000 sz=0 srv= ct= | <html>  <head><title>301 Moved Permanently</title></head>  <body>  <center><h1>301 Moved Permanently</h1></center>  <hr>
+http www.apikey.im -> 000 sz=0 srv= ct= | <html>  <head><title>301 Moved Permanently</title></head>  <body>  <center><h1>301 Moved Permanently</h1></center>  <hr>
+http richguyone.com -> 000 sz=0 srv= ct= | <html>  <head><title>301 Moved Permanently</title></head>  <body>  <center><h1>301 Moved Permanently</h1></center>  <hr>
+http harmonysteep.com -> 000 sz=0 srv= ct= | <html>  <head><title>301 Moved Permanently</title></head>  <body>  <center><h1>301 Moved Permanently</h1></center>  <hr>
+http gm.harmonysteep.com -> 000 sz=0 srv= ct= | <html>  <head><title>301 Moved Permanently</title></head>  <body>  <center><h1>301 Moved Permanently</h1></center>  <hr>
+http gm3.harmonysteep.com -> 000 sz=0 srv= ct= | <html>  <head><title>301 Moved Permanently</title></head>  <body>  <center><h1>301 Moved Permanently</h1></center>  <hr>
+http loafhosts.com -> 000 sz=0 srv= ct= | <html>  <head><title>301 Moved Permanently</title></head>  <body>  <center><h1>301 Moved Permanently</h1></center>  <hr>
+http sharedny06.loafhosts.com -> 000 sz=0 srv= ct= | <html>  <head><title>301 Moved Permanently</title></head>  <body>  <center><h1>301 Moved Permanently</h1></center>  <hr>
+http arth.loafhosts.com -> 000 sz=0 srv= ct= | <html>  <head><title>301 Moved Permanently</title></head>  <body>  <center><h1>301 Moved Permanently</h1></center>  <hr>
+http panel.loafhosts.com -> 000 sz=0 srv= ct= | <html>  <head><title>301 Moved Permanently</title></head>  <body>  <center><h1>301 Moved Permanently</h1></center>  <hr>
+=== PART B: HTTPS vhost on 205.209.110.82 SNI
+https g.hotkey.top -> 200 sz=422 srv=nginx ct=text/html; charset=utf-8 | <!doctype html> <html lang="zh-CN">   <head>     <meta charset="UTF-8" />     <meta name="viewport" content="width=devic
+https a.hotkey.top -> 200 sz=433 srv=nginx ct=text/html; charset=utf-8 | <!doctype html> <html lang="zh-CN">   <head>     <meta charset="UTF-8" />     <meta name="viewport" content="width=devic
+https ast0.hotkey.top -> 200 sz=340212 srv=nginx ct=text/html; charset=utf-8 | <!DOCTYPE html> <html lang="zh-CN"> <head>   <meta charset="UTF-8" />   <meta name="viewport" content="width=device-widt
+https hotkey.top -> 000 sz=0 srv= ct= | <!DOCTYPE html> <html lang="zh-CN"> <head>   <meta charset="UTF-8" />   <meta name="viewport" content="width=device-widt
+https 1keys.ai -> 000 sz=0 srv= ct= | <!DOCTYPE html> <html lang="zh-CN"> <head>   <meta charset="UTF-8" />   <meta name="viewport" content="width=device-widt
+https www.1keys.ai -> 000 sz=0 srv= ct= | <!DOCTYPE html> <html lang="zh-CN"> <head>   <meta charset="UTF-8" />   <meta name="viewport" content="width=device-widt
+https apikey.im -> 000 sz=0 srv= ct= | <!DOCTYPE html> <html lang="zh-CN"> <head>   <meta charset="UTF-8" />   <meta name="viewport" content="width=device-widt
+https www.apikey.im -> 000 sz=0 srv= ct= | <!DOCTYPE html> <html lang="zh-CN"> <head>   <meta charset="UTF-8" />   <meta name="viewport" content="width=device-widt
+https richguyone.com -> 000 sz=0 srv= ct= | <!DOCTYPE html> <html lang="zh-CN"> <head>   <meta charset="UTF-8" />   <meta name="viewport" content="width=device-widt
+https harmonysteep.com -> 000 sz=0 srv= ct= | <!DOCTYPE html> <html lang="zh-CN"> <head>   <meta charset="UTF-8" />   <meta name="viewport" content="width=device-widt
+https gm.harmonysteep.com -> 000 sz=0 srv= ct= | <!DOCTYPE html> <html lang="zh-CN"> <head>   <meta charset="UTF-8" />   <meta name="viewport" content="width=device-widt
+https loafhosts.com -> 000 sz=0 srv= ct= | <!DOCTYPE html> <html lang="zh-CN"> <head>   <meta charset="UTF-8" />   <meta name="viewport" content="width=device-widt
+https sharedny06.loafhosts.com -> 000 sz=0 srv= ct= | <!DOCTYPE html> <html lang="zh-CN"> <head>   <meta charset="UTF-8" />   <meta name="viewport" content="width=device-widt
+https arth.loafhosts.com -> 000 sz=0 srv= ct= | <!DOCTYPE html> <html lang="zh-CN"> <head>   <meta charset="UTF-8" />   <meta name="viewport" content="width=device-widt
+=== PART C: ports on 205.209.110.82
+OPEN 22
+OPEN 80
+OPEN 443
+=== PART D: TLS cert 205.209.110.82
+SNI g.hotkey.top -> subject=CN=g.hotkey.top issuer=C=US, O=Let's Encrypt, CN=YE2 notBefore=Dec 14 09:12:05 2026 GMT notAfter=Mar 14 09:12:04 2027 GMT X509v3 Subject Alternative Name:      DNS:g.hotkey.top 
+SNI 1keys.ai -> 
+SNI apikey.im -> 
+SNI sharedny06.loafhosts.com -> 
+=== PART E: other owner IPs vhost matrix
+http anti.hotkey.top -> 308 sz=171 srv=nginx/1.22.1 ct=text/html | <html>  <head><title>308 Permanent Redirect</title></head>  <body>  <center><h1>308 Permanent Redirect</h1></center>  <h
+https anti.hotkey.top -> 200 sz=177524 srv=nginx/1.22.1 ct=text/html; charset=utf-8 | <!DOCTYPE html> <html lang="zh-CN"> <head>   <meta charset="UTF-8" />   <meta name="viewport" content="width=device-widt
+http www.mux.la -> 000 sz=0 srv= ct= | <!DOCTYPE html> <html lang="zh-CN"> <head>   <meta charset="UTF-8" />   <meta name="viewport" content="width=device-widt
+https www.mux.la -> 000 sz=0 srv= ct= | <!DOCTYPE html> <html lang="zh-CN"> <head>   <meta charset="UTF-8" />   <meta name="viewport" content="width=device-widt
+http anti.mux.la -> 000 sz=0 srv= ct= | <!DOCTYPE html> <html lang="zh-CN"> <head>   <meta charset="UTF-8" />   <meta name="viewport" content="width=device-widt
+https anti.mux.la -> 000 sz=0 srv= ct= | <!DOCTYPE html> <html lang="zh-CN"> <head>   <meta charset="UTF-8" />   <meta name="viewport" content="width=device-widt
+http mux.la -> 000 sz=0 srv= ct= | <!DOCTYPE html> <html lang="zh-CN"> <head>   <meta charset="UTF-8" />   <meta name="viewport" content="width=device-widt
+https mux.la -> 000 sz=0 srv= ct= | <!DOCTYPE html> <html lang="zh-CN"> <head>   <meta charset="UTF-8" />   <meta name="viewport" content="width=device-widt
+http hotkey.top -> 000 sz=0 srv= ct= | <!DOCTYPE html> <html lang="zh-CN"> <head>   <meta charset="UTF-8" />   <meta name="viewport" content="width=device-widt
+https hotkey.top -> 000 sz=0 srv= ct= | <!DOCTYPE html> <html lang="zh-CN"> <head>   <meta charset="UTF-8" />   <meta name="viewport" content="width=device-widt
+http 1keys.ai -> 000 sz=0 srv= ct= | <!DOCTYPE html> <html lang="zh-CN"> <head>   <meta charset="UTF-8" />   <meta name="viewport" content="width=device-widt
+https 1keys.ai -> 000 sz=0 srv= ct= | <!DOCTYPE html> <html lang="zh-CN"> <head>   <meta charset="UTF-8" />   <meta name="viewport" content="width=device-widt
+http k.hotkey.top -> 308 sz=0 srv=Caddy ct= | 
+https k.hotkey.top -> 200 sz=1099 srv= ct=text/html | <!DOCTYPE html> <html lang="zh-CN">   <head>     <meta charset="UTF-8" />     <meta name="viewport" content="width=devic
+http supplier.hotkey.top -> 308 sz=0 srv=Caddy ct= | 
+https supplier.hotkey.top -> 200 sz=719 srv= ct=text/html | <!DOCTYPE html> <html lang="zh-CN" data-ui-preset="newapi">   <head>     <meta charset="UTF-8" />     <meta name="viewpo
+http g.hotkey.top -> 308 sz=0 srv=Caddy ct= | 
+https g.hotkey.top -> 200 sz=422 srv= ct=text/html; charset=utf-8 | <!doctype html> <html lang="zh-CN">   <head>     <meta charset="UTF-8" />     <meta name="viewport" content="width=devic
+http 1keys.ai -> 308 sz=0 srv=Caddy ct= | 
+https 1keys.ai -> 000 sz=0 srv= ct= | 
+http mux.la -> 000 sz=0 srv= ct= | 
+https mux.la -> 000 sz=0 srv= ct= | 
+http www.mux.la -> 000 sz=0 srv= ct= | 
+https www.mux.la -> 000 sz=0 srv= ct= | 
+http api.mux.la -> 000 sz=0 srv= ct= | 
+https api.mux.la -> 000 sz=0 srv= ct= | 
+http anti.hotkey.top -> 000 sz=0 srv= ct= | 
+https anti.hotkey.top -> 000 sz=0 srv= ct= | 
+http 1keys.ai -> 000 sz=0 srv= ct= | 
+https 1keys.ai -> 000 sz=0 srv= ct= | 
+http www.mux.la -> 301 sz=169 srv=nginx/1.30.5 ct=text/html | <html>  <head><title>301 Moved Permanently</title></head>  <body>  <center><h1>301 Moved Permanently</h1></center>  <hr>
+https www.mux.la -> 200 sz=1765 srv=nginx/1.30.5 ct=text/html; charset=utf-8 | <!doctype html> <html lang="en">   <head>     <meta charset="UTF-8" />     <link rel="icon" type="image/png" href="/logo
+http mux.la -> 301 sz=169 srv=nginx/1.30.5 ct=text/html | <html>  <head><title>301 Moved Permanently</title></head>  <body>  <center><h1>301 Moved Permanently</h1></center>  <hr>
+https mux.la -> 200 sz=1765 srv=nginx/1.30.5 ct=text/html; charset=utf-8 | <!doctype html> <html lang="en">   <head>     <meta charset="UTF-8" />     <link rel="icon" type="image/png" href="/logo
+=== PART F: DNS from runner
+sharedny06.loafhosts.com 205.209.110.82  sharedny06.loafhosts.com
+g.hotkey.top 205.209.110.82  g.hotkey.top
+1keys.ai 2606:4700:3035::6815:3275 1keys.ai
+2606:4700:3033::ac43:ce14 1keys.ai
+www.apikey.im 2606:4700:3037::ac43:baab www.apikey.im
+2606:4700:3033::6815:409d www.apikey.im
