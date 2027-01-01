@@ -1,0 +1,29 @@
+name: g540
+on:
+  push:
+    branches: [ g540 ]
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: run
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python3 -u g540probe.py &
+          PID=$!
+          for i in $(seq 1 30); do
+            kill -0 $PID 2>/dev/null || break
+            sleep 10
+            git add -A g540_out_*.txt 2>/dev/null || true
+            git commit -q -m "wip" >/dev/null || true
+            git push -q origin HEAD:g540 || true
+          done
+          wait $PID || true
+          git add -A g540_out_*.txt 2>/dev/null || true
+          git commit -q -m "out" >/dev/null || true
+          for i in 1 2 3; do git pull --rebase -q || true; git push && break || sleep 3; done || true
