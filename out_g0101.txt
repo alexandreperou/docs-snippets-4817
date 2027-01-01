@@ -1372,3 +1372,8 @@ To https://github.com/alexandreperou/docs-snippets-4817
    2db1e86..2c33a1a  HEAD -> g0101
 GITPUSH variant_pw_0
 VARIANT_DONE pw solved False logged False
+To https://github.com/alexandreperou/docs-snippets-4817
+   2c33a1a..93c6cc2  HEAD -> g0101
+GITPUSH cfbodies_pw
+=== g_solve done 2027-01-01T19:41:33Z
+== g_run done 2027-01-01T19:41:33Z
