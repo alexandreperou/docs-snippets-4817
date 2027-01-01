@@ -30,3 +30,6 @@ import{n as $,x as I,z as q,aP as S,o as E,c as R,a as g,a9 as w,aa as b,a4 as V
 @@ auth-me-anon2 :: GET /api/auth/me -> 401 (elapsed=39)
 {"detail":"未登录"}
 @@ END auth-me-anon2
+@@ settings-api-keys-anon :: GET /api/settings/api-keys -> 401 (elapsed=43)
+{"detail":"未登录"}
+@@ END settings-api-keys-anon
