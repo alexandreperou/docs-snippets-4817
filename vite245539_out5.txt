@@ -10,3 +10,4 @@
 === /.env..;/              code=0 ct= len=None sha= dt=8.07 <urlopen error timed out>
 === /src/../.env           code=0 ct= len=None sha= dt=8.08 <urlopen error timed out>
 === /.env%00               code=0 ct= len=None sha= dt=8.07 <urlopen error timed out>
+=== /.env~                 code=0 ct= len=None sha= dt=8.07 <urlopen error timed out>
