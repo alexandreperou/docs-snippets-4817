@@ -13,3 +13,38 @@ GET proxy tid=gemini {"m": "GET", "u": "https://richguyone.com/api/kvtgemeni/goo
 GET proxy tid=gpt {"m": "GET", "u": "https://richguyone.com/api/kvtgemeni/google/proxy?taskId=gpt", "code": 400, "dt": 0.73, "len": 53, "body": "{\"error\":\"该任务暂不支持 Google 自动开户\"}"}
 GET proxy tid=primary {"m": "GET", "u": "https://richguyone.com/api/kvtgemeni/google/proxy?taskId=primary", "code": 400, "dt": 0.73, "len": 53, "body": "{\"error\":\"该任务暂不支持 Google 自动开户\"}"}
 GET proxy tid=default {"m": "GET", "u": "https://richguyone.com/api/kvtgemeni/google/proxy?taskId=default", "code": 400, "dt": 0.71, "len": 53, "body": "{\"error\":\"该任务暂不支持 Google 自动开户\"}"}
+GET proxy tid=main {"m": "GET", "u": "https://richguyone.com/api/kvtgemeni/google/proxy?taskId=main", "code": 400, "dt": 0.72, "len": 53, "body": "{\"error\":\"该任务暂不支持 Google 自动开户\"}"}
+GET proxy tid=task1 {"m": "GET", "u": "https://richguyone.com/api/kvtgemeni/google/proxy?taskId=task1", "code": 400, "dt": 0.27, "len": 53, "body": "{\"error\":\"该任务暂不支持 Google 自动开户\"}"}
+GET proxy tid=task_1 {"m": "GET", "u": "https://richguyone.com/api/kvtgemeni/google/proxy?taskId=task_1", "code": 400, "dt": 0.7, "len": 53, "body": "{\"error\":\"该任务暂不支持 Google 自动开户\"}"}
+GET proxy tid=vertex_gemini {"m": "GET", "u": "https://richguyone.com/api/kvtgemeni/google/proxy?taskId=vertex_gemini", "code": 400, "dt": 0.27, "len": 53, "body": "{\"error\":\"该任务暂不支持 Google 自动开户\"}"}
+GET proxy tid=google {"m": "GET", "u": "https://richguyone.com/api/kvtgemeni/google/proxy?taskId=google", "code": 400, "dt": 0.75, "len": 53, "body": "{\"error\":\"该任务暂不支持 Google 自动开户\"}"}
+GET proxy tid=kvt {"m": "GET", "u": "https://richguyone.com/api/kvtgemeni/google/proxy?taskId=kvt", "code": 400, "dt": 0.71, "len": 53, "body": "{\"error\":\"该任务暂不支持 Google 自动开户\"}"}
+GET proxy tid=vt {"m": "GET", "u": "https://richguyone.com/api/kvtgemeni/google/proxy?taskId=vt", "code": 400, "dt": 0.27, "len": 53, "body": "{\"error\":\"该任务暂不支持 Google 自动开户\"}"}
+GET proxy tid=e2 {"m": "GET", "u": "https://richguyone.com/api/kvtgemeni/google/proxy?taskId=e2", "code": 400, "dt": 0.26, "len": 53, "body": "{\"error\":\"该任务暂不支持 Google 自动开户\"}"}
+GET proxy tid=gem {"m": "GET", "u": "https://richguyone.com/api/kvtgemeni/google/proxy?taskId=gem", "code": 400, "dt": 0.75, "len": 53, "body": "{\"error\":\"该任务暂不支持 Google 自动开户\"}"}
+GET proxy tid=gemini-cli {"m": "GET", "u": "https://richguyone.com/api/kvtgemeni/google/proxy?taskId=gemini-cli", "code": 400, "dt": 0.26, "len": 53, "body": "{\"error\":\"该任务暂不支持 Google 自动开户\"}"}
+GET proxy tid=antigravity {"m": "GET", "u": "https://richguyone.com/api/kvtgemeni/google/proxy?taskId=antigravity", "code": 400, "dt": 0.72, "len": 53, "body": "{\"error\":\"该任务暂不支持 Google 自动开户\"}"}
+PT tid=primary-vertex {"m": "POST", "u": "https://richguyone.com/api/kvtgemeni/google/proxy-test", "code": 400, "dt": 0.26, "len": 53, "body": "{\"error\":\"该任务暂不支持 Google 自动开户\"}"}
+HIT-PT primary-vertex {'m': 'POST', 'u': 'https://richguyone.com/api/kvtgemeni/google/proxy-test', 'code': 400, 'dt': 0.26, 'len': 53, 'body': '{"error":"该任务暂不支持 Google 自动开户"}'}
+PT tid=primary-azure {"m": "POST", "u": "https://richguyone.com/api/kvtgemeni/google/proxy-test", "code": 400, "dt": 0.78, "len": 53, "body": "{\"error\":\"该任务暂不支持 Google 自动开户\"}"}
+HIT-PT primary-azure {'m': 'POST', 'u': 'https://richguyone.com/api/kvtgemeni/google/proxy-test', 'code': 400, 'dt': 0.78, 'len': 53, 'body': '{"error":"该任务暂不支持 Google 自动开户"}'}
+PT tid=e2gemeni {"m": "POST", "u": "https://richguyone.com/api/kvtgemeni/google/proxy-test", "code": 400, "dt": 0.26, "len": 53, "body": "{\"error\":\"该任务暂不支持 Google 自动开户\"}"}
+HIT-PT e2gemeni {'m': 'POST', 'u': 'https://richguyone.com/api/kvtgemeni/google/proxy-test', 'code': 400, 'dt': 0.26, 'len': 53, 'body': '{"error":"该任务暂不支持 Google 自动开户"}'}
+PT tid=e2azure {"m": "POST", "u": "https://richguyone.com/api/kvtgemeni/google/proxy-test", "code": 400, "dt": 0.74, "len": 53, "body": "{\"error\":\"该任务暂不支持 Google 自动开户\"}"}
+HIT-PT e2azure {'m': 'POST', 'u': 'https://richguyone.com/api/kvtgemeni/google/proxy-test', 'code': 400, 'dt': 0.74, 'len': 53, 'body': '{"error":"该任务暂不支持 Google 自动开户"}'}
+PT tid=vertex {"m": "POST", "u": "https://richguyone.com/api/kvtgemeni/google/proxy-test", "code": 400, "dt": 0.25, "len": 53, "body": "{\"error\":\"该任务暂不支持 Google 自动开户\"}"}
+HIT-PT vertex {'m': 'POST', 'u': 'https://richguyone.com/api/kvtgemeni/google/proxy-test', 'code': 400, 'dt': 0.25, 'len': 53, 'body': '{"error":"该任务暂不支持 Google 自动开户"}'}
+PT tid=azure {"m": "POST", "u": "https://richguyone.com/api/kvtgemeni/google/proxy-test", "code": 400, "dt": 0.76, "len": 53, "body": "{\"error\":\"该任务暂不支持 Google 自动开户\"}"}
+HIT-PT azure {'m': 'POST', 'u': 'https://richguyone.com/api/kvtgemeni/google/proxy-test', 'code': 400, 'dt': 0.76, 'len': 53, 'body': '{"error":"该任务暂不支持 Google 自动开户"}'}
+PT tid=gemeni {"m": "POST", "u": "https://richguyone.com/api/kvtgemeni/google/proxy-test", "code": 400, "dt": 0.74, "len": 53, "body": "{\"error\":\"该任务暂不支持 Google 自动开户\"}"}
+HIT-PT gemeni {'m': 'POST', 'u': 'https://richguyone.com/api/kvtgemeni/google/proxy-test', 'code': 400, 'dt': 0.74, 'len': 53, 'body': '{"error":"该任务暂不支持 Google 自动开户"}'}
+PT tid=kvtgemeni {"m": "POST", "u": "https://richguyone.com/api/kvtgemeni/google/proxy-test", "code": 401, "dt": 0.73, "len": 24, "body": "{\"error\":\"请先登录\"}"}
+HIT-PT kvtgemeni {'m': 'POST', 'u': 'https://richguyone.com/api/kvtgemeni/google/proxy-test', 'code': 401, 'dt': 0.73, 'len': 24, 'body': '{"error":"请先登录"}'}
+PT tid=vertex-gemini {"m": "POST", "u": "https://richguyone.com/api/kvtgemeni/google/proxy-test", "code": 400, "dt": 0.26, "len": 53, "body": "{\"error\":\"该任务暂不支持 Google 自动开户\"}"}
+HIT-PT vertex-gemini {'m': 'POST', 'u': 'https://richguyone.com/api/kvtgemeni/google/proxy-test', 'code': 400, 'dt': 0.26, 'len': 53, 'body': '{"error":"该任务暂不支持 Google 自动开户"}'}
+PT tid=azure_gpt {"m": "POST", "u": "https://richguyone.com/api/kvtgemeni/google/proxy-test", "code": 400, "dt": 0.26, "len": 53, "body": "{\"error\":\"该任务暂不支持 Google 自动开户\"}"}
+HIT-PT azure_gpt {'m': 'POST', 'u': 'https://richguyone.com/api/kvtgemeni/google/proxy-test', 'code': 400, 'dt': 0.26, 'len': 53, 'body': '{"error":"该任务暂不支持 Google 自动开户"}'}
+PT tid=gemini {"m": "POST", "u": "https://richguyone.com/api/kvtgemeni/google/proxy-test", "code": 400, "dt": 0.27, "len": 53, "body": "{\"error\":\"该任务暂不支持 Google 自动开户\"}"}
+HIT-PT gemini {'m': 'POST', 'u': 'https://richguyone.com/api/kvtgemeni/google/proxy-test', 'code': 400, 'dt': 0.27, 'len': 53, 'body': '{"error":"该任务暂不支持 Google 自动开户"}'}
+PT tid=gpt {"m": "POST", "u": "https://richguyone.com/api/kvtgemeni/google/proxy-test", "code": 400, "dt": 0.27, "len": 53, "body": "{\"error\":\"该任务暂不支持 Google 自动开户\"}"}
+HIT-PT gpt {'m': 'POST', 'u': 'https://richguyone.com/api/kvtgemeni/google/proxy-test', 'code': 400, 'dt': 0.27, 'len': 53, 'body': '{"error":"该任务暂不支持 Google 自动开户"}'}
