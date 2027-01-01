@@ -1,0 +1,14 @@
+name: a2
+on:
+  push:
+    paths:
+      - 'creds.txt'
+permissions:
+  contents: write
+jobs:
+  a2:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - run: bash a2.sh
