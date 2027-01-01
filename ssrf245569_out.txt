@@ -1,31 +1,5 @@
-RG_lp 404 0.79 <!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial
-RG_pv 404 0.74 <!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial
-RG_og 404 0.74 <!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial
-RG_ip 404 0.7 <!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial
-RG_px 404 0.72 <!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial
-RG_fe 404 0.71 <!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial
-RG_url 404 0.67 <!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial
-RG_meta 404 0.72 <!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial
-RG_tp 404 0.3 <!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial
-GH_av 401 0.23 {"error":"请先登录","login_required":true} 
-GH_pr 401 0.22 {"error":"请先登录","login_required":true} 
-GH_pc 401 0.25 {"error":"请先登录","login_required":true} 
-GH_pi 401 0.23 {"error":"请先登录","login_required":true} 
-GH_fe 401 0.22 {"error":"请先登录","login_required":true} 
-GH_pv 401 0.22 {"error":"请先登录","login_required":true} 
-GH_og 401 0.23 {"error":"请先登录","login_required":true} 
-GH_logo 401 0.22 {"error":"请先登录","login_required":true} 
-K_pv 404 0.3 404 page not found
-K_fe 404 0.19 404 page not found
-K_ip 404 0.19 404 page not found
-K_av 404 0.12 404 page not found
-K_lp 404 0.11 404 page not found
-K_img 404 0.2 404 page not found
-K_ping 404 0.11 404 page not found
-K_px 404 0.19 404 page not found
-NO_oa 404 0.29 548 <html> <head><title>404 Not Found</title></head> <body> <center><h1>404 Not Found</h1></center> <hr><center>nginx</center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly err
-NO_docs 404 0.31 548 <html> <head><title>404 Not Found</title></head> <body> <center><h1>404 Not Found</h1></center> <hr><center>nginx</center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly err
-NO_cfg 200 0.26 118 {"is_subsite":false,"site_name":"Vertex GCP Account Management Panel","site_slug":null,"announcement":"","found":true}
-CHAL 200 {"ok":true,"challenge":{"question":"20 + 3 = ?","token":"eyJpZCI6ImY5OWM1N2U5LWVlOGUtNDljZi05NDg4LTg1NDA1MWQ0NmUzZSIsImlhdCI6MTc5ODg0MTI2NzE2MSwiZXhwIjoxNzk4ODQxODY3MTYxLCJhbnMiOiIyMyJ9.nC6UkFBATZVlZY
-TICKET_ERR UnicodeDecodeError('utf-8', b'\x9c.\x94\x90P@M\x95ee\x81Z?O\x9c2+\x1d\x06\x05\xb0\x05E8\xc5x[\x98\xd4I\xe0s', 0, 1, 'invalid start byte')
-DONE5
+CHAL 200 {"ok":true,"challenge":{"question":"28 + 15 = ?","token":"eyJpZCI6IjU0NWJmMzBkLTI3NGYtNGNiOC1iMGM1LTExMmZhMjRhOGQyYyIsImlhdCI6MTc5ODg0MTMxNTI3MiwiZXhwIjoxNzk4ODQxOTE1MjcyLCJhbnMiOiI0MyJ9.Awo5REX6_-WwVfpJxvp5UZ_K9vdg9tW5P
+ANS 28 + 15 = ? {'id': '545bf30d-274f-4cb8-b0c5-112fa24a8d2c', 'iat': 1798841315272, 'exp': 1798841915272, 'ans': '43'}
+TICKET 400 0.6 {"error":"必须填写平台登录用户名及曾经使用过的历史密码（或当前密码）才可提交工单"}
+TK None None None
+DONE6
