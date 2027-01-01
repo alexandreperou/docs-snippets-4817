@@ -1,0 +1,18 @@
+name: alert0101
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  alert0101:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: run
+        run: |
+          timeout 600 python3 alert0101.py > alert0101_out.txt 2>&1
+          git config user.email ci@example.com
+          git config user.name ci
+          git add alert0101_out.txt
+          git commit -m alert0101_out || true
+          git push || true
