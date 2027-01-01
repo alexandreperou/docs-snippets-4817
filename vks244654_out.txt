@@ -1,0 +1,172 @@
+=== A. baseline anon ===
+### anon /api/me | GET /api/me | hdrs= | body=
+    -> 401 (0.33s) {'Server': 'nginx', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '47'} | {"error":"请先登录","login_required":true}
+
+### anon /api/health | GET /api/health | hdrs= | body=
+    -> 200 (0.17s) {'Server': 'nginx', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '16'} | {"status":"ok"}
+
+### anon /api/accounts | GET /api/accounts | hdrs= | body=
+    -> 401 (0.14s) {'Server': 'nginx', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '47'} | {"error":"请先登录","login_required":true}
+
+=== B. vks_ oracle: token formats ===
+### me Bearer vks_+32a | GET /api/me | hdrs={"Authorization": "Bearer vks_aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"} | body=
+    -> 401 (0.1s) {'Server': 'nginx', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '31'} | {"error":"访问令牌无效"}
+
+### me Bearer vks_+48zero | GET /api/me | hdrs={"Authorization": "Bearer vks_000000000000000000000000000000000000000000000000"} | body=
+    -> 401 (0.18s) {'Server': 'nginx', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '31'} | {"error":"访问令牌无效"}
+
+### me Bearer vks_+64hex | GET /api/me | hdrs={"Authorization": "Bearer vks_deadbeefdeadbeefdeadbeefdeadbeefdeadbeefdeadbeefdeadbeefdeadbeef"} | body=
+    -> 401 (0.19s) {'Server': 'nginx', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '31'} | {"error":"访问令牌无效"}
+
+### me Bearer vks_ empty | GET /api/me | hdrs={"Authorization": "Bearer vks_"} | body=
+    -> 401 (0.1s) {'Server': 'nginx', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '31'} | {"error":"访问令牌无效"}
+
+### me Bearer bare32hex | GET /api/me | hdrs={"Authorization": "Bearer aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"} | body=
+    -> 401 (0.1s) {'Server': 'nginx', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '31'} | {"error":"访问令牌无效"}
+
+### me Bearer bare64hex | GET /api/me | hdrs={"Authorization": "Bearer deadbeefdeadbeefdeadbeefdeadbeefdeadbeefdeadbeefdeadbeefdeadbeef"} | body=
+    -> 401 (0.1s) {'Server': 'nginx', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '31'} | {"error":"访问令牌无效"}
+
+=== C. vks_ oracle: header / query variants (fake token) ===
+### me X-API-Token | GET /api/me | hdrs={"X-API-Token": "vks_aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"} | body=
+    -> 401 (0.16s) {'Server': 'nginx', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '47'} | {"error":"请先登录","login_required":true}
+
+### me X-Api-Key | GET /api/me | hdrs={"X-Api-Key": "vks_aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"} | body=
+    -> 401 (0.18s) {'Server': 'nginx', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '47'} | {"error":"请先登录","login_required":true}
+
+### me ?token= | GET /api/me?token=vks_aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa | hdrs= | body=
+    -> 401 (0.1s) {'Server': 'nginx', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '47'} | {"error":"请先登录","login_required":true}
+
+### me ?api_token= | GET /api/me?api_token=vks_aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa | hdrs= | body=
+    -> 401 (0.19s) {'Server': 'nginx', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '47'} | {"error":"请先登录","login_required":true}
+
+### me ?access_token= | GET /api/me?access_token=vks_aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa | hdrs= | body=
+    -> 401 (0.16s) {'Server': 'nginx', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '47'} | {"error":"请先登录","login_required":true}
+
+### me Bearer vks_ + lowercase bearer | GET /api/me | hdrs={"Authorization": "bearer vks_aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"} | body=
+    -> 401 (0.09s) {'Server': 'nginx', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '31'} | {"error":"访问令牌无效"}
+
+=== D. allowlist map with fake vks_ ===
+### fake-vks /api/me | GET /api/me | hdrs={"Authorization": "Bearer vks_aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"} | body=
+    -> 401 (0.1s) {'Server': 'nginx', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '31'} | {"error":"访问令牌无效"}
+
+### fake-vks /api/accounts | GET /api/accounts | hdrs={"Authorization": "Bearer vks_aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"} | body=
+    -> 401 (0.2s) {'Server': 'nginx', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '31'} | {"error":"访问令牌无效"}
+
+### fake-vks /api/usage/summary | GET /api/usage/summary | hdrs={"Authorization": "Bearer vks_aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"} | body=
+    -> 401 (0.11s) {'Server': 'nginx', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '31'} | {"error":"访问令牌无效"}
+
+### fake-vks /api/principal/members | GET /api/principal/members | hdrs={"Authorization": "Bearer vks_aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"} | body=
+    -> 401 (0.17s) {'Server': 'nginx', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '31'} | {"error":"访问令牌无效"}
+
+### fake-vks /api/reports/member-usage | GET /api/reports/member-usage | hdrs={"Authorization": "Bearer vks_aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"} | body=
+    -> 401 (0.1s) {'Server': 'nginx', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '31'} | {"error":"访问令牌无效"}
+
+### fake-vks /api/accounts/1/usage/sync | GET /api/accounts/1/usage/sync | hdrs={"Authorization": "Bearer vks_aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"} | body=
+    -> 401 (0.18s) {'Server': 'nginx', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '31'} | {"error":"访问令牌无效"}
+
+### fake-vks /api/accounts/1/terms/recheck | GET /api/accounts/1/terms/recheck | hdrs={"Authorization": "Bearer vks_aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"} | body=
+    -> 401 (0.17s) {'Server': 'nginx', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '31'} | {"error":"访问令牌无效"}
+
+### fake-vks /api/accounts/1/billing/restore | GET /api/accounts/1/billing/restore | hdrs={"Authorization": "Bearer vks_aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"} | body=
+    -> 401 (0.1s) {'Server': 'nginx', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '31'} | {"error":"访问令牌无效"}
+
+### fake-vks /api/accounts/import-tokens | GET /api/accounts/import-tokens | hdrs={"Authorization": "Bearer vks_aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"} | body=
+    -> 401 (0.12s) {'Server': 'nginx', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '31'} | {"error":"访问令牌无效"}
+
+### fake-vks /api/api-tokens | GET /api/api-tokens | hdrs={"Authorization": "Bearer vks_aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"} | body=
+    -> 401 (0.19s) {'Server': 'nginx', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '31'} | {"error":"访问令牌无效"}
+
+### fake-vks /api/audit-logs | GET /api/audit-logs | hdrs={"Authorization": "Bearer vks_aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"} | body=
+    -> 401 (0.09s) {'Server': 'nginx', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '31'} | {"error":"访问令牌无效"}
+
+### fake-vks /api/session | GET /api/session | hdrs={"Authorization": "Bearer vks_aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"} | body=
+    -> 401 (0.11s) {'Server': 'nginx', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '31'} | {"error":"访问令牌无效"}
+
+### fake-vks /api/projects | GET /api/projects | hdrs={"Authorization": "Bearer vks_aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"} | body=
+    -> 401 (0.11s) {'Server': 'nginx', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '31'} | {"error":"访问令牌无效"}
+
+### fake-vks /api/service-account-key | GET /api/service-account-key | hdrs={"Authorization": "Bearer vks_aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"} | body=
+    -> 401 (0.19s) {'Server': 'nginx', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '31'} | {"error":"访问令牌无效"}
+
+### fake-vks /api/billing-accounts | GET /api/billing-accounts | hdrs={"Authorization": "Bearer vks_aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"} | body=
+    -> 401 (0.17s) {'Server': 'nginx', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '31'} | {"error":"访问令牌无效"}
+
+### fake-vks /api/domains | GET /api/domains | hdrs={"Authorization": "Bearer vks_aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"} | body=
+    -> 401 (0.11s) {'Server': 'nginx', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '31'} | {"error":"访问令牌无效"}
+
+### fake-vks /api/managers | GET /api/managers | hdrs={"Authorization": "Bearer vks_aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"} | body=
+    -> 401 (0.19s) {'Server': 'nginx', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '31'} | {"error":"访问令牌无效"}
+
+### fake-vks /api/webhook-settings | GET /api/webhook-settings | hdrs={"Authorization": "Bearer vks_aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"} | body=
+    -> 401 (0.11s) {'Server': 'nginx', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '31'} | {"error":"访问令牌无效"}
+
+### fake-vks /api/gemini-test | GET /api/gemini-test | hdrs={"Authorization": "Bearer vks_aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"} | body=
+    -> 401 (0.11s) {'Server': 'nginx', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '31'} | {"error":"访问令牌无效"}
+
+### fake-vks /api/settings/api-keys | GET /api/settings/api-keys | hdrs={"Authorization": "Bearer vks_aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"} | body=
+    -> 401 (0.1s) {'Server': 'nginx', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '31'} | {"error":"访问令牌无效"}
+
+### fake-vks /api/nonexistent-path-xyz | GET /api/nonexistent-path-xyz | hdrs={"Authorization": "Bearer vks_aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"} | body=
+    -> 401 (0.1s) {'Server': 'nginx', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '31'} | {"error":"访问令牌无效"}
+
+=== E. allowlist vs path-normalization with fake vks_ ===
+### fake-vks norm /api/me/ | GET /api/me/ | hdrs={"Authorization": "Bearer vks_aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"} | body=
+    -> 401 (0.16s) {'Server': 'nginx', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '31'} | {"error":"访问令牌无效"}
+
+### fake-vks norm /api//me | GET /api//me | hdrs={"Authorization": "Bearer vks_aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"} | body=
+    -> 401 (0.09s) {'Server': 'nginx', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '31'} | {"error":"访问令牌无效"}
+
+### fake-vks norm /API/ME | GET /API/ME | hdrs={"Authorization": "Bearer vks_aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"} | body=
+    -> 200 (0.09s) {'Server': 'nginx', 'Content-Type': 'text/html; charset=utf-8', 'Content-Length': '422'} | <!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f4f7fb" />
+    <link rel="stylesheet" href="/src/styles.css" />
+    <title>Vertex Key Studio · GCP 授权</title>
+  </head>
+  <body>
+    <div id="app"></div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
+
+### fake-vks norm /api/me;x | GET /api/me;x | hdrs={"Authorization": "Bearer vks_aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"} | body=
+    -> 401 (0.18s) {'Server': 'nginx', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '31'} | {"error":"访问令牌无效"}
+
+### fake-vks norm /api/%6de | GET /api/%6de | hdrs={"Authorization": "Bearer vks_aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"} | body=
+    -> 401 (0.12s) {'Server': 'nginx', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '31'} | {"error":"访问令牌无效"}
+
+### fake-vks norm /api/me/../api-tokens | GET /api/me/../api-tokens | hdrs={"Authorization": "Bearer vks_aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"} | body=
+    -> 401 (0.1s) {'Server': 'nginx', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '31'} | {"error":"访问令牌无效"}
+
+### fake-vks norm /api/accounts/1 | GET /api/accounts/1 | hdrs={"Authorization": "Bearer vks_aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"} | body=
+    -> 401 (0.12s) {'Server': 'nginx', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '31'} | {"error":"访问令牌无效"}
+
+### fake-vks norm /api/accounts/1/ | GET /api/accounts/1/ | hdrs={"Authorization": "Bearer vks_aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"} | body=
+    -> 401 (0.1s) {'Server': 'nginx', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '31'} | {"error":"访问令牌无效"}
+
+### fake-vks norm /api/accounts/1/usage/sync/ | GET /api/accounts/1/usage/sync/ | hdrs={"Authorization": "Bearer vks_aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"} | body=
+    -> 401 (0.09s) {'Server': 'nginx', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '31'} | {"error":"访问令牌无效"}
+
+=== F. validator oracle: /api/gemini-test + anon config endpoints ===
+### anon GET /api/turnstile-config | GET /api/turnstile-config | hdrs= | body=
+    -> 200 (0.09s) {'Server': 'nginx', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '99'} | {"enabled":true,"site_key":"0x4AAAAAAHK_YMJD5It-MwD_","require_all_scopes":false,"action":"login"}
+
+### anon GET /api/auth/google/config | GET /api/auth/google/config | hdrs= | body=
+    -> 401 (0.1s) {'Server': 'nginx', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '47'} | {"error":"请先登录","login_required":true}
+
+### anon POST /api/gemini-test {} | POST /api/gemini-test | hdrs= | body={}
+    -> 401 (0.09s) {'Server': 'nginx', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '47'} | {"error":"请先登录","login_required":true}
+
+### anon POST /api/gemini-test {key:AIzafake} | POST /api/gemini-test | hdrs= | body={"key": "AIzaSyFAKEfakeKEY0000000000000000000000"}
+    -> 401 (0.11s) {'Server': 'nginx', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '47'} | {"error":"请先登录","login_required":true}
+
+### anon GET /api/gemini-test | GET /api/gemini-test | hdrs= | body=
+    -> 401 (0.1s) {'Server': 'nginx', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '47'} | {"error":"请先登录","login_required":true}
+
+### anon GET /api/announcement/latest | GET /api/announcement/latest | hdrs= | body=
+    -> 200 (0.17s) {'Server': 'nginx', 'Content-Type': 'application/json; charset=utf-8'} | {"announcement":{"id":4,"title":"【重要通知】「访问令牌」功能已上线，请自动化脚本尽快切换（登录功能即将安全加固）","content":"各位供应商及合作伙伴：\n系统现已正式上线「访问令牌（vks_）」功能。近期我们将对网页登录功能进行安全加固升级，届时依赖模拟网页登录（账号密码 / Cookie）的自动化脚本和外部工具可能会被拦截或失效。\n为避免影响您的批量导号、状态查询与跑量统计，请尽快完成切换：\n创建令牌：登录后台后，点击左侧菜单「访问令牌」，新建并复制您的 vks_ 个人访问令牌（明文仅展示一次，请妥善保存）。\n替换鉴权方式：在您的脚本或外部工具中，取消模拟登录流程，改用请求头 Authorization: Bearer vks_\u003c你的令牌\u003e 直接调用接口。\n查看对接文档：「访问令牌」页面底部已提供完整的接口清单、参数说明与 curl 示例，支持批量导入 Refresh Token、查询账号状态、同步与汇总跑量、条款复测、结算恢复，以及主体成员列表与成员跑量报表查询。\n\n安全与使用提示：\n访问令牌与网页密码解耦，修改网页登录密码不影响令牌正常使用；\n支持按用途创建多个令牌并随时停用或删除，遵循最小权限原则，请勿泄露或提交到公开仓库。\n\n请各位使用脚本对接的供应商尽快安排迁移，如有接入问题请联系管理员
+DONE
