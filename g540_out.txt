@@ -1,0 +1,100 @@
+G540 START 2027-01-01 22:09:53
+[A] GET /api/health -> 200 (0.2s) len=16 loc= sc=
+    BODY: {"status":"ok"} 
+[A] GET /api/turnstile-config -> 200 (0.2s) len=99 loc= sc=
+    BODY: {"enabled":true,"site_key":"0x4AAAAAAHK_YMJD5It-MwD_","require_all_scopes":false,"action":"login"} 
+[A] GET /api/me -> 401 (0.2s) len=39 loc= sc=
+    BODY: {"error":"请先登录","login_required":true} 
+[B] GET /api/auth/google/url -> 401 (0.2s) len=39 loc= sc=
+    BODY: {"error":"请先登录","login_required":true} 
+[B] GET /api/auth/google/url?account_id=1 -> 401 (0.2s) len=39 loc= sc=
+    BODY: {"error":"请先登录","login_required":true} 
+[B] GET /api/auth/google/url?owner_id=1 -> 401 (0.2s) len=39 loc= sc=
+    BODY: {"error":"请先登录","login_required":true} 
+[B] GET /api/auth/google/url?account_id=1&owner_id=1 -> 401 (0.2s) len=39 loc= sc=
+    BODY: {"error":"请先登录","login_required":true} 
+[B] GET /api/auth/google/config -> 401 (0.1s) len=39 loc= sc=
+    BODY: {"error":"请先登录","login_required":true} 
+[B] GET /api/auth/google/callback -> 401 (0.1s) len=39 loc= sc=
+    BODY: {"error":"请先登录","login_required":true} 
+[B] GET /api/auth/google/callback?code=testcode&state=teststate -> 401 (0.2s) len=39 loc= sc=
+    BODY: {"error":"请先登录","login_required":true} 
+[B] GET /api/auth/google/callback?error=access_denied&state=teststate -> 401 (0.2s) len=39 loc= sc=
+    BODY: {"error":"请先登录","login_required":true} 
+[B] GET /api/auth/google/accounts -> 401 (0.2s) len=39 loc= sc=
+    BODY: {"error":"请先登录","login_required":true} 
+[B] GET /api/auth/google -> 401 (0.1s) len=39 loc= sc=
+    BODY: {"error":"请先登录","login_required":true} 
+[B] GET /api/auth/google/status -> 401 (0.2s) len=39 loc= sc=
+    BODY: {"error":"请先登录","login_required":true} 
+[B] GET /api/auth/google/authorize -> 401 (0.1s) len=39 loc= sc=
+    BODY: {"error":"请先登录","login_required":true} 
+[B] GET /api/auth/google/start -> 401 (0.1s) len=39 loc= sc=
+    BODY: {"error":"请先登录","login_required":true} 
+[B] GET /api/auth/google/client -> 401 (0.1s) len=39 loc= sc=
+    BODY: {"error":"请先登录","login_required":true} 
+[B] GET /api/auth/google/client-id -> 401 (0.1s) len=39 loc= sc=
+    BODY: {"error":"请先登录","login_required":true} 
+[B] GET /api/oauth/google/url -> 401 (0.2s) len=39 loc= sc=
+    BODY: {"error":"请先登录","login_required":true} 
+[B] GET /api/oauth/google/exchange -> 401 (0.1s) len=39 loc= sc=
+    BODY: {"error":"请先登录","login_required":true} 
+[B] GET /api/auth/google/redirect -> 401 (0.2s) len=39 loc= sc=
+    BODY: {"error":"请先登录","login_required":true} 
+[C] POST /api/auth/google/exchange {"state": "x", "code": "y"} -> 401 (0.1s) len=39 loc= sc=
+    BODY: {"error":"请先登录","login_required":true} 
+[C] POST /api/auth/google/exchange {} -> 401 (0.2s) len=39 loc= sc=
+    BODY: {"error":"请先登录","login_required":true} 
+[C] POST /api/auth/google/exchange {"code": "y"} -> 401 (0.1s) len=39 loc= sc=
+    BODY: {"error":"请先登录","login_required":true} 
+[C] POST /api/auth/google/exchange {"state": "x", "code": "4/0AaaaTestCodeNotReal"} -> 401 (0.2s) len=39 loc= sc=
+    BODY: {"error":"请先登录","login_required":true} 
+[C] POST /api/auth/google/exchange {"state": "x", "code": "y", "redirect_uri": "https://evil.example/cb"} -> 401 (0.1s) len=39 loc= sc=
+    BODY: {"error":"请先登录","login_required":true} 
+[C] POST /api/auth/google/exchange {"state": "x", "code": "y", "redirect_uri": "https://g.hotkey.top/api/auth/google/callback"} -> 401 (0.1s) len=39 loc= sc=
+    BODY: {"error":"请先登录","login_required":true} 
+[C] POST /api/auth/google/exchange {"state": "../../x", "code": "y"} -> 401 (0.1s) len=39 loc= sc=
+    BODY: {"error":"请先登录","login_required":true} 
+[C2] GET /api/auth/google/exchange -> 401 (0.1s) len=39 loc= sc=
+    BODY: {"error":"请先登录","login_required":true} 
+[D] GET /api/auth/google/url?redirect_uri=https://evil.example/cb -> 401 (0.1s) len=39 loc= sc=
+    BODY: {"error":"请先登录","login_required":true} 
+[D] GET /api/auth/google/url?redirect_uri=//evil.example/cb -> 401 (0.1s) len=39 loc= sc=
+    BODY: {"error":"请先登录","login_required":true} 
+[D] GET /api/auth/google/url?state=test123 -> 401 (0.1s) len=39 loc= sc=
+    BODY: {"error":"请先登录","login_required":true} 
+[D] GET /api/auth/google/url?scope=openid+email -> 401 (0.1s) len=39 loc= sc=
+    BODY: {"error":"请先登录","login_required":true} 
+[D] GET /api/auth/google/url?account_id=99999 -> 401 (0.1s) len=39 loc= sc=
+    BODY: {"error":"请先登录","login_required":true} 
+[D] GET /api/auth/google/url?owner_id=99999 -> 401 (0.1s) len=39 loc= sc=
+    BODY: {"error":"请先登录","login_required":true} 
+[D] GET /api/auth/google/url?mode=login -> 401 (0.2s) len=39 loc= sc=
+    BODY: {"error":"请先登录","login_required":true} 
+[D] GET /api/auth/google/url?mode=manual -> 401 (0.1s) len=39 loc= sc=
+    BODY: {"error":"请先登录","login_required":true} 
+[E] GET /api/config -> 401 (0.2s) len=39 loc= sc=
+    BODY: {"error":"请先登录","login_required":true} 
+[E] GET /api/public/config -> 401 (0.1s) len=39 loc= sc=
+    BODY: {"error":"请先登录","login_required":true} 
+[E] GET /api/public-config -> 401 (0.1s) len=39 loc= sc=
+    BODY: {"error":"请先登录","login_required":true} 
+[E] GET /api/settings/public -> 401 (0.1s) len=39 loc= sc=
+    BODY: {"error":"请先登录","login_required":true} 
+[E] GET /api/auth/config -> 401 (0.1s) len=39 loc= sc=
+    BODY: {"error":"请先登录","login_required":true} 
+[E] GET /api/env -> 401 (0.1s) len=39 loc= sc=
+    BODY: {"error":"请先登录","login_required":true} 
+[E] GET /api/version -> -1 (40.0s) len=39 loc= sc=
+    BODY: ERR URLError(TimeoutError('timed out'))
+[E] GET /api/info -> -1 (40.0s) len=39 loc= sc=
+    BODY: ERR URLError(TimeoutError('timed out'))
+[E] GET /api/auth/me -> -1 (40.0s) len=39 loc= sc=
+    BODY: ERR URLError(TimeoutError('timed out'))
+[E] GET /api/session -> -1 (40.1s) len=39 loc= sc=
+    BODY: ERR URLError(TimeoutError('timed out'))
+[E] GET /api/auth/session -> -1 (40.1s) len=39 loc= sc=
+    BODY: ERR URLError(TimeoutError('timed out'))
+[F] GET / -> -1 len=39
+[F] script srcs: [] hrefs: []
+G540 DONE 2027-01-01 22:15:01
