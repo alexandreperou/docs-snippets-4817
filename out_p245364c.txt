@@ -1,0 +1,23 @@
+== start 2027-01-01T20:37:50Z
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■| 100% of 131.6 MiB
+Chrome Headless Shell 161.0.8219.4 (playwright chromium-headless-shell v1260) downloaded to /home/runner/.cache/ms-playwright/chromium_headless_shell-1260
+[   1s] title Vertex Key Studio · GCP 授权 url https://g.hotkey.top/?lang=en
+[   9s] frames ['https://g.hotkey.top/?lang=en', 'https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0']
+[   9s] attempt 0 visible inputs 2
+[  13s] login post_data {"username":"admin","password":"admin123","turnstile_token":""}
+[  13s] login resp 400 {"error":"该账号已开启真人验证，请完成真人验证后登录"}
+
+[  25s] attempt 1 visible inputs 2
+[  30s] login post_data {"username":"admin","password":"admin123","turnstile_token":""}
+[  30s] login resp 400 {"error":"该账号已开启真人验证，请完成真人验证后登录"}
+
+[  42s] attempt 2 visible inputs 2
+[  46s] login post_data {"username":"admin","password":"admin123","turnstile_token":""}
+[  46s] login resp 400 {"error":"该账号已开启真人验证，请完成真人验证后登录"}
+
+[  58s] attempt 3 visible inputs 2
+[  62s] login post_data {"username":"admin","password":"admin123","turnstile_token":""}
+[  62s] login resp 400 {"error":"该账号已开启真人验证，请完成真人验证后登录"}
+
+[  74s] done
+== ts 2027-01-01T20:39:13Z done
