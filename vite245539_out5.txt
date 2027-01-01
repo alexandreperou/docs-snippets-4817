@@ -17,3 +17,4 @@
 === /%2e%2e%2f.env         code=0 ct= len=None sha= dt=8.05 <urlopen error timed out>
 === /src/..%2f.env         code=0 ct= len=None sha= dt=8.07 <urlopen error timed out>
 === /src/%2e%2e/.env       code=0 ct= len=None sha= dt=8.08 <urlopen error timed out>
+=== /static/../.env        code=0 ct= len=None sha= dt=8.07 <urlopen error timed out>
