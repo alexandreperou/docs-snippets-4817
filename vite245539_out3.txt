@@ -27,3 +27,37 @@ PORT 205.209.110.82:3005/@vite/client -> ERR TimeoutError('timed out') (4.0)
 PORT 205.209.110.82:4173/@vite/client -> ERR TimeoutError('timed out') (4.0)
 PORT 205.209.110.82:8080/@vite/client -> ERR TimeoutError('timed out') (4.0)
 PORT 205.209.110.82:24678/@vite/client -> ERR TimeoutError('timed out') (4.0)
+PORT 205.209.110.82:8000/@vite/client -> ERR TimeoutError('timed out') (4.0)
+PORT 205.209.110.82:443/@vite/client -> 400 ct=text/html len=650 dt=0.02 body='<html>\r\n<head><title>400 The plain HTTP request was sent to HTTPS port</title></head>\r\n<body>\r\n<center><h1>400 Bad Request</h1></center>\r\n<center>The plain HTTP'
+#### AFTER-PORTS STATE
+=== / -> code=200 ct=text/html; charset=utf-8 len=422 sha=0fa907f4e7f2 dt=0.07 
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f4f7fb" />
+    <link rel="stylesheet" href="/src/styles.css" />
+    <title>Vertex Key Studio · GCP 授权</title>
+
+=== /@fs/etc/passwd -> code=200 ct=text/html; charset=utf-8 len=422 sha=0fa907f4e7f2 dt=0.07 
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f4f7fb" />
+    <link rel="stylesheet" href="/src/styles.css" />
+    <title>Vertex Key Studio · GCP 授权</title>
+
+=== /@fs/etc/passwd?raw?? -> code=200 ct=text/html; charset=utf-8 len=422 sha=0fa907f4e7f2 dt=0.04 
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f4f7fb" />
+    <link rel="stylesheet" href="/src/styles.css" />
+    <title>Vertex Key Studio · GCP 授权</title>
+
+DONE round3
