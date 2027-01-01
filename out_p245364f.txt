@@ -1,0 +1,44 @@
+== start 2027-01-01T22:11:52Z
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■| 100% of 131.6 MiB
+Chrome Headless Shell 161.0.8219.4 (playwright chromium-headless-shell v1260) downloaded to /home/runner/.cache/ms-playwright/chromium_headless_shell-1260
+[   0s] preflight api.js 200 200 b'"use strict";(function(__c0,__c1){\n"use strict";(function(){'
+[   1s] launched headless=False
+[   1s] title Vertex Key Studio · GCP 授权 url https://g.hotkey.top/?lang=en
+[   1s] RESP 200 https://g.hotkey.top/api/turnstile-config
+[   1s] RESP 200 https://g.hotkey.top/api/turnstile-config
+[   1s] RESP 302 https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit
+[   1s] RESP 200 https://challenges.cloudflare.com/turnstile/v0/g/17ee31ac63b7/api.js
+[   1s] RESP 200 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rch/j17xd/0x4AAAAAAHK_YMJD5It
+[   2s] RESP 200 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/fo/1702455256:1798837816:iHnGFgdsNDZMFhsJetj7
+[   2s] RESP 200 blob:https://challenges.cloudflare.com/68ee9b2f-b857-43b0-8899-a1708600a538
+[   2s] RESP 401 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/pat/a734dd04fd1da1eb/1798841524554/c1436a8993
+[   2s] RESP 200 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/di/a734dd04fd1da1eb/1798841524555/Cqsbg0yT6PG
+[   2s] RESP 200 blob:https://challenges.cloudflare.com/68ee9b2f-b857-43b0-8899-a1708600a538
+[   2s] REQFAIL https://brunhild.challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/i/a734dd04fd1da1eb/Ctwd0sgW8SQu7AgMb net::ERR_NAME_NOT_RESOLVED
+[   3s] RESP 200 blob:https://challenges.cloudflare.com/68ee9b2f-b857-43b0-8899-a1708600a538
+[   4s] RESP 200 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/fo/1702455256:1798837816:iHnGFgdsNDZMFhsJetj7
+[   4s] RESP 200 blob:https://challenges.cloudflare.com/de40df22-dfa6-4e15-8e4b-e22b88f0f1fb
+[   6s] frames [["https://g.hotkey.top/?lang=en", "\u26a0\ufe0f [Important] Access Tokens Now Available \u2014 Please Migrate Your Scripts Soon (Login Security Hardening Upcoming) 12/31/"], ["https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rch/j17xd/0x4AAAAAAHK_YMJD5It", ""]]
+[  12s] no token after 6 s; st {"ts": "", "inp": "", "n": 1, "has": true, "ifr": 0, "w": "<div><div></div><input type=\"hidden\" name=\"cf-turnstile-response\" id=\"cf-chl-widget-j17xd_response\"></div>"} ; clicking widget
+[  13s] iframe boxes []
+[  13s] RESP 200 blob:https://challenges.cloudflare.com/de40df22-dfa6-4e15-8e4b-e22b88f0f1fb
+[  13s] RESP 200 blob:https://challenges.cloudflare.com/de40df22-dfa6-4e15-8e4b-e22b88f0f1fb
+[  13s] RESP 200 blob:https://challenges.cloudflare.com/de40df22-dfa6-4e15-8e4b-e22b88f0f1fb
+[  14s] RESP 200 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/fo/1702455256:1798837816:iHnGFgdsNDZMFhsJetj7
+[  14s] frame click body toklen 0 {"ts": "", "inp": "", "n": 1, "has": true, "ifr": 0, "w": "<div><div></div><input type=\"hidden\" name=\"cf-turnstile-response\" id=\"cf-chl-widget-j17xd_response\" value=\"\"></div>"}
+[  24s] REQFAIL blob:https://challenges.cloudflare.com/1b9e54af-9b58-4ed9-bff0-167ad3be7eb2 net::ERR_ABORTED
+[  24s] RESP 200 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rchCko7DGi_Lm-Q8bwzomw7i8VFFm
+[  24s] RESP 200 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/fo/1702455256:1798837816:iHnGFgdsNDZMFhsJetj7
+[  24s] RESP 200 blob:https://challenges.cloudflare.com/f79d6102-b991-4cda-a58b-688855ab74bf
+[  24s] RESP 401 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/pat/a734dd8fae89a1eb/1798841546542/e6e27f74ca
+[  24s] REQFAIL https://brunhild.challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/i/a734dd8fae89a1eb/Cm4KMsc2Cpmd7YMqc net::ERR_NAME_NOT_RESOLVED
+[  25s] RESP 200 blob:https://challenges.cloudflare.com/f79d6102-b991-4cda-a58b-688855ab74bf
+[  25s] RESP 200 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/di/a734dd8fae89a1eb/1798841546544/Cpz8VXRgMJn
+[  25s] RESP 200 blob:https://challenges.cloudflare.com/f79d6102-b991-4cda-a58b-688855ab74bf
+[  26s] RESP 200 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/fo/1702455256:1798837816:iHnGFgdsNDZMFhsJetj7
+[  26s] RESP 200 blob:https://challenges.cloudflare.com/194a1a98-8c8f-452b-b2cf-d27bf0b9af0a
+[  37s] pw admin123 toklen 0 {"ts": "", "inp": "", "n": 1, "has": true, "ifr": 0, "w": "<div><div></div><input type=\"hidden\" name=\"cf-turnstile-response\" id=\"cf-chl-widget-j17xd_response\" value=\"\"></div>"}
+[  37s] no token; frames [["https://g.hotkey.top/?lang=en", "\u26a0\ufe0f [Important] Access Tokens Now Available \u2014 Please Migrate Your Scripts Soon (Login Security Hardening Upcoming) 12/31/"], ["https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rchCko7DGi_Lm-Q8bwzomw7i8VFFm", ""]]
+[  37s] login ok= False
+[  37s] done
+== ts 2027-01-01T22:12:39Z done
