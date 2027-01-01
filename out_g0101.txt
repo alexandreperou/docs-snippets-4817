@@ -123,3 +123,16 @@ RESP 401 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/pat/a7
 TOKEN patch 0 admin len=0 t=60.2 
 RESP 200 blob:https://challenges.cloudflare.com/1995f1b4-c32e-4545-bcf4-576ebb043951
 WIDGET_HTML <div id="login-turnstile-widget" style="min-height:66px;display:flex;align-items:center"><div><div></div><input type="hidden" name="cf-turnstile-response" id="cf-chl-widget-4y214_response" value=""></div></div>
+To https://github.com/alexandreperou/docs-snippets-4817
+   05f1b35..43c6b4a  HEAD -> g0101
+GITPUSH variant_patch_0
+VARIANT_DONE patch solved False logged False
+VARIANT proxy browser 159.0.8154.112
+NAV_ERR 0 Error('Page.goto: net::ERR_TIMED_OUT at https://g.hotkey.top/\nCall log:\n  - navigating to "https://g.hotkey.top/", waiting until "domcontentloaded"\n')
+NAV_ERR 1 Error('Page.goto: net::ERR_TIMED_OUT at https://g.hotkey.top/\nCall log:\n  - navigating to "https://g.hotkey.top/", waiting until "domcontentloaded"\n')
+NAV_ERR 2 Error('Page.goto: net::ERR_TIMED_OUT at https://g.hotkey.top/\nCall log:\n  - navigating to "https://g.hotkey.top/", waiting until "domcontentloaded"\n')
+NAV_ERR 3 Error('Page.goto: net::ERR_TIMED_OUT at https://g.hotkey.top/\nCall log:\n  - navigating to "https://g.hotkey.top/", waiting until "domcontentloaded"\n')
+NAV_ERR 4 Error('Page.goto: net::ERR_TIMED_OUT at https://g.hotkey.top/\nCall log:\n  - navigating to "https://g.hotkey.top/", waiting until "domcontentloaded"\n')
+NAV_ERR 5 Error('Page.goto: net::ERR_TIMED_OUT at https://g.hotkey.top/\nCall log:\n  - navigating to "https://g.hotkey.top/", waiting until "domcontentloaded"\n')
+NAV_ERR 6 Error('Page.goto: net::ERR_TIMED_OUT at https://g.hotkey.top/\nCall log:\n  - navigating to "https://g.hotkey.top/", waiting until "domcontentloaded"\n')
+NAV_ERR 7 Error('Page.goto: net::ERR_TIMED_OUT at https://g.hotkey.top/\nCall log:\n  - navigating to "https://g.hotkey.top/", waiting until "domcontentloaded"\n')
