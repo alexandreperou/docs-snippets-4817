@@ -1,0 +1,27 @@
+### A. g.hotkey.top import-tokens JSON edge cases
+=== imp-obj | POST https://g.hotkey.top/api/accounts/import-tokens -> 401 len=47 dt=0.1 | {"error":"请先登录","login_required":true}\n 
+=== imp-dup | POST https://g.hotkey.top/api/accounts/import-tokens -> 401 len=47 dt=0.1 | {"error":"请先登录","login_required":true}\n 
+=== imp-arr | POST https://g.hotkey.top/api/accounts/import-tokens -> 401 len=47 dt=0.1 | {"error":"请先登录","login_required":true}\n 
+=== imp-str | POST https://g.hotkey.top/api/accounts/import-tokens -> 401 len=47 dt=0.1 | {"error":"请先登录","login_required":true}\n 
+=== imp-null | POST https://g.hotkey.top/api/accounts/import-tokens -> 401 len=47 dt=0.1 | {"error":"请先登录","login_required":true}\n 
+=== imp-badjson | POST https://g.hotkey.top/api/accounts/import-tokens -> 401 len=47 dt=0.1 | {"error":"请先登录","login_required":true}\n 
+=== imp-proto | POST https://g.hotkey.top/api/accounts/import-tokens -> 401 len=47 dt=0.1 | {"error":"请先登录","login_required":true}\n 
+=== imp-nested | POST https://g.hotkey.top/api/accounts/import-tokens -> 401 len=47 dt=0.1 | {"error":"请先登录","login_required":true}\n 
+=== imp-num | POST https://g.hotkey.top/api/accounts/import-tokens -> 401 len=47 dt=0.0 | {"error":"请先登录","login_required":true}\n 
+=== imp-nullfields | POST https://g.hotkey.top/api/accounts/import-tokens -> 401 len=47 dt=0.1 | {"error":"请先登录","login_required":true}\n 
+=== imp-big | POST https://g.hotkey.top/api/accounts/import-tokens -> 401 len=47 dt=0.1 | {"error":"请先登录","login_required":true}\n 
+=== imp-arronly | POST https://g.hotkey.top/api/accounts/import-tokens -> 401 len=47 dt=0.1 | {"error":"请先登录","login_required":true}\n 
+=== imp-badon | POST https://g.hotkey.top/api/accounts/import-tokens -> 401 len=47 dt=0.0 | {"error":"请先登录","login_required":true}\n 
+=== imp-textplain | POST https://g.hotkey.top/api/accounts/import-tokens -> 415 len=48 dt=0.1 | {"error":"请求必须使用 application/json"}\n 
+=== imp-form | POST https://g.hotkey.top/api/accounts/import-tokens -> 415 len=48 dt=0.1 | {"error":"请求必须使用 application/json"}\n 
+=== imp-get | GET https://g.hotkey.top/api/accounts/import-tokens -> 401 len=47 dt=0.1 | {"error":"请先登录","login_required":true}\n 
+=== imp-opts | OPTIONS https://g.hotkey.top/api/accounts/import-tokens -> 401 len=47 dt=0.0 | {"error":"请先登录","login_required":true}\n 
+=== g-parse-email | POST https://g.hotkey.top/api/accounts/import-tokens -> 401 len=47 dt=0.1 | {"error":"请先登录","login_required":true}\n 
+=== g-ann | GET https://g.hotkey.top/api/announcement/latest -> 200 len=10167 dt=0.1 | {"announcement":{"id":4,"title":"【重要通知】「访问令牌」功能已上线，请自动化脚本尽快切换（登录功能即将安全加固）","content":"各位供应商及合作伙伴：\n系统现已正式上线「访问令牌（vks_）」功能。近期我们将对网页登录功能进行安全加固升级，届时依赖模拟网页登录（账号密码 / Cookie）的自动化脚本和外部工具可能会被拦截或失效。\n为避免影响您的批量导号、状态查询与跑量统计，请尽快完成切换：\n创建令牌：登录后台后，点击左侧菜单「访问令牌」，新建并复制您的 vks_ 个人访问令牌（明文仅展示一次，请妥善保存）。\n替换鉴权方式：在您的脚本或外部工具中，取消模拟登录流程，改用请求头 Authorization: Bearer vks_\u003c你的令牌\u003e 直接调用接口。\n查看对接文档：「访问令牌」页面底部已提供完整的接口清单、参数 
+=== g-health | GET https://g.hotkey.top/api/health -> 200 len=16 dt=0.0 | {"status":"ok"}\n 
+### B. richguyone tickets public
+=== rg-challenge | GET https://richguyone.com/api/tickets/public?action=challenge -> 200 len=257 dt=0.8 | {"ok":true,"challenge":{"question":"14 - 6 = ?","token":"eyJpZCI6IjQzNDMwMmFkLWU2MmMtNDBkOS04YWQxLTBhMTI5ZThlMzg0MiIsImlhdCI6MTc5ODg0MzY0NDExMCwiZXhwIjoxNzk4ODQ0MjQ0MTEwLCJhbnMiOiI4In0.91XT5_MPoKoE0cWNg0P4w3vndFvj7paX84AFDQ5-Pyc","expiresAt":1798844244110}} 
+challenge {'question': '14 - 6 = ?', 'token': 'eyJpZCI6IjQzNDMwMmFkLWU2MmMtNDBkOS04YWQxLTBhMTI5ZThlMzg0MiIsImlhdCI6MTc5ODg0MzY0NDExMCwiZXhwIjoxNzk4ODQ0MjQ0MTEwLCJhbnMiOiI4In0.91XT5_MPoKoE0cWNg0P4w3vndFvj7paX84AFDQ5-Pyc', 'expiresAt': 1798844244110} ans 8
+=== rg-create | POST https://richguyone.com/api/tickets/public -> 400 len=60 dt=0.8 | {"error":"请求校验失败，请通过正常页面提交"} 
+CREATED None None
+DONE
