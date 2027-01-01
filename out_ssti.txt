@@ -1,0 +1,36 @@
+GET /api/turnstile-config                  -> 200 len=99 | {"enabled":true,"site_key":"0x4AAAAAAHK_YMJD5It-MwD_","require_all_scopes":false,"action":"login"} 
+GET /api/announcement/latest               -> 200 len=7499 | {"announcement":{"id":4,"title":"【重要通知】「访问令牌」功能已上线，请自动化脚本尽快切换（登录功能即将安全加固）","content":"各位供应商及合作伙伴：\n系统现已正式上线「访问令牌（vks_）」功能。近期我们将对网页登录功能进行安全加固升级，届时依赖模拟网页登录（账号密码 / Cookie）的自动化脚本和外部工具可能会被拦截或失效。\n为避免影响您的批量导号、状态查询与跑量统计，请尽快完成切换：\n创建令牌：登录后台后，点击左侧菜单「访问令牌」，新建并复制您的 vks_ 个人访问令牌（明文仅展示一次，请妥善保存）。\n替换鉴权方式：在您的脚本或外部工具中，取消模拟登录流程，改用请求头 Authorization: Bearer vks_\u003c你的令牌\u003e 直接调用接口。\n查看对接文档：「访问令牌」页面底部已提供完整的接口清单、参数说明与 curl 示例，支持批量导入 R
+GET /api/announcements                     -> 401 len=39 | {"error":"请先登录","login_required":true} 
+GET /api/auth/google/url                   -> 401 len=39 | {"error":"请先登录","login_required":true} 
+GET /api/auth/google/url?redirect_uri=https://g.hotkey.top/ -> 401 len=39 | {"error":"请先登录","login_required":true} 
+GET /api/session                           -> 401 len=39 | {"error":"请先登录","login_required":true} 
+GET /api/me                                -> 401 len=39 | {"error":"请先登录","login_required":true} 
+GET /api/webhooks/bgg/settlement           -> 403 len=548 | <html> <head><title>403 Forbidden</title></head> <body> <center><h1>403 Forbidden</h1></center> <hr><center>nginx</center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a
+GET /api/webhook-settings                  -> 401 len=39 | {"error":"请先登录","login_required":true} 
+GET /api/announcement/latest?x=%7B%7B7*7%7D%7D -> 200 len=7499 | {"announcement":{"id":4,"title":"【重要通知】「访问令牌」功能已上线，请自动化脚本尽快切换（登录功能即将安全加固）","content":"各位供应商及合作伙伴：\n系统现已正式上线「访问令牌（vks_）」功能。近期我们将对网页登录功能进行安全加固升级，届时依赖模拟网页登录（账号密码 / Cookie）的自动化脚本和外部工具可能会被拦截或失效。\n为避免影响您的批量导号、状态查询与跑量统计，请尽快完成切换：\n创建令牌：登录后台后，点击左侧菜单「访问令牌」，新建并复制您的 vks_ 个人访问令牌（明文仅展示一次，请妥善保存）。\n替换鉴权方式：在您的脚本或外部工具中，取消模拟登录流程，改用请求头 Authorization: Bearer vks_\u003c你的令牌\u003e 直接调用接口。\n查看对接文档：「访问令牌」页面底部已提供完整的接口清单、参数说明与 curl 示例，支持批量导入 R
+POST import invalid                        -> 401 len=39 | {"error":"请先登录","login_required":true} 
+POST import {}                             -> 401 len=39 | {"error":"请先登录","login_required":true} 
+POST import tpl text                       -> 401 len=39 | {"error":"请先登录","login_required":true} 
+POST import text obj                       -> 401 len=39 | {"error":"请先登录","login_required":true} 
+POST import text arr                       -> 401 len=39 | {"error":"请先登录","login_required":true} 
+POST import text null                      -> 401 len=39 | {"error":"请先登录","login_required":true} 
+POST import line                           -> 401 len=39 | {"error":"请先登录","login_required":true} 
+POST import line3                          -> 401 len=39 | {"error":"请先登录","login_required":true} 
+POST import json-in-text                   -> 401 len=39 | {"error":"请先登录","login_required":true} 
+POST import flat fields                    -> 401 len=39 | {"error":"请先登录","login_required":true} 
+POST import on_existing tpl                -> 401 len=39 | {"error":"请先登录","login_required":true} 
+POST login tpl user                        -> 401 len=20 | {"error":"账号或密码错误"} 
+POST login tpl pass                        -> 400 len=34 | {"error":"该账号已开启真人验证，请完成真人验证后登录"} 
+POST login user obj                        -> 400 len=33 | {"error":"invalid JSON request"} 
+POST login raw tpl                         -> 400 len=33 | {"error":"invalid JSON request"} 
+POST login turnstile tpl                   -> 400 len=28 | {"error":"真人验证失败，请刷新验证后重试"} 
+POST google exchange tpl                   -> 401 len=39 | {"error":"请先登录","login_required":true} 
+POST google exchange {}                    -> 401 len=39 | {"error":"请先登录","login_required":true} 
+POST google exchange obj                   -> 401 len=39 | {"error":"请先登录","login_required":true} 
+POST bgg webhook tpl                       -> 403 len=548 | <html> <head><title>403 Forbidden</title></head> <body> <center><h1>403 Forbidden</h1></center> <hr><center>nginx</center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a
+POST bgg webhook {}                        -> 403 len=548 | <html> <head><title>403 Forbidden</title></head> <body> <center><h1>403 Forbidden</h1></center> <hr><center>nginx</center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a
+POST domains import {}                     -> 401 len=39 | {"error":"请先登录","login_required":true} 
+POST proxies import {}                     -> 401 len=39 | {"error":"请先登录","login_required":true} 
+POST proxies check {}                      -> 401 len=39 | {"error":"请先登录","login_required":true} 
+POST gemini-test {}                        -> 401 len=39 | {"error":"请先登录","login_required":true} 
+DONE 28.3s
