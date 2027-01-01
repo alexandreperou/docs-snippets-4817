@@ -1,0 +1,19 @@
+name: abp0101b
+on:
+  workflow_dispatch:
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: run
+        run: timeout 420 python3 abp0101b.py > abp0101b_out.txt 2>&1 || true
+      - name: commit
+        run: |
+          git config user.email "ci@users.noreply.github.com"
+          git config user.name "ci"
+          git add abp0101b_out.txt
+          git commit -m "abp0101b out" || true
+          git push || true
