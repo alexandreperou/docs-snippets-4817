@@ -1,0 +1,56 @@
+PROBE https://docker-registry.mux.la/v2/ 401 auth= None len= 87 b'{"errors":[{"code":"UNAUTHORIZED","message":"authentication required","detail":null}]}\n'
+PROBE https://ops.mux.la/api/registry/config 401 auth= None len= 39 b'{"error":"\xe6\x9c\xaa\xe7\x99\xbb\xe5\xbd\x95\xe6\x88\x96\xe7\x99\xbb\xe5\xbd\x95\xe5\xb7\xb2\xe8\xbf\x87\xe6\x9c\x9f"}'
+PROBE https://ops.mux.la/api/health 200 auth= None len= 51 b'{"db":"sqlite","service":"muxla-ops","status":"ok"}'
+V2 status 401
+BASIC admin:admin123 0 76
+BASIC admin:Password1 0 39
+BASIC admin:pass 0 39
+BASIC admin:docker 0 39
+BASIC registry:registry 0 39
+BASIC registry:local-registry 0 39
+BASIC registry:muxla 0 39
+BASIC registry:pass 0 39
+BASIC docker:docker 0 39
+BASIC docker:docker123 0 39
+BASIC mux:mux 0 39
+BASIC mux:muxla 0 39
+BASIC mux:mux123 0 39
+BASIC muxla:muxla 0 39
+BASIC muxla:muxla123 0 39
+BASIC muxla:muxla2026 0 39
+BASIC muxla:changeme 0 39
+BASIC muxla:registry 0 39
+BASIC local:local 0 39
+BASIC local:local-registry 0 39
+BASIC ops:ops 0 39
+BASIC ops:muxla 0 39
+BASIC root:root 0 39
+BASIC user:user 0 39
+BASIC test:test 0 39
+BASIC robot:robot 0 39
+BASIC muxla:muxla@123 0 39
+BASIC admin:muxla@123 0 39
+BASIC muxla:Muxla@123 0 39
+BASIC admin:Muxla@123 0 39
+BASIC admin:29dd79b751 0 39
+BASIC muxla:29dd79b751 0 39
+BASIC admin:67524a954c8ced652e43cd8475eaeada 0 39
+BASIC admin:rg_ops_live_727cc1ab2954bb50fe192fe9 0 39
+BASIC mux:registry 0 39
+BASIC muxla:local-registry 0 39
+BASIC admin:local-registry 0 39
+BASIC srv:srv 0 39
+BASIC service:service 0 39
+BASIC ci:ci 0 39
+BASIC ci:ci123 0 39
+AUTH RESULT: NONE
+ANON muxla 0 b"ERR:URLError(TimeoutError('timed out'))"
+ANON muxla-api 0 b"ERR:URLError(TimeoutError('timed out'))"
+ANON muxla-web 0 b"ERR:URLError(TimeoutError('timed out'))"
+ANON muxla-gateway 0 b"ERR:URLError(TimeoutError('timed out'))"
+ANON agy-gateway 0 b"ERR:URLError(TimeoutError('timed out'))"
+ANON agy 0 b"ERR:URLError(TimeoutError('timed out'))"
+ANON gateway 0 b"ERR:URLError(TimeoutError('timed out'))"
+ANON one-api 0 b"ERR:URLError(TimeoutError('timed out'))"
+ANON new-api 0 b"ERR:URLError(TimeoutError('timed out'))"
+ANON newapi 0 b"ERR:URLError(TimeoutError('timed out'))"
