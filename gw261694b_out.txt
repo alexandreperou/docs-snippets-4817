@@ -1,0 +1,122 @@
+##### https://mux.la
+STATUS 200 13886
+  version='20261231-173223'
+  system_name='Muxla'
+  register_enabled=False
+  password_login_enabled=True
+  turnstile_check=False
+  turnstile_site_key=''
+  email_verification=False
+  github_oauth=False
+  github_client_id=''
+  setup=True
+  server_address='https://mux.la'
+  default_use_auto_group=False
+  password_register_enabled=False
+  status_keys= ['HeaderNavModules', 'SidebarModulesAdmin', 'announcements', 'announcements_enabled', 'api_info_enabled', 'chats', 'checkin_enabled', 'custom_currency_exchange_rate', 'custom_currency_symbol', 'data_export_default_time', 'default_collapse_sidebar', 'default_use_auto_group', 'demo_site_enabled', 'discord_client_id', 'discord_oauth', 'display_in_currency', 'docs_link', 'email_verification', 'enable_batch_update', 'enable_data_export', 'enable_drawing', 'enable_task', 'faq', 'faq_enabled', 'footer_html', 'github_client_id', 'github_oauth', 'linuxdo_client_id', 'linuxdo_minimum_trust_level', 'linuxdo_oauth', 'log_export_enabled', 'log_max_range_days', 'logo', 'mj_notify_enabled', 'oidc_authorization_endpoint', 'oidc_client_id', 'oidc_display_name', 'oidc_enabled', 'passkey_allow_insecure', 'passkey_attachment', 'passkey_display_name', 'passkey_login', 'passkey_rp_id', 'passkey_rp_ids', 'passkey_user_verification', 'password_login_enabled', 'password_login_encryption_enabled', 'password_register_enabled', 'price', 'privacy_policy_enabled', 'quota_display_type', 'quota_per_unit', 'quota_remind_enabled', 'quota_remind_threshold', 'register_enabled', 'self_use_mode_enabled', 'server_address', 'setup', 'start_time', 'stripe_unit_price']
+SETUP https://mux.la -> 200 len=76 | {"data":{"status":true,"root_init":false,"database_type":""},"success":true}
+##### https://gemini.mux.la
+STATUS 200 3283
+  version='20261231-140338'
+  system_name='GeminiMuxla'
+  register_enabled=False
+  password_login_enabled=True
+  turnstile_check=False
+  turnstile_site_key=''
+  email_verification=False
+  github_oauth=False
+  github_client_id=''
+  setup=True
+  server_address='http://localhost:3000'
+  default_use_auto_group=False
+  password_register_enabled=False
+  status_keys= ['HeaderNavModules', 'SidebarModulesAdmin', 'announcements', 'announcements_enabled', 'api_info', 'api_info_enabled', 'chats', 'checkin_enabled', 'custom_currency_exchange_rate', 'custom_currency_symbol', 'data_export_default_time', 'default_collapse_sidebar', 'default_use_auto_group', 'demo_site_enabled', 'discord_client_id', 'discord_oauth', 'display_in_currency', 'docs_link', 'email_verification', 'enable_batch_update', 'enable_data_export', 'enable_drawing', 'enable_task', 'faq', 'faq_enabled', 'footer_html', 'github_client_id', 'github_oauth', 'linuxdo_client_id', 'linuxdo_minimum_trust_level', 'linuxdo_oauth', 'log_export_enabled', 'log_max_range_days', 'logo', 'mj_notify_enabled', 'oidc_authorization_endpoint', 'oidc_client_id', 'oidc_display_name', 'oidc_enabled', 'passkey_allow_insecure', 'passkey_attachment', 'passkey_display_name', 'passkey_login', 'passkey_rp_id', 'passkey_rp_ids', 'passkey_user_verification', 'password_login_enabled', 'password_login_encryption_enabled', 'password_register_enabled', 'price', 'privacy_policy_enabled', 'quota_display_type', 'quota_per_unit', 'quota_remind_enabled', 'quota_remind_threshold', 'register_enabled', 'self_use_mode_enabled', 'server_address', 'setup', 'start_time']
+SETUP https://gemini.mux.la -> 200 len=76 | {"data":{"status":true,"root_init":false,"database_type":""},"success":true}
+##### https://key.mux.la
+STATUS 200 2703
+  version='20261231-140338'
+  system_name='KeyMuxla'
+  register_enabled=True
+  password_login_enabled=True
+  turnstile_check=False
+  turnstile_site_key=''
+  email_verification=False
+  github_oauth=False
+  github_client_id=''
+  setup=True
+  server_address='http://localhost:3000'
+  default_use_auto_group=False
+  password_register_enabled=True
+  status_keys= ['HeaderNavModules', 'SidebarModulesAdmin', 'announcements', 'announcements_enabled', 'api_info', 'api_info_enabled', 'chats', 'checkin_enabled', 'custom_currency_exchange_rate', 'custom_currency_symbol', 'data_export_default_time', 'default_collapse_sidebar', 'default_use_auto_group', 'demo_site_enabled', 'discord_client_id', 'discord_oauth', 'display_in_currency', 'docs_link', 'email_verification', 'enable_batch_update', 'enable_data_export', 'enable_drawing', 'enable_task', 'faq', 'faq_enabled', 'footer_html', 'github_client_id', 'github_oauth', 'linuxdo_client_id', 'linuxdo_minimum_trust_level', 'linuxdo_oauth', 'log_export_enabled', 'log_max_range_days', 'logo', 'mj_notify_enabled', 'oidc_authorization_endpoint', 'oidc_client_id', 'oidc_display_name', 'oidc_enabled', 'passkey_allow_insecure', 'passkey_attachment', 'passkey_display_name', 'passkey_login', 'passkey_rp_id', 'passkey_rp_ids', 'passkey_user_verification', 'password_login_enabled', 'password_login_encryption_enabled', 'password_register_enabled', 'price', 'privacy_policy_enabled', 'quota_display_type', 'quota_per_unit', 'quota_remind_enabled', 'quota_remind_threshold', 'register_enabled', 'self_use_mode_enabled', 'server_address', 'setup', 'start_time']
+SETUP https://key.mux.la -> 200 len=76 | {"data":{"status":true,"root_init":false,"database_type":""},"success":true}
+##### REGISTER TESTS
+REG https://mux.la -> 200 len=159 | {"message":"New user registration has been disabled by administrator","message_key":"New user registration has been disabled by administrator","success":false}
+LOGIN-after-reg https://mux.la -> 200 len=163 | {"message":"Username or password is incorrect, or user has been banned","message_key":"Username or password is incorrect, or user has been banned","success":false}
+REG https://gemini.mux.la -> 200 len=159 | {"message":"New user registration has been disabled by administrator","message_key":"New user registration has been disabled by administrator","success":false}
+LOGIN-after-reg https://gemini.mux.la -> 200 len=163 | {"message":"Username or password is incorrect, or user has been banned","message_key":"Username or password is incorrect, or user has been banned","success":false}
+##### KEY.MUX.LA INVITE BONUS TEST
+REG2 -> 200 len=29 | {"message":"","success":true}
+LOGIN2 -> 200 len=2131 | {"data":{"access_expires_at":1798847315,"access_token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl91c2UiOiJhY2Nlc3MiLCJzaWQiOiIxMDljNDcyZC0yZWI1LTRhN2EtYmU4Ni1hOTk2MWQ0NDQwZTciLCJ1diI6MSwic3YiOjEsImlzcyI6Im5ldy1hcGkiLCJzdWIiOiIyODUiLCJhdWQiOlsibmV3LWFwaS1kYXNoYm9hcmQiXSwiZXhwIjoxNzk4ODQ3MzE1LCJ
+SELF2 -> 200 len=1346 | {"data":{"aff_code":"ERtR","aff_count":0,"aff_history_quota":0,"aff_quota":0,"available_credit_quota":0,"discord_id":"","display_name":"mike_wilson2","email":"","fixed_credit_quota":0,"github_id":"","group":"default","has_password":true,"id":285,"inviter_id":284,"linux_do_id":"","oidc_id":"","permissions":{"admin_permissions":{"audit":{"read":false},"channel":{"operate":false,"read":false,"secret_view":false,"sensitive_write":false,"write":false},"task_plugin":{"bind":false}},"sidebar_modules":{"admin":false},"sidebar_settings":true},"quota":0,"recharge_quota":0,"request_count":0,"role":1,"setting":"{\"gotify_priority\":0,\"sidebar_modules\":\"{\\\"chat\\\":{\\\"chat\\\":true,\\\"enabled\\\"
+TOKEN NEW -> 200 len=29 | {"message":"","success":true}
+TOKENS {"data":{"page":1,"page_size":20,"total":1,"items":[{"id":185,"user_id":285,"key":"y51y**********0iNA","status":1,"name":"k2","created_time":1798846416,"accessed_time":1798846416,"expired_time":-1,"remain_quota":500000,"unlimited_quota":true,"model_limits_enabled":false,"model_limits":"","allow_ips":"","used_quota":0,"group":"grok","cross_group_retry":false,"DeletedAt":null,"allow_user_quota_query":true,"auto_groups":null,"quota_reset_period":"never","quota_reset_amount":0,"last_reset_time":0,"next_reset_time":0}]},"message":"","success":true}
+TOKEY -> 200 len=95 | {"data":{"key":"y51yJOG242LJBm7TaZXeJKoU0yX5oTqwbSTbcBh7dJNE0iNA"},"message":"","success":true}
+KEY=sk-y51yJOG242LJBm7TaZXeJKoU0yX5oTqwbSTbcBh7dJNE0iNA
+CHAT2 grok-4.7 -> 403 len=190 | {"error":{"message":"用户额度不足, 剩余额度: ＄0.000000 (request id: 202701012333373039620388268d9d67uzfBYO7)","type":"new_api_error","param":"","code":"insufficient_user_quota"}}
+CHAT2 grok-4.6 -> 403 len=190 | {"error":{"message":"用户额度不足, 剩余额度: ＄0.000000 (request id: 202701012333377086205238268d9d6Aqnb2TJ2)","type":"new_api_error","param":"","code":"insufficient_user_quota"}}
+##### PASSWORD CANDIDATES (fresh IP per run)
+TRY https://mux.la root/12345678 ok=False st=200 {"message":"Username or password is incorrect, or user has been banned","message_key":"Username or password is incorrect, or user has been banned","success":fal
+TRY https://mux.la root/123456789 ok=False st=200 {"message":"Username or password is incorrect, or user has been banned","message_key":"Username or password is incorrect, or user has been banned","success":fal
+TRY https://mux.la root/password ok=False st=200 {"message":"Username or password is incorrect, or user has been banned","message_key":"Username or password is incorrect, or user has been banned","success":fal
+TRY https://mux.la root/Admin@123 ok=False st=200 {"message":"Username or password is incorrect, or user has been banned","message_key":"Username or password is incorrect, or user has been banned","success":fal
+TRY https://mux.la admin/12345678 ok=False st=200 {"message":"Username or password is incorrect, or user has been banned","message_key":"Username or password is incorrect, or user has been banned","success":fal
+TRY https://mux.la admin/123456789 ok=False st=429 <html>
+<head><title>429 Too Many Requests</title></head>
+<body>
+<center><h1>429 Too Many Requests</h1></center>
+<hr><center>nginx/1.30.5</center>
+</body>
+
+TRY https://mux.la admin/admin@123 ok=False st=429 <html>
+<head><title>429 Too Many Requests</title></head>
+<body>
+<center><h1>429 Too Many Requests</h1></center>
+<hr><center>nginx/1.30.5</center>
+</body>
+
+TRY https://mux.la admin/Muxla@2026 ok=False st=200 {"message":"Username or password is incorrect, or user has been banned","message_key":"Username or password is incorrect, or user has been banned","success":fal
+TRY https://gemini.mux.la root/12345678 ok=False st=200 {"message":"Username or password is incorrect, or user has been banned","message_key":"Username or password is incorrect, or user has been banned","success":fal
+TRY https://gemini.mux.la root/123456789 ok=False st=200 {"message":"Username or password is incorrect, or user has been banned","message_key":"Username or password is incorrect, or user has been banned","success":fal
+TRY https://gemini.mux.la root/password ok=False st=200 {"message":"Username or password is incorrect, or user has been banned","message_key":"Username or password is incorrect, or user has been banned","success":fal
+TRY https://gemini.mux.la root/Admin@123 ok=False st=200 {"message":"Username or password is incorrect, or user has been banned","message_key":"Username or password is incorrect, or user has been banned","success":fal
+TRY https://gemini.mux.la admin/12345678 ok=False st=200 {"message":"Username or password is incorrect, or user has been banned","message_key":"Username or password is incorrect, or user has been banned","success":fal
+TRY https://gemini.mux.la admin/123456789 ok=False st=200 {"message":"Username or password is incorrect, or user has been banned","message_key":"Username or password is incorrect, or user has been banned","success":fal
+TRY https://gemini.mux.la admin/admin@123 ok=False st=429 <html>
+<head><title>429 Too Many Requests</title></head>
+<body>
+<center><h1>429 Too Many Requests</h1></center>
+<hr><center>nginx</center>
+</body>
+</html>
+TRY https://gemini.mux.la admin/Muxla@2026 ok=False st=429 <html>
+<head><title>429 Too Many Requests</title></head>
+<body>
+<center><h1>429 Too Many Requests</h1></center>
+<hr><center>nginx</center>
+</body>
+</html>
+TRY https://key.mux.la root/12345678 ok=False st=200 {"message":"Username or password is incorrect, or user has been banned","message_key":"Username or password is incorrect, or user has been banned","success":fal
+TRY https://key.mux.la root/123456789 ok=False st=200 {"message":"Username or password is incorrect, or user has been banned","message_key":"Username or password is incorrect, or user has been banned","success":fal
+TRY https://key.mux.la root/password ok=False st=200 {"message":"Username or password is incorrect, or user has been banned","message_key":"Username or password is incorrect, or user has been banned","success":fal
+TRY https://key.mux.la root/Admin@123 ok=False st=200 {"message":"Username or password is incorrect, or user has been banned","message_key":"Username or password is incorrect, or user has been banned","success":fal
+TRY https://key.mux.la admin/12345678 ok=False st=200 {"message":"Username or password is incorrect, or user has been banned","message_key":"Username or password is incorrect, or user has been banned","success":fal
+TRY https://key.mux.la admin/123456789 ok=False st=200 {"message":"Username or password is incorrect, or user has been banned","message_key":"Username or password is incorrect, or user has been banned","success":fal
+TRY https://key.mux.la admin/admin@123 ok=False st=200 {"message":"Username or password is incorrect, or user has been banned","message_key":"Username or password is incorrect, or user has been banned","success":fal
+TRY https://key.mux.la admin/Muxla@2026 ok=False st=429 <html>
+<head><title>429 Too Many Requests</title></head>
+<body>
+<center><h1>429 Too Many Requests</h1></center>
+<hr><center>nginx</center>
+</body>
+</html>
+DONE
