@@ -1,4 +1,4 @@
-import os, sys, json, time
+import os, sys, json, time, subprocess
 
 BASE = 'https://g.hotkey.top'
 
@@ -40,24 +40,35 @@ Object.defineProperty(navigator, 'languages', {get: () => ['zh-CN','zh','en-US',
 def log(*a):
     print(*a, flush=True)
 
-
 def git_push(note):
-    import subprocess
     try:
-        subprocess.run('git add -A . ; git commit -q -m "g0101 '+note+'" ; git push origin HEAD:g0101', shell=True, timeout=90)
+        subprocess.run('git add -A . ; git commit -q -m "g0101 '+note+'" ; git push origin HEAD:g0101', shell=True, timeout=120)
         log('GITPUSH', note)
     except Exception as e:
         log('GITPUSHERR', note, repr(e)[:200])
 
-def load_cfg():
-    try:
-        return json.load(open('g_cfg.json'))
-    except Exception:
-        return {}
-
-CFG = load_cfg()
+CFG = {}
+try:
+    CFG = json.load(open('g_cfg.json'))
+except Exception:
+    pass
 CANDIDATES = CFG.get('candidates') or [['admin', 'admin123']]
-VARIANTS = CFG.get('variants') or ['pw', 'patch']
+VARIANTS = CFG.get('variants') or ['pw']
+
+
+def dump_frames(page, tag):
+    try:
+        frames = page.frames
+    except Exception as e:
+        log('FRAMEERR', repr(e)[:150])
+        return
+    for f in frames:
+        txt = ''
+        try:
+            txt = f.locator('body').inner_text(timeout=1500).strip().replace('\n', ' ')[:250]
+        except Exception:
+            txt = ''
+        log('FRAME', tag, f.url[:110], '|', txt)
 
 
 def make_page(pw, variant):
@@ -66,25 +77,45 @@ def make_page(pw, variant):
         '--disable-blink-features=AutomationControlled',
         '--lang=zh-CN',
     ]
-    kw = dict(headless=False, channel='chrome', args=args,
+    headless = (variant == 'pwheadless')
+    kw = dict(headless=headless, channel='chrome', args=args,
               ignore_default_args=['--enable-automation'])
-    if variant == 'proxy':
-        px = CFG.get('proxies') or ['http://eu3061110:FYCsjpdO7G@77.83.1.1:7952']
-        kw['proxy'] = {'server': px[0]}
     browser = pw.chromium.launch(**kw)
     ctx = browser.new_context(locale='zh-CN', timezone_id='Asia/Shanghai',
                               viewport={'width': 1366, 'height': 850},
                               color_scheme='light')
     ctx.add_init_script(STEALTH)
     page = ctx.new_page()
-    page.on('response', lambda r: log('RESP', r.status, r.url[:160]) if ('cloudflare' in r.url or 'turnstile' in r.url or '/api/' in r.url) else None)
+    page.on('console', lambda m: log('CONSOLE', m.type, (m.text or '')[:200]))
+    page.on('pageerror', lambda e: log('PAGEERR', str(e)[:200]))
+
+    def on_resp(r):
+        try:
+            u = r.url
+            if 'challenges.cloudflare.com' in u:
+                b = ''
+                if ('pat' in u) or r.status >= 400:
+                    try:
+                        b = (r.text() or '')[:200]
+                    except Exception:
+                        b = ''
+                log('CF', r.status, u[:140], b.replace('\n', ' '))
+            elif '/api/' in u:
+                log('API', r.status, r.method, u[:140])
+        except Exception:
+            pass
+    page.on('response', on_resp)
     return browser, ctx, page
 
 
-def solve_token(page, idx, max_wait=60):
+def solve_token(page, variant, idx, max_wait=90):
     t0 = time.time()
-    last_click = 0
+    clicks = 0
+    click_t = 0.0
     tok = ''
+    shot15 = False
+    shot40 = False
+    frames8 = False
     while time.time() - t0 < max_wait:
         try:
             tok = page.evaluate("()=>{const e=document.querySelector('input[name=\"cf-turnstile-response\"]');return e?e.value:''}") or ''
@@ -93,21 +124,54 @@ def solve_token(page, idx, max_wait=60):
         if tok:
             break
         el = time.time() - t0
-        if el > 6 and time.time() - last_click > 10:
+        if el > 8 and not frames8:
+            frames8 = True
+            dump_frames(page, 't8')
+        if clicks == 0 and el > 6:
             try:
-                box = page.evaluate("""()=>{const c=document.getElementById('login-turnstile-widget'); if(!c) return null; try{c.scrollIntoView({block:'center'})}catch(e){}; const r=c.getBoundingClientRect(); return {x:r.x,y:r.y,w:r.width,h:r.height}}""")
-                if box and box.get('w', 0) > 0 and box.get('y', 0) >= 0 and box.get('y', 0) < 900:
-                    x = box['x'] + max(22, min(42, box['w'] / 5.0))
+                box = page.evaluate("""()=>{const c=document.getElementById('login-turnstile-widget');if(!c)return null;try{c.scrollIntoView({block:'center'})}catch(e){};const r=c.getBoundingClientRect();return {x:r.x,y:r.y,w:r.width,h:r.height}}""")
+                if box and box.get('w', 0) > 0 and 0 <= box.get('y', 0) < 860:
+                    x = box['x'] + 24
                     y = box['y'] + box['h'] / 2.0
-                    page.mouse.move(x - 140, y - 50, steps=10)
-                    page.mouse.move(x - 40, y - 10, steps=8)
+                    page.mouse.move(x - 120, y - 40, steps=10)
+                    page.mouse.move(x - 30, y - 8, steps=8)
                     page.mouse.move(x, y, steps=4)
                     page.mouse.click(x, y)
-                    log('CLICK', idx, round(el, 1), box)
-                    last_click = time.time()
+                    clicks = 1
+                    click_t = time.time()
+                    log('CLICK', variant, idx, round(el, 1), box, x, y)
             except Exception as e:
-                log('CLICKERR', idx, repr(e)[:200])
+                log('CLICKERR', variant, idx, repr(e)[:200])
+        elif clicks == 1 and time.time() - click_t > 22:
+            try:
+                box = page.evaluate("""()=>{const c=document.getElementById('login-turnstile-widget');if(!c)return null;const r=c.getBoundingClientRect();return {x:r.x,y:r.y,w:r.width,h:r.height}}""")
+                if box:
+                    x = box['x'] + 24
+                    y = box['y'] + box['h'] / 2.0
+                    page.mouse.click(x, y)
+                    clicks = 2
+                    click_t = time.time()
+                    log('CLICK2', variant, idx, round(el, 1))
+            except Exception:
+                pass
+        if not shot15 and el > 15:
+            shot15 = True
+            try:
+                page.screenshot(path='shot_%s_%d_15.png' % (variant, idx))
+            except Exception:
+                pass
+        if not shot40 and el > 40:
+            shot40 = True
+            try:
+                page.screenshot(path='shot_%s_%d_40.png' % (variant, idx))
+            except Exception:
+                pass
         time.sleep(0.5)
+    dump_frames(page, 'end')
+    try:
+        page.screenshot(path='shot_%s_%d_end.png' % (variant, idx))
+    except Exception:
+        pass
     return tok, time.time() - t0
 
 
@@ -144,10 +208,10 @@ def run_variant(variant):
         except Exception as e:
             log('LAUNCH_ERR', variant, repr(e)[:300])
             return False, False
-        log('VARIANT', variant, 'browser', browser.version)
+        log('VARIANT', variant, 'browser', browser.version, 'headless', variant == 'pwheadless')
         solved_any = False
         logged_in = False
-        last_post = 0
+        last_post = 0.0
         try:
             for idx, cand in enumerate(CANDIDATES):
                 u, p = cand[0], cand[1]
@@ -157,15 +221,11 @@ def run_variant(variant):
                     log('NAV_ERR', idx, repr(e)[:200])
                     time.sleep(4)
                     continue
-                tok, el = solve_token(page, idx, max_wait=60 if idx == 0 else 45)
+                tok, el = solve_token(page, variant, idx, max_wait=90 if idx == 0 else 60)
                 log('TOKEN', variant, idx, u, 'len=%d' % len(tok), 't=%.1f' % el, tok[:30])
                 if tok:
                     solved_any = True
                 else:
-                    try:
-                        log('WIDGET_HTML', page.evaluate("()=>document.getElementById('login-turnstile-widget')?.outerHTML?.slice(0,400)"))
-                    except Exception:
-                        pass
                     if idx == 0:
                         break
                     continue
@@ -187,16 +247,18 @@ def run_variant(variant):
                         json.dump(ctx.storage_state(), open('resp_g0101_state.json', 'w'))
                     except Exception as e:
                         log('COOKIES_ERR', repr(e))
+                    log('ME', page.evaluate("async()=>{const r=await fetch('/api/me',{credentials:'include'});return r.status+':'+(await r.text()).slice(0,500)}"))
                     harvest(page)
                     break
             if logged_in:
+                git_push('variant_' + variant + '_logged')
                 return solved_any, True
         finally:
             try:
                 browser.close()
             except Exception:
                 pass
-        git_push('variant_'+variant+'_'+str(int(logged_in)))
+        git_push('variant_' + variant + '_' + str(int(logged_in)))
         return solved_any, logged_in
 
 
