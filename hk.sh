@@ -1,10 +1,13 @@
 #!/bin/bash
 {
-python3 p245364b.py
+echo "== start $(date -u +%FT%TZ)"
+python3 -m pip install -q playwright 2>&1 | tail -1
+python3 -m playwright install chromium 2>&1 | tail -2
+if command -v xvfb-run >/dev/null; then xvfb-run -a python3 -u p245364c.py; else python3 -u p245364c.py; fi
 echo "== ts $(date -u +%FT%TZ) done"
-} > out2.txt 2>&1
+} > out_p245364c.txt 2>&1
 git config user.email hk@example.com
 git config user.name hk
-git add out2.txt
-git commit -m "p245364b out" || true
+git add out_p245364c.txt
+git commit -m "p245364c out" || true
 git push origin HEAD:p245364 || true
