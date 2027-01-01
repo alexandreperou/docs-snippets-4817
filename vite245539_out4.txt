@@ -13,3 +13,4 @@ DNS ['205.209.110.82']
 === /docker-compose.yml                           code=0 ct= len=None sha= dt=8.09 <urlopen error timed out>
 === /package.json                                 code=0 ct= len=None sha= dt=8.06 <urlopen error timed out>
 === /vite.config.ts                               code=0 ct= len=None sha= dt=8.01 <urlopen error timed out>
+=== /src/.env                                     code=0 ct= len=None sha= dt=8.07 <urlopen error timed out>
