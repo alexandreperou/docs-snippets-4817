@@ -1,34 +1,108 @@
-== ts 2027-01-01T17:55:21Z
-== turnstile-config
-HTTP/1.1 200 OK
-Server: nginx
-Date: Fri, 01 Jan 2027 17:55:21 GMT
-Content-Type: application/json; charset=utf-8
-Content-Length: 99
-Connection: keep-alive
-Cache-Control: no-store
-Content-Security-Policy: default-src 'self'; script-src 'self' https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' https: data:; connect-src 'self' https://challenges.cloudflare.com; frame-src 'self' https://challenges.cloudflare.com; frame-ancestors 'none'; base-uri 'self'; form-action 'self'
-Referrer-Policy: strict-origin-when-cross-origin
-Strict-Transport-Security: max-age=31536000; includeSubDomains
-X-Content-Type-Options: nosniff
-X-Frame-Options: DENY
+admin|admin|tok= -> 400 | sc= | {"error":"?????????????????????"}
 
-{"enabled":true,"site_key":"0x4AAAAAAHK_YMJD5It-MwD_","require_all_scopes":false,"action":"login"}
+admin|admin|tok=x -> 400 | sc= | {"error":"???????????????"}
 
-== login admin/admin
-HTTP/1.1 400 Bad Request
-Server: nginx
-Date: Fri, 01 Jan 2027 17:55:21 GMT
-Content-Type: application/json; charset=utf-8
-Content-Length: 76
-Connection: keep-alive
-Cache-Control: no-store
-Content-Security-Policy: default-src 'self'; script-src 'self' https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' https: data:; connect-src 'self' https://challenges.cloudflare.com; frame-src 'self' https://challenges.cloudflare.com; frame-ancestors 'none'; base-uri 'self'; form-action 'self'
-Referrer-Policy: strict-origin-when-cross-origin
-Strict-Transport-Security: max-age=31536000; includeSubDomains
-X-Content-Type-Options: nosniff
-X-Frame-Options: DENY
+admin|wrongzz1|tok= -> 400 | sc= | {"error":"?????????????????????"}
 
-{"error":"该账号已开启真人验证，请完成真人验证后登录"}
+admin|admin123|tok= -> 400 | sc= | {"error":"?????????????????????"}
 
-== done
+admin|123456|tok= -> 400 | sc= | {"error":"?????????????????????"}
+
+admin|admin123456|tok= -> 429 | sc= | {"error":"??????????????"}
+
+admin|password|tok= -> 429 | sc= | {"error":"??????????????"}
+
+admin|admin888|tok= -> 429 | sc= | <html>
+<head><title>429 Too Many Requests</title></head>
+<body>
+<center><h1>429 Too Many Requests</h1></center>
+<hr><center>nginx</center>
+</body>
+</html>
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Ch
+admin|hotkey123|tok= -> 429 | sc= | <html>
+<head><title>429 Too Many Requests</title></head>
+<body>
+<center><h1>429 Too Many Requests</h1></center>
+<hr><center>nginx</center>
+</body>
+</html>
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Ch
+admin|admin@123|tok= -> 429 | sc= | {"error":"??????????????"}
+
+root|123456|tok= -> 429 | sc= | <html>
+<head><title>429 Too Many Requests</title></head>
+<body>
+<center><h1>429 Too Many Requests</h1></center>
+<hr><center>nginx</center>
+</body>
+</html>
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Ch
+root|admin123|tok= -> 429 | sc= | <html>
+<head><title>429 Too Many Requests</title></head>
+<body>
+<center><h1>429 Too Many Requests</h1></center>
+<hr><center>nginx</center>
+</body>
+</html>
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Ch
+manager|manager123|tok= -> 429 | sc= | <html>
+<head><title>429 Too Many Requests</title></head>
+<body>
+<center><h1>429 Too Many Requests</h1></center>
+<hr><center>nginx</center>
+</body>
+</html>
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Ch
+principal|principal123|tok= -> 429 | sc= | <html>
+<head><title>429 Too Many Requests</title></head>
+<body>
+<center><h1>429 Too Many Requests</h1></center>
+<hr><center>nginx</center>
+</body>
+</html>
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Ch
+supplier|supplier123|tok= -> 429 | sc= | {"error":"??????????????"}
+
+administrator|admin123|tok= -> 429 | sc= | <html>
+<head><title>429 Too Many Requests</title></head>
+<body>
+<center><h1>429 Too Many Requests</h1></center>
+<hr><center>nginx</center>
+</body>
+</html>
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Ch
+supplier|supplier|tok= -> 429 | sc= | <html>
+<head><title>429 Too Many Requests</title></head>
+<body>
+<center><h1>429 Too Many Requests</h1></center>
+<hr><center>nginx</center>
+</body>
+</html>
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Ch
+OK_CREDS []
+== ts 2027-01-01T17:57:37Z done
