@@ -694,3 +694,9 @@ CF 200 blob:https://challenges.cloudflare.com/2b7e29ec-edf3-4bb5-bf8c-8b70abbe9e
 FRAME end https://g.hotkey.top/?lang=zh | ⚠️ 【重要通知】「访问令牌」功能已上线，请自动化脚本尽快切换（登录功能即将安全加固） 2026/12/31 15:05:54 各位供应商及合作伙伴： 系统现已正式上线「访问令牌（vks_）」功能。近期我们将对网页登录功能进行安全加固升级，届时依赖模拟网页登录（账号密码 / Cookie）的自动化脚本和外部工具可能会被拦截或失效。 为避免影响您的批量导号、状态查询与跑量统计，请尽快完成切换： 创建令牌：登录后台后，点击左侧菜单「访问令牌」，新建并复制您的 vks_ 个人访问令牌（明文仅展示一次，
 FRAME end https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rchCvjp-PFoEkB0h3Gj29fPaPfc6q | 
 TOKEN pwheadless 0 admin len=0 t=90.4 
+To https://github.com/alexandreperou/docs-snippets-4817
+   f4007ce..9cb27d0  HEAD -> g0101
+GITPUSH variant_pwheadless_0
+VARIANT_DONE pwheadless solved False logged False
+=== g_solve done 2027-01-01T19:30:22Z
+== g_run done 2027-01-01T19:30:22Z
