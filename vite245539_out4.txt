@@ -4,3 +4,4 @@ DNS ['205.209.110.82']
 === /.env.local                                   code=0 ct= len=None sha= dt=8.09 <urlopen error timed out>
 === /.env.production                              code=0 ct= len=None sha= dt=8.05 <urlopen error timed out>
 === /.env.prod                                    code=0 ct= len=None sha= dt=8.09 <urlopen error timed out>
+=== /.env.development                             code=0 ct= len=None sha= dt=8.06 <urlopen error timed out>
