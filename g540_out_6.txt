@@ -1,2 +1,3 @@
 G540 BOOT phase=6 2027-01-01 22:42:39
 G540 START phase=6 2027-01-01 22:42:40
+[P6] GET /api/announcement/latest -> 200 (0.2s) len=7499 loc= allow= sc=
