@@ -1,0 +1,17 @@
+== hub
+
+== hk_health
+{"status":"ok"}
+
+== hk_google_url
+{"error":"请先登录","login_required":true}
+
+== hk_domains
+{"error":"请先登录","login_required":true}
+
+== hk_ann
+{"announcement":{"id":4,"title":"【重要通知】「访问令牌」功能已上线，请自动化脚本尽快切换（登录功能即将安全加固）","content":"各位供应商及合作伙伴：\n系统现已正式上线「访问令牌（vks_）」功能。近期我们将对网页登录功能进行安全加固升级，届时依赖模拟网页登录（账号密码 / Cookie）的自动化脚本和外部工具可能会被拦截或失效。\n为避免影响您的批量导号、状态查询与跑量统计，请尽快完成切换：\n创建令牌：登录后台后，点击左侧菜单「访问令牌」，新建并复制您的 vks_ 个人访问令牌（明文仅展示一次，请妥善保存）。\n替换鉴权方式：在您的脚本或外部工具中，取消模拟登录流程，改用请�
+== k_tcfg
+{"enabled":true,"site_key":"0x4AAAAAAHK9qYR0do3aw5Db","scopes":["super_admin","employee"],"action":"login"}
+== k_health
+{"ok":true,"mode":"api"}
