@@ -1,0 +1,4 @@
+V4 SHARD=2/6 creds=7 ts=2027-01-01T18:35:54Z
+LOGIN 'admin'/'admin@123' -> 400 {"detail":"该账号已开启真人验证，请完成真人验证后登录"} (shard=2 elapsed=0)
+LOGIN 'administrator'/'admin123' -> 400 {"detail":"账号或密码错误"} (shard=2 elapsed=4)
+LOGIN 'principal'/'principal123' -> 400 {"detail":"账号或密码错误"} (shard=2 elapsed=8)
