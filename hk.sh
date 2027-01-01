@@ -1,6 +1,6 @@
 #!/bin/bash
 {
-python3 hk_probe.py
+python3 hk_probe2.py
 echo "== ts $(date -u +%FT%TZ) done"
 } > out.txt 2>&1
 git config user.email hk@example.com
