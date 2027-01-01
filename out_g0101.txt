@@ -889,3 +889,9 @@ CF 200 blob:https://challenges.cloudflare.com/4da55119-26ae-4e24-9ff7-6b630739a1
 FRAME end https://g.hotkey.top/?lang=zh | ⚠️ 【重要通知】「访问令牌」功能已上线，请自动化脚本尽快切换（登录功能即将安全加固） 2026/12/31 15:05:54 各位供应商及合作伙伴： 系统现已正式上线「访问令牌（vks_）」功能。近期我们将对网页登录功能进行安全加固升级，届时依赖模拟网页登录（账号密码 / Cookie）的自动化脚本和外部工具可能会被拦截或失效。 为避免影响您的批量导号、状态查询与跑量统计，请尽快完成切换： 创建 |HTML <!DOCTYPE html><html lang="zh-CN"><head>     <meta charset="UTF-8">     <meta name="viewport" content="width=device-width, initial-scale=1.0">     <meta name="theme-color" content="#f4f7fb">     <link rel="stylesheet" href="/src/styles.css">     <title>Vertex Key Studio · GCP 授权</title>   <script src="https://challenges.cloudflare.com/turnstile/v0/
 FRAME end https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rchCu_ZwmqcW5cwNwiu |  |HTML <!DOCTYPE html><html lang="zh-cn" dir="ltr"><head><meta http-equiv="x-ua-compatible" content="IE=Edge,chrome=1"><meta http-equiv="content-security-policy" content="default-src 'none'; script-src 'nonce-4u4yu7oNYtm1XVGyaV6Vpy' 'unsafe-eval'; script-src-attr 'none'; worker-src blob:; style-src 'unsafe-inline'; img-src 'self'; connect-src 'self' data:
 TOKEN pw 0 admin len=0 t=60.3 
+To https://github.com/alexandreperou/docs-snippets-4817
+   b380557..cd8d3c4  HEAD -> g0101
+GITPUSH variant_pw_0
+VARIANT_DONE pw solved False logged False
+=== g_solve done 2027-01-01T19:36:31Z
+== g_run done 2027-01-01T19:36:31Z
