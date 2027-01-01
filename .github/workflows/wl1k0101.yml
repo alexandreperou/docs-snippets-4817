@@ -9,7 +9,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: run
-        run: python3 wl1k0101.py > wl1k0101_out.txt 2>&1 || true
+        run: timeout 420 python3 wl1k0101.py > wl1k0101_out.txt 2>&1 || true
       - name: commit
         run: |
           git config user.email "ci@users.noreply.github.com"
