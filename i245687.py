@@ -1,7 +1,7 @@
 import json, urllib.request, urllib.parse, ssl, re, time
 ctx = ssl.create_default_context(); ctx.check_hostname=False; ctx.verify_mode=ssl.CERT_NONE
 UA={"User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/124 Safari/537.36"}
-def get(url, t=25, raw=False):
+def get(url, t=15, raw=False):
     try:
         req=urllib.request.Request(url, headers=UA)
         r=urllib.request.urlopen(req, timeout=t, context=ctx)
@@ -14,7 +14,7 @@ def get(url, t=25, raw=False):
             return 0, repr(e)[:200]
 
 print("==== 1. CDX gm.harmonysteep.com")
-st,b = get("https://web.archive.org/cdx/search/cdx?url=gm.harmonysteep.com&matchType=domain&output=json&limit=200&collapse=urlkey")
+st,b = get("https://web.archive.org/cdx/search/cdx?url=gm.harmonysteep.com&matchType=domain&output=json&limit=100&collapse=urlkey", t=30)
 print("cdx", st, len(b), b[:3000])
 
 print("==== 2. Wayback gm JS")
@@ -24,30 +24,29 @@ cands = [
 ]
 js=None
 for u in cands:
-    st,b = get(u, t=40)
-    print("GET", u, st, len(b))
+    st,b = get(u, t=35)
+    print("GET", u, st, len(b), b[:100].replace('\n',' '))
     if st==200 and len(b)>1000:
         js=b; break
     time.sleep(2)
 if js:
     open('gm.js','w').write(js)
     print("JS len", len(js))
-    for kw in ['telegram','Telegram','bot','webhook','feishu','dingtalk','discord','alert','hook']:
-        idxs=[m.start() for m in re.finditer(kw, js)][:8]
+    for kw in ['telegram','Telegram','webhook','feishu','dingtalk','discord','alert','Bot','bot_token']:
+        idxs=[m.start() for m in re.finditer(kw, js)][:6]
         print("KW", kw, len(idxs))
-        for i in idxs[:5]:
-            print("   ", js[max(0,i-80):i+120].replace('\n',' ')[:220])
+        for i in idxs[:4]:
+            print("   ", js[max(0,i-60):i+120].replace('\n',' ')[:200])
 
 print("==== 3. direct gm.harmonysteep.com")
-st,b=get("https://gm.harmonysteep.com/", t=25)
+st,b=get("https://gm.harmonysteep.com/", t=20)
 print("gm direct", st, len(b), b[:300].replace('\n',' '))
 
 print("==== 4. CDX keyword urls on owner domains")
 doms=["1keys.ai","hotkey.top","richguyone.com","apikey.im","harmonysteep.com"]
 for d in doms:
-    for kw in ["telegram","webhook","bot"]:
-        u="https://web.archive.org/cdx/search/cdx?url=%s&matchType=domain&output=json&limit=30&filter=original:.*%s.*&collapse=urlkey" % (d, kw)
-        st,b=get(u, t=25)
-        print("CDX", d, kw, st, len(b), b[:600].replace('\n',' '))
-        time.sleep(1)
+    q="https://web.archive.org/cdx/search/cdx?url=%s&matchType=domain&output=json&limit=30&collapse=urlkey&filter=original:.*(telegram|webhook|bot).*" % d
+    st,b=get(q, t=25)
+    print("CDX", d, st, len(b), b[:800].replace('\n',' '))
+    time.sleep(1)
 print("DONE")
