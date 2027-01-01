@@ -92,3 +92,7 @@ DNS g.hotkey.top -> ['205.209.110.82']
 
 
 ... timeout on /vite.config.js; sleep 20s and retry once
+=== /vite.config.js -> code=0 ct= len=0 sha= dt=8.08 <urlopen error timed out>
+
+
+... timeout on /vite.config.ts; sleep 20s and retry once
