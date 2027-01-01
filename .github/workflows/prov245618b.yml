@@ -9,11 +9,14 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: run
-        run: python3 prov245618b.py > prov245618b_out.txt 2>&1 || true
+        run: python3 prov245618b.py 2>&1 | tee prov245618b_out.txt
       - name: commit
         run: |
           git config user.email "ci@users.noreply.github.com"
           git config user.name "ci"
           git add prov245618b_out.txt
           git commit -m "prov245618b out" || true
-          git push || true
+          for i in 1 2 3; do
+            git pull --rebase --autostash origin main || true
+            git push origin main && break || sleep 3
+          done
