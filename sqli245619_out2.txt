@@ -1,0 +1,8 @@
+SQLI2 START 2027-01-01 22:39:58
+[health] 200 '{"status":"ok"}\n'
+[p_dashdash_sp] user="admin' -- " -> 401 (0.25s) '{"error":"账号或密码错误"}\n'
+[p_hash] user="admin'#" -> 401 (0.24s) '{"error":"账号或密码错误"}\n'
+[p_or11_admin] user="admin' OR '1'='1' -- " -> 401 (0.25s) '{"error":"账号或密码错误"}\n'
+[p_or11_any] user="' OR '1'='1' -- " -> 401 (0.24s) '{"error":"账号或密码错误"}\n'
+[p_or11_hash] user="admin' OR '1'='1'#" -> 401 (0.26s) '{"error":"账号或密码错误"}\n'
+SQLI2 DONE 2027-01-01 22:40:22

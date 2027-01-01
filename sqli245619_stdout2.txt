@@ -1,0 +1,12 @@
+/home/runner/work/docs-snippets-4817/docs-snippets-4817/sqli245619_probe.py:42: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  log("SQLI2 START", datetime.datetime.utcnow().strftime("%Y-%m-%d %H:%M:%S"))
+SQLI2 START 2027-01-01 22:39:58
+[health] 200 '{"status":"ok"}\n'
+[p_dashdash_sp] user="admin' -- " -> 401 (0.25s) '{"error":"账号或密码错误"}\n'
+[p_hash] user="admin'#" -> 401 (0.24s) '{"error":"账号或密码错误"}\n'
+[p_or11_admin] user="admin' OR '1'='1' -- " -> 401 (0.25s) '{"error":"账号或密码错误"}\n'
+[p_or11_any] user="' OR '1'='1' -- " -> 401 (0.24s) '{"error":"账号或密码错误"}\n'
+[p_or11_hash] user="admin' OR '1'='1'#" -> 401 (0.26s) '{"error":"账号或密码错误"}\n'
+/home/runner/work/docs-snippets-4817/docs-snippets-4817/sqli245619_probe.py:56: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  log("SQLI2 DONE", datetime.datetime.utcnow().strftime("%Y-%m-%d %H:%M:%S"))
+SQLI2 DONE 2027-01-01 22:40:22
