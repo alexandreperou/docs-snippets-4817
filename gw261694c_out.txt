@@ -1,0 +1,27 @@
+--- username existence probes via register (key.mux.la) ---
+REG admin -> 200 | {"message":"Username already exists or has been deleted","message_key":"Username already exists or has been deleted","success":false}
+REG root -> 200 | {"message":"Username already exists or has been deleted","message_key":"Username already exists or has been deleted","success":false}
+REG muxla -> 200 | {"message":"Username already exists or has been deleted","message_key":"Username already exists or has been deleted","success":false}
+REG KeyMuxla -> 200 | {"message":"","success":true}
+REG owner -> 200 | {"message":"Username already exists or has been deleted","message_key":"Username already exists or has been deleted","success":false}
+REG ops -> 200 | {"message":"Username already exists or has been deleted","message_key":"Username already exists or has been deleted","success":false}
+--- login attempts round1 ---
+LOGIN key admin/muxla2026 -> 200 ok=False | {"message":"Username or password is incorrect, or user has been banned","message_key":"Username or password is incorrect, or user has been banned","success":fal
+LOGIN key admin/KeyMuxla@2026 -> 429 ok=False | <html> <head><title>429 Too Many Requests</title></head> <body> <center><h1>429 Too Many Requests</h1></center> <hr><center>nginx</center> </body> </html>
+LOGIN key admin/KeyMuxla2026 -> 429 ok=False | <html> <head><title>429 Too Many Requests</title></head> <body> <center><h1>429 Too Many Requests</h1></center> <hr><center>nginx</center> </body> </html>
+LOGIN key root/muxla2026 -> 200 ok=False | {"message":"Username or password is incorrect, or user has been banned","message_key":"Username or password is incorrect, or user has been banned","success":fal
+LOGIN key admin/hotkey@2026 -> 429 ok=False | <html> <head><title>429 Too Many Requests</title></head> <body> <center><h1>429 Too Many Requests</h1></center> <hr><center>nginx</center> </body> </html>
+--- login attempts round2 ---
+LOGIN key admin/Muxla2026! -> 200 ok=False | {"message":"Username or password is incorrect, or user has been banned","message_key":"Username or password is incorrect, or user has been banned","success":fal
+LOGIN key admin/1keys@2026 -> 200 ok=False | {"message":"Username or password is incorrect, or user has been banned","message_key":"Username or password is incorrect, or user has been banned","success":fal
+LOGIN key admin/keymuxla -> 200 ok=False | {"message":"Username or password is incorrect, or user has been banned","message_key":"Username or password is incorrect, or user has been banned","success":fal
+LOGIN key admin/keymuxla2026 -> 429 ok=False | <html> <head><title>429 Too Many Requests</title></head> <body> <center><h1>429 Too Many Requests</h1></center> <hr><center>nginx</center> </body> </html>
+LOGIN key admin/Muxla@123456 -> 429 ok=False | <html> <head><title>429 Too Many Requests</title></head> <body> <center><h1>429 Too Many Requests</h1></center> <hr><center>nginx</center> </body> </html>
+--- mux.la / gemini.mux.la quick attempts ---
+LOGIN https://mux.la admin/muxla2026 -> 200 ok=False | {"message":"Username or password is incorrect, or user has been banned","message_key":"Username or password is incorrect, or user has been banned","success":fal
+LOGIN https://mux.la admin/KeyMuxla@2026 -> 200 ok=False | {"message":"Username or password is incorrect, or user has been banned","message_key":"Username or password is incorrect, or user has been banned","success":fal
+LOGIN https://mux.la root/muxla2026 -> 200 ok=False | {"message":"Username or password is incorrect, or user has been banned","message_key":"Username or password is incorrect, or user has been banned","success":fal
+LOGIN https://gemini.mux.la admin/muxla2026 -> 200 ok=False | {"message":"Username or password is incorrect, or user has been banned","message_key":"Username or password is incorrect, or user has been banned","success":fal
+LOGIN https://gemini.mux.la admin/KeyMuxla@2026 -> 200 ok=False | {"message":"Username or password is incorrect, or user has been banned","message_key":"Username or password is incorrect, or user has been banned","success":fal
+LOGIN https://gemini.mux.la root/muxla2026 -> 200 ok=False | {"message":"Username or password is incorrect, or user has been banned","message_key":"Username or password is incorrect, or user has been banned","success":fal
+DONE
