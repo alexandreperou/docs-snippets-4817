@@ -31,3 +31,4 @@ ANON auto-ops-deepseek /api/auto-ops/deepseek -> -1 URLError(TimeoutError('timed
 ANON settings-oss-storage /api/settings/oss-storage -> -1 URLError(TimeoutError('timed out'))
 ANON settings-vk-settlement-push /api/settings/vk-settlement-push -> -1 URLError(TimeoutError('timed out'))
 ANON settings-proxies-export /api/settings/proxies/export -> -1 URLError(TimeoutError('timed out'))
+ANON announcements-latest /api/announcements/latest -> -1 URLError(TimeoutError('timed out'))
