@@ -1,0 +1,82 @@
+== start 2027-01-01T22:38:35Z
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■| 100% of 131.6 MiB
+Chrome Headless Shell 161.0.8219.4 (playwright chromium-headless-shell v1260) downloaded to /home/runner/.cache/ms-playwright/chromium_headless_shell-1260
+[   0s] URL https://developers.cloudflare.com/turnstile/reference/client-side-errors/ 200 130075
+[   0s] URL https://html.duckduckgo.com/html/?q=turnstile+%22error+600010%22 202 15255
+[   0s] CTX /anomaly.js?sv=html&cc=sre&ti=1798843128&gk=d4cd0dabcf4caa22ad92fab40844c786&p=8357600b78863c1e7c49051f1c8b8ed5-f59106a4d74a07ecb5924c9aab63dbf4-d00e62f93da14d23e5aa76f46040ff07-cec50d923f1504ed24d6a4507fa1baaf-987471843ddc0db1b4037267752a2fae-c2248d9ecc9f9c74b56aea49f0e0a136-6c7dc479ed28087f7fd078315bd86879-0f947c91ad5094b977105a88527e9cb9-10b707df866e8e33cfbabeee6b8e1401&q=turnstile &quot;error 600010&quot;&o=MXa69DUjRdhLRj%2Frsp5EBjb65TQTmKE93K6hyaq0KtcY196N8V%2BamdEGp7lunIPZBtucS2i1uoNH%0AwjIif2O4IQ%3D%3D%0A&r=usc" target="ifr" method="POST"></form> <form id="challenge-form" action="//duckduckgo.com/anomaly.js?sv=html&cc=sre&st=1798843128&gk=d4cd0dabcf4caa22ad92fab40844c786&p=8357600b788
+[   0s] CTX /anomaly.js?sv=html&cc=sre&st=1798843128&gk=d4cd0dabcf4caa22ad92fab40844c786&p=8357600b78863c1e7c49051f1c8b8ed5-f59106a4d74a07ecb5924c9aab63dbf4-d00e62f93da14d23e5aa76f46040ff07-cec50d923f1504ed24d6a4507fa1baaf-987471843ddc0db1b4037267752a2fae-c2248d9ecc9f9c74b56aea49f0e0a136-6c7dc479ed28087f7fd078315bd86879-0f947c91ad5094b977105a88527e9cb9-10b707df866e8e33cfbabeee6b8e1401&q=turnstile &quot;error 600010&quot;&o=MXa69DUjRdhLRj%2Frsp5EBjb65TQTmKE93K6hyaq0KtcY196N8V%2BamdEGp7lunIPZBtucS2i1uoNH%0AwjIif2O4IQ%3D%3D%0A&r=usc" method="POST"> <div class="anomaly-modal__mask"> <div class="anomaly-modal__modal is-ie" data-testid="anomaly-modal"> <div class="anomaly-modal__title">Unfortunately, bots use
+[   2s] launched {"channel": "chrome", "headless": false}
+[   3s] title Vertex Key Studio · GCP 授权 url https://g.hotkey.top/?lang=en
+[   3s] RESP 200 https://g.hotkey.top/api/turnstile-config
+[   3s] RESP 200 https://g.hotkey.top/api/turnstile-config
+[   3s] RESP 302 https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit
+[   4s] RESP 200 https://challenges.cloudflare.com/turnstile/v0/g/17ee31ac63b7/api.js
+[   4s] RESP 200 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rch/nl2id/0x4AAAAAAHK_YMJD5It
+[   5s] RESP 200 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/fo/2540872066:1798841420:F7Ty6gdEPglUZqei9DYm
+[   6s] RESP 401 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/pat/a7350445790a68e8/1798843133571/94aaaf43c3
+[   6s] RESP 204 https://brunhild.challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/i/a7350445790a68e8/CvqQKvfWe46OaNAG4
+[   7s] RESP 200 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/di/a7350445790a68e8/1798843133572/Cu9JFeisNvf
+[   8s] RESP 200 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/fo/2540872066:1798841420:F7Ty6gdEPglUZqei9DYm
+[  10s] waiting {"ts": "", "inp": "", "n": 1, "has": true, "w": "<div><div></div><input type=\"hidden\" name=\"cf-turnstile-response\" id=\"cf-chl-widget-nl2id_respon
+[  16s] waiting {"ts": "", "inp": "", "n": 1, "has": true, "w": "<div><div></div><input type=\"hidden\" name=\"cf-turnstile-response\" id=\"cf-chl-widget-nl2id_respon
+[  22s] waiting {"ts": "", "inp": "", "n": 1, "has": true, "w": "<div><div></div><input type=\"hidden\" name=\"cf-turnstile-response\" id=\"cf-chl-widget-nl2id_respon
+[  28s] waiting {"ts": "", "inp": "", "n": 1, "has": true, "w": "<div><div></div><input type=\"hidden\" name=\"cf-turnstile-response\" id=\"cf-chl-widget-nl2id_respon
+[  31s] no token (no click) 20s; frames [["https://g.hotkey.top/?lang=en", "\u26a0\ufe0f [Important] Access Tokens Now Available \u2014 Please Migrate Your Scripts Soon (Login Security Hardening Upcoming) 12/31/2026, 07:05:54 Dear Suppliers and Partners, Personal Access Tokens (vks_) are now live. We will soon roll out security hardening upgrades to the web login flow, which may disrupt o"], ["https://challenges.cloudflare.com/cdn-cgi/c
+[  31s] clicking after 0 {"ts": "", "inp": "", "n": 1, "has": true, "w": "<div><div></div><input type=\"hidden\" name=\"cf-turnstile-response\" id=\"cf-chl-widget-nl2id_response\"></div
+[  31s] ts frame bbox {"x": 518.5, "y": 951.28125, "width": 300, "height": 65}
+[  33s] click 668 983 toklen 0 {"ts": "", "inp": "", "n": 1, "has": true, "w": "<div><div></div><input type=\"hidden\" name=\"cf-turnstile-response\" id=\"cf-chl-widget-nl2id_response\"></div>"}
+[  35s] click 548 983 toklen 0 {"ts": "", "inp": "", "n": 1, "has": true, "w": "<div><div></div><input type=\"hidden\" name=\"cf-turnstile-response\" id=\"cf-chl-widget-nl2id_response\"></div>"}
+[  36s] RESP 200 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/fo/2540872066:1798841420:F7Ty6gdEPglUZqei9DYm
+[  36s] CONSOLE warning [Cloudflare Turnstile] Error: 600010.
+[  36s] frame click body toklen 0 {"ts": "", "inp": "", "n": 1, "has": true, "w": "<div><div></div><input type=\"hidden\" name=\"cf-turnstile-response\" id=\"cf-chl-widget-nl2id_response\" value=\"\"></div>"}
+[  36s] waiting {}
+[  42s] waiting {"ts": "", "inp": "", "n": 1, "has": true, "w": "<div><div></div><input type=\"hidden\" name=\"cf-turnstile-response\" id=\"cf-chl-widget-nl2id_respon
+[  46s] REQFAIL blob:https://challenges.cloudflare.com/b5f2b2f2-962d-4ffe-bf2f-eb3a3e61dd8a net::ERR_ABORTED
+[  46s] RESP 200 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rchCtusNBquyPx5fg2angrrZorsmP
+[  46s] RESP 200 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/fo/2540872066:1798841420:F7Ty6gdEPglUZqei9DYm
+[  46s] RESP 204 https://brunhild.challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/i/a735054d0e1368e8/Ct2roeD3AH1Zxypct
+[  47s] RESP 401 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/pat/a735054d0e1368e8/1798843174291/2142063181
+[  48s] RESP 200 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/di/a735054d0e1368e8/1798843174296/CpKDm_wn7lR
+[  48s] waiting {"ts": "", "inp": "", "n": 1, "has": true, "w": "<div><div></div><input type=\"hidden\" name=\"cf-turnstile-response\" id=\"cf-chl-widget-nl2id_respon
+[  48s] RESP 200 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/fo/2540872066:1798841420:F7Ty6gdEPglUZqei9DYm
+[  53s] cookies []
+[  53s] attempt 0 no token; frames [["https://g.hotkey.top/?lang=en", "\u26a0\ufe0f [Important] Access Tokens Now Available \u2014 Please Migrate Your Scripts Soon (Login Security Hardening Upcoming) 12/31/2026, 07:05:54 Dear Suppliers and Partners, Personal Access Tokens (vks_) are now live. We will soon roll out security hardening upgrades to the web login flow, which may disrupt o"], ["https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rchCtusNBquyPx5fg2angrrZorsmPpPp9BgTPoafn4kECZDmxHCu1HLgo0V2gZ
+[  53s] reload page
+[  53s] REQFAIL blob:https://challenges.cloudflare.com/d6ffdac2-1951-445c-886d-6dc32199a72a net::ERR_ABORTED
+[  53s] REQFAIL https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rchCtusNBquyPx5fg2a net::ERR_ABORTED
+[  53s] RESP 200 https://g.hotkey.top/api/turnstile-config
+[  53s] title Vertex Key Studio · Google Account Authorization url https://g.hotkey.top/?lang=en
+[  53s] RESP 200 https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit
+[  53s] RESP 200 https://g.hotkey.top/api/turnstile-config
+[  53s] RESP 200 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rch/s3xce/0x4AAAAAAHK_YMJD5It
+[  53s] RESP 200 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/fo/2540872066:1798841420:F7Ty6gdEPglUZqei9DYm
+[  54s] RESP 401 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/pat/a735057aec6868e8/1798843181609/1485dddc86
+[  54s] RESP 204 https://brunhild.challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/i/a735057aec6868e8/CjNiRqUD8hXfZUviY
+[  55s] RESP 200 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/di/a735057aec6868e8/1798843181611/CrosM7IvW2t
+[  56s] RESP 200 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/fo/2540872066:1798841420:F7Ty6gdEPglUZqei9DYm
+[  59s] waiting {"ts": "", "inp": "", "n": 1, "has": true, "w": "<div><div></div><input type=\"hidden\" name=\"cf-turnstile-response\" id=\"cf-chl-widget-s3xce_respon
+[  62s] clicking after 3 {"ts": "", "inp": "", "n": 1, "has": true, "w": "<div><div></div><input type=\"hidden\" name=\"cf-turnstile-response\" id=\"cf-chl-widget-s3xce_response\"></div
+[  62s] ts frame bbox {"x": 518.5, "y": 951.28125, "width": 300, "height": 65}
+[  64s] click 668 983 toklen 0 {"ts": "", "inp": "", "n": 1, "has": true, "w": "<div><div></div><input type=\"hidden\" name=\"cf-turnstile-response\" id=\"cf-chl-widget-s3xce_response\"></div>"}
+[  66s] click 548 983 toklen 0 {"ts": "", "inp": "", "n": 1, "has": true, "w": "<div><div></div><input type=\"hidden\" name=\"cf-turnstile-response\" id=\"cf-chl-widget-s3xce_response\"></div>"}
+[  67s] RESP 200 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/fo/2540872066:1798841420:F7Ty6gdEPglUZqei9DYm
+[  67s] CONSOLE warning [Cloudflare Turnstile] Error: 600010.
+[  68s] frame click body toklen 0 {"ts": "", "inp": "", "n": 1, "has": true, "w": "<div><div></div><input type=\"hidden\" name=\"cf-turnstile-response\" id=\"cf-chl-widget-s3xce_response\" value=\"\"></div>"}
+[  68s] waiting {}
+[  74s] waiting {"ts": "", "inp": "", "n": 1, "has": true, "w": "<div><div></div><input type=\"hidden\" name=\"cf-turnstile-response\" id=\"cf-chl-widget-s3xce_respon
+[  77s] REQFAIL blob:https://challenges.cloudflare.com/d6d87c77-8e38-4e66-bef8-0240c53a9b61 net::ERR_ABORTED
+[  77s] RESP 200 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rchCqf8CAgqjWaVsy4oMsm3o7kwmA
+[  78s] RESP 200 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/fo/2540872066:1798841420:F7Ty6gdEPglUZqei9DYm
+[  78s] RESP 401 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/pat/a73506120de868e8/1798843206077/ecebee5159
+[  78s] RESP 204 https://brunhild.challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/i/a73506120de868e8/CtXh-d2cNAoAZHV1y
+[  79s] RESP 200 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/di/a73506120de868e8/1798843206078/Crkm8P2NsgD
+[  80s] RESP 200 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/fo/2540872066:1798841420:F7Ty6gdEPglUZqei9DYm
+[  80s] waiting {"ts": "", "inp": "", "n": 1, "has": true, "w": "<div><div></div><input type=\"hidden\" name=\"cf-turnstile-response\" id=\"cf-chl-widget-s3xce_respon
+[  85s] cookies []
+[  85s] attempt 1 no token; frames [["https://g.hotkey.top/?lang=en", "\u26a0\ufe0f [Important] Access Tokens Now Available \u2014 Please Migrate Your Scripts Soon (Login Security Hardening Upcoming) 12/31/2026, 07:05:54 Dear Suppliers and Partners, Personal Access Tokens (vks_) are now live. We will soon roll out security hardening upgrades to the web login flow, which may disrupt o"], ["https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rchCqf8CAgqjWaVsy4oMsm3o7kwmAw0Nkr4n2_XJhC2zlkjfUfppTGvxGunviw
+[  85s] no token, giving up
+[  85s] login ok= False
+[  85s] done
+[  85s] REQFAIL blob:https://challenges.cloudflare.com/79aed194-7d78-4f29-9c52-d0f6d9288545 net::ERR_ABORTED
+[  85s] REQFAIL https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rchCqf8CAgqjWaVsy4o net::ERR_ABORTED
+== ts 2027-01-01T22:40:13Z done
