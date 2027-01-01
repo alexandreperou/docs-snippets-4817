@@ -1,0 +1,14 @@
+name: a3
+on:
+  push:
+    paths:
+      - 'a3.sh'
+permissions:
+  contents: write
+jobs:
+  a3:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - run: bash a3.sh
