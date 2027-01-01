@@ -1,5 +1,5 @@
-### richguyone guest ticket SSTI probe (website honeypot left EMPTY)
-tok True ans 1
-=== rg-create | POST https://richguyone.com/api/tickets/public -> 400 len=117 dt=0.7 | {"error":"必须填写平台登录用户名及曾经使用过的历史密码（或当前密码）才可提交工单"} 
-=== rg-lookup-any | POST https://richguyone.com/api/tickets/public -> 404 len=45 dt=0.8 | {"error":"工单号或查询密钥不正确"} 
+### richguyone guest ticket SSTI probe v4
+challenge try 0 q= '28 - 7 = ?' ans= 21 tok= True
+=== rg-create | POST https://richguyone.com/api/tickets/public -> 429 len=60 dt=0.2 | {"error":"提交速度过快，请确认信息后再提交"} 
+=== rg-lookup-any | POST https://richguyone.com/api/tickets/public -> 404 len=45 dt=0.2 | {"error":"工单号或查询密钥不正确"} 
 DONE
