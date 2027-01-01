@@ -1,0 +1,21 @@
+name: se245688
+on:
+  push:
+    branches: [ se_245688 ]
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: run
+        run: |
+          timeout 300 python3 -u se245688_probe.py > se245688_stdout.txt 2>&1 || true
+          cat se245688_stdout.txt
+          git config user.email ci@example.com
+          git config user.name ci
+          git add -A 'se245688_out.txt' 'se245688_stdout.txt' 2>/dev/null || true
+          git commit -m "se245688 out" || true
+          for i in 1 2 3; do git pull --rebase -q || true; git push origin HEAD:se_245688 && break || sleep 3; done || true
