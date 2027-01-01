@@ -1,0 +1,7 @@
+V4 SHARD=5/6 creds=0 ts=2027-01-01T18:35:55Z
+@@ anon-me :: GET /api/auth/me -> 401 (elapsed=0)
+{"detail":"未登录"}
+@@ anon-openapi-root :: GET /openapi/v1 -> 404 (elapsed=4)
+{"detail":"Not Found"}
+@@ anon-openapi-keytypes :: GET /openapi/v1/key-types -> 401 (elapsed=8)
+{"detail":"缺少 API Key"}
