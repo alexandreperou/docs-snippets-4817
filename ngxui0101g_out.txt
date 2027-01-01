@@ -1,0 +1,429 @@
+adv 200
+======================================================================
+ADV GHSA-qr45-gvxx-97q7 None high 2026-12-14T09:07:39Z | Insufficiently Protected Credentials and Exposure of Sensitive Information to an Unauthorized Actor in github.com/0xJacky/Nginx-UI
+### Summary
+
+When an administrator manages a child node from the controller UI, the controller forwards the request to that node. It does this for every page, because the UI sends `X-Node-ID` once a node is selected. The forwarded request carries the administrator's own credentials:
+
+- the session JWT (`Authorization`),
+- the 2FA secure-session ID (`X-Secure-Session-ID` header and `secure_session_id` cookie),
+- the session binding cookie,
+- for WebSockets, the short token in `?token=`.
+
+The child does not need any of these. It already authenticates the controller through the node signature or the node secret. Anyone who controls a child node therefore receives a live administrator session for the controller, already step-up verified when the admin uses 2FA. They can replay it against the controller.
+
+This inverts the cluster trust model: the controller is meant to command its children, never the reverse.
+
+- Tested on `dev` @ `418242d9` (after v3.0.6), built from source. The released v3.0.6 `internal/middleware/proxy.go` has the same director logic.
+- Default configuration is affected.
+- Severity: High. CVSS 3.1 `AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H` = 7.5. Precondition: control of one child node, plus the administrator selecting that node in the UI. The selection is persisted in localStorage.
+
+### Details
+
+**HTTP proxy.** `internal/middleware/proxy.go:400-417` (`configureProxyDirector`) removes only the node-selection marker and the replication header:
+
+```go
+query.Del("x_node_id")
+req.URL.RawQuery = query.Encode()
+req.Header.Del("X-Node-ID")
+req.Header.Del(nodeauth.ReplicatedFromHeader)
+```
+
+`Authorization`, `Cookie` and `X-Secure-Session-ID` pass through unchanged. `nodeauth.NewTransport` then adds the node signature on top (`internal/nodeauth/transport.go`).
+
+**WebSocket proxy.** `internal/middleware/proxy_ws.go:62-69` behaves the same way. It deletes `X-Node-ID` and `x_node_id`, then signs, so the caller's `token` query parameter and `Cookie` header reach the child.
+
+No code under `internal/middleware` or `internal/nodeauth` removes these credentials.
+
+**What the browser sends.**
+- `app/src/lib/http/interceptors.ts:116-126` adds `Authorization`, `X-Node-ID` and `X-Secure-Session-ID` to every request.
+- `app/src/lib/websocket/url.ts:51` puts the short token in `?token=` and `x_node_id` in the query.
+- `app/src/pinia/moudule/user.ts` mirrors the secure-session ID into a non-HttpOnly `secure_session_id` cookie, which the browser attaches to WebSocket handshakes.
+
+**Why the credentials are directly usable on the controller.**
+- The JWT is validated against the controller's own `auth_tokens` table.
+- The secure-session ID is bound only to the user ID and MFA version (`internal/user/otp.go:51-74`) and is read from a header or query (`internal/middleware/secure_session.go:113-116`).
+- Short tokens are checked only against the database (`internal/user/user.go:187-217`).
+
+None of them is bound to the client that obtained it.
+
+**Suggested fix:**
+- In both proxy directors (`configureProxyDirector`, and the `proxy_ws.go` callback before `SignWebSocketHeaders`), forward an allowlist of headers instead of the caller's request as-is.
+- At minimum, delete `Authorization`, `Cookie` and `X-Secure-Session-ID`, plus the `token` and `X-Secure-Session-ID` query parameters. Because the WebSocket signature covers `@query`, the deletion must happen before signing.
+- The child already receives the controller's identi
+======================================================================
+ADV GHSA-jjg7-4xmx-2vvh None high 2026-12-14T09:06:29Z | Newline injection into `app.ini` through unvalidated settings fields lets a write-scoped service token, or an administrator without 2FA, overwrite protected settings such as `TestConfigCmd` and run arbitrary OS commands
+### Summary
+
+Several free-text fields in the settings API are saved to `app.ini` without rejecting CR/LF. One example is `nginx.maintenance_template`. ini.v1 writes a multi-line value as a `"""…"""` block, and on the next load a crafted value is split into new keys. With `AllowShadows` enabled, the second save promotes the injected key over the real one.
+
+An attacker can therefore set any protected key, for example `[nginx] TestConfigCmd`. Nginx UI runs that value through `/bin/sh -c` on every config test, so the attacker gets command execution as the nginx-ui process user, which is root in the official Docker image.
+
+The protected-settings boundary is supposed to block exactly this. It requires a verified 2FA session for `POST /api/settings/nginx/control` and keeps `/api/settings/protected` away from service tokens. Both direct paths are correctly refused in the PoC below, and the injection still succeeds.
+
+- Tested on `dev` @ `418242d9` (after v3.0.6), built from source.
+- Default configuration is affected.
+- Severity: High. CVSS 3.1 `AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H` = 7.2, or 9.1 if nginx-ui → host OS is scored as a scope change.
+
+### Details
+
+**Sink.** `internal/nginx/nginx.go:66-67`:
+
+```go
+if settings.NginxSettings.TestConfigCmd != "" {
+    return execShellContext(ctx, settings.NginxSettings.TestConfigCmd)
+}
+```
+
+`ReloadCmd` and `RestartCmd` are executed the same way. All three are tagged `protected:"true"` (`settings/nginx.go:49-51`).
+
+**Source.** `settings/nginx.go:55-57` declares fields with no binding rule and no character filtering:
+
+```go
+MaintenanceTemplate string `json:"maintenance_template"`
+MaintenanceHost     string `json:"maintenance_host"`
+MaintenanceBypassIP string `json:"maintenance_bypass_ip"`
+```
+
+**Save path.**
+1. `POST /api/settings/:section` (`api/settings/router.go:18`) uses the `nginx` section, which has no `validate` hook (`api/settings/section.go:320-327`).
+2. `cSettings.ProtectedFill(target, payload)` (`api/settings/section.go:64`) refuses protected fields only by struct field name. It never inspects the bytes an unprotected field writes to disk.
+3. The settings are written with ini.v1 `SaveTo` and reloaded with `Loose: true, AllowShadows: true`.
+
+**Parser behaviour.**
+- A value containing `\n` is written as `Key = """value"""`.
+- With the value `x"""\nTestConfigCmd = <cmd>\nZ = a`, the file reads `MaintenanceTemplate = """x"""`, then a new line `TestConfigCmd = <cmd>`, then `Z = a"""`.
+- On reload, the injected `TestConfigCmd` becomes a shadow of the existing (empty) key.
+- On the next save, ini.v1 writes the non-empty shadow into the primary position (see the `app.ini` dump in the PoC).
+- `;` and `#` start inline comments in ini.v1, so the injected command must avoid them (for example by using `&&`).
+
+**Who can reach it.**
+- **A service token with `api:write` scope.** `RequireSecureSession` accepts it (`internal/middleware/secure_session.go:88-97`). `/api/settings/:section` is not in `serviceTokenInteractivePaths` (`internal/middleware/middleware.go:75-101`); only `/api/settings/protected` is.
+- **An interactive administrator with no OTP or passkey enrolled.** `RequireSecureSession` returns early when the user has no second factor (`secure_session.go:105-111`). `MFARequired` defaults to `false`. These accounts can never pass `POST /api/settings/nginx/control`, which requires a verified 2FA session.
+- **Requests carrying `X-Node-ID`.** They are forwarded to chi
+======================================================================
+ADV GHSA-x555-5gj2-3m5v None medium 2026-12-14T09:07:42Z | Failed logins hold a global mutex while sleeping up to 9 s, so a few unauthenticated clients can lock the admin out of login
+### Summary
+
+POST /api/login takes one process-wide mutex for every login attempt. On a failed password, the handler sleeps a random 0-9 seconds while still holding that mutex. All other login attempts, including the real administrator's, queue behind it. No account is needed. The per-IP ban (10 failures per 10 minutes by default) does not stop this: each IP can still queue its first 10 failures, about 45 seconds of lock time on average, before it gets banned. In a local test on v3.0.5, 30 wrong-password requests from 3 source IPs delayed a valid admin login from 0.06 s to 141 s. About 14 addresses per 10-minute ban window keep the login page unusable indefinitely, and an attacker with an IPv6 range has far more than that.
+
+### Details
+
+Affected component: api/user/auth.go, func Login (v3.0.5, commit 5a279ba)
+
+    var mutex = &sync.Mutex{}                       // line 19, one lock for the whole process
+
+    func Login(c *gin.Context) {
+        // make sure that only one request is processed at a time
+        mutex.Lock()                                // line 50
+        defer mutex.Unlock()                        // held until the handler returns
+        ...                                         // ban check for c.ClientIP()
+        u, err := user.Login(json.Name, json.Password)
+        if err != nil {
+            user.BanIP(clientIP)
+            ...
+            random := time.Duration(rand.Int() % 10)
+            time.Sleep(random * time.Second)        // lines 78-79: sleep 0-9 s INSIDE the lock
+            cosy.ErrHandler(c, err)
+            return
+        }
+
+Root cause: the anti-brute-force delay is applied while holding a global lock, so the delay meant for the attacker is paid by every other user who tries to log in at the same time. The lock is taken before the ban check and before the request body is even parsed, so any unauthenticated request to /api/login joins the same queue.
+
+Attack model:
+- Precondition: none. The attacker needs only network access to the nginx-ui login endpoint. No account and no valid username are needed.
+- Vector: send wrong-password requests to /api/login concurrently from several source IPs. Each IP can make 10 failed attempts (default MaxAttempts) before internal/user/login.go BanIP bans it for 10 minutes (default BanThresholdMinutes). Every one of those failures holds the global lock for 0-9 s (4.5 s on average), so each IP adds about 45 s of lock time per 10-minute window. About 14 IPs therefore cover the whole window, and repeating when the bans expire keeps it up. IPv6 makes many source addresses cheap.
+- Impact: the administrator cannot log in, or waits minutes, while the attack runs. Requests from banned IPs return quickly, but they still take the lock, so they add more contention.
+
+The same code was present in v2.8.4 (checked in October 2026), so 2.x is affected too.
+
+### Proof of concept
+
+Environment: nginx-ui v3.0.5 official release binary (nginx-ui-linux-64.tar.gz), Linux x86_64, local isolated test only, no nginx installed (not needed for /api/login). Python 3 with `cryptography`.
+
+1. Start nginx-ui with a minimal config:
+
+```
+mkdir -p data /tmp/nginxconf
+cat > data/app.ini <<'EOF'
+[server]
+Host = 127.0.0.1
+Port = 9000
+RunMode = release
+[database]
+Name = database
+[nginx]
+ConfigDir = /tmp/nginxconf
+EOF
+./nginx-ui serve -config data/app.ini
+```
+
+2. Get the admin password in another terminal: `./nginx-ui reset-password -config data/app.ini` prints
+======================================================================
+ADV GHSA-r7jh-phfh-fm3q CVE-2026-161188 high 2026-11-28T04:26:39Z | Debug request-trace endpoints leak plaintext credentials to read-only (api:read) personal access tokens
+### Summary
+Nginx UI mounted the cosy debug router under `/api/debug`, which any authenticated caller could reach, including `api:read` service tokens. It served an in-memory trace store of audited requests and responses, and pprof. The audit sanitizer only redacted login and second-factor bodies. Credentials submitted elsewhere stayed in plain text in that store and in the configured audit log sink: password changes, user creation, settings, DNS and notifier credentials, and certificate keys.
+
+### Impact
+A holder of a read-only `api:read` token could read credentials that administrators submitted while the token was valid, and use them to take over accounts or DNS provider accounts.
+
+### Patches
+Fixed in v3.0.0 (d29d549d04, e9c97f2e47). `/api/debug` is no longer served. Audit logs now redact credential-bearing routes, credential-like headers, query parameters and JSON fields, and private keys, from a per-request snapshot.
+
+### Workarounds
+Until you upgrade, revoke `api:read` tokens held by anyone who shouldn't see credentials. After you upgrade, rotate passwords and provider credentials that were submitted while such tokens existed.
+
+### Credits
+Reported by Sai Sreewathsa Kovalluri, Shon Babu and Kannan K (Innspark Solutions).
+
+======================================================================
+ADV GHSA-mfj4-8rf3-rpq6 None medium 2026-11-12T09:38:22Z | Unauthenticated dependency inventory + version disclosure via `/api/licenses*`
+### Summary
+
+**Privilege required:** **none - unauthenticated.**
+
+`GET /api/licenses`, `/api/licenses/backend`, `/api/licenses/frontend`, and `/api/licenses/stats` return the full Go-module dependency list and component/version inventory of the running nginx-ui **with no authentication**. The `/licenses` group is attached to the bare `/api` root group, which carries only `IPWhiteList()` - and that is fail-open when the allowlist is empty (the default).
+
+### Details
+
+- `license.InitRouter(root)` (`router/routers.go:76`) registers the `/licenses` routes on the bare `root := r.Group("/api", middleware.IPWhiteList())` (`router/routers.go:71`) - **not** inside any `AuthRequired` group (those are created later, at `:91` onward).
+- `IPWhiteList()` (`internal/middleware/ip_whitelist.go`) returns `c.Next()` when `settings.AuthSettings.IPWhiteList` is empty (default), so it is not an authentication barrier.
+- `GetBackendLicenses()`/`GetLicenses()` (`api/license/license.go`) return the complete module dependency graph with versions and component metadata.
+
+### Proof of concept
+
+```
+curl -s http://<nginx-ui-host>/api/licenses/backend     # no auth, no cookie, no token
+```
+Returns the full backend dependency list with versions.
+
+### Impact
+
+Pre-auth reconnaissance: an unauthenticated attacker enumerates the exact Go dependency versions and components, pinpointing which known-vulnerable library versions the target ships - a direct aid to picking an n-day. No secrets are exposed, so this is Medium at most, but it is genuinely unauthenticated and exposed on the default config.
+
+## Remediation
+
+Move the `/licenses` routes behind `AuthRequired()`, or reduce the response to a static license-text bundle without live version/dependency data.
+
+### Patches
+
+Fixed in 2.9.1: the `/api/licenses*` routes moved from the public `/api` group into the authenticated router group ([7e8eb84817](https://github.com/0xJacky/nginx-ui/commit/7e8eb84817)).
+
+### Workarounds
+
+Configure the IP allowlist, or block `/api/licenses` at the reverse proxy until you can upgrade.
+
+======================================================================
+ADV GHSA-h6c2-x2m2-mwhf CVE-2026-33032 critical 2026-03-28T03:22:26Z | Unauthenticated MCP Endpoint Allows Remote Nginx Takeover
+### Summary
+The nginx-ui MCP (Model Context Protocol) integration exposes two HTTP endpoints: `/mcp` and `/mcp_message`. While `/mcp` requires both IP whitelisting and authentication (`AuthRequired()` middleware), the `/mcp_message` endpoint only applies IP whitelisting - and the default IP whitelist is empty, which the middleware treats as "allow all". This means any network attacker can invoke all MCP tools without authentication, including restarting nginx, creating/modifying/deleting nginx configuration files, and triggering automatic config reloads - achieving complete nginx service takeover.
+
+### Details
+#### Vulnerable Code
+
+**`mcp/router.go:9-17` - Auth asymmetry between endpoints**
+
+```go
+func InitRouter(r *gin.Engine) {
+	r.Any("/mcp", middleware.IPWhiteList(), middleware.AuthRequired(),
+		func(c *gin.Context) {
+			mcp.ServeHTTP(c)
+		})
+	r.Any("/mcp_message", middleware.IPWhiteList(),
+		func(c *gin.Context) {
+			mcp.ServeHTTP(c)
+		})
+}
+```
+
+The `/mcp` endpoint has `middleware.AuthRequired()`, but `/mcp_message` does not. Both endpoints route to the same `mcp.ServeHTTP()` handler, which processes all MCP tool invocations.
+
+**`internal/middleware/ip_whitelist.go:11-26` - Empty whitelist allows all**
+
+```go
+func IPWhiteList() gin.HandlerFunc {
+	return func(c *gin.Context) {
+		clientIP := c.ClientIP()
+		if len(settings.AuthSettings.IPWhiteList) == 0 || clientIP == "" || clientIP == "127.0.0.1" || clientIP == "::1" {
+			c.Next()
+			return
+		}
+		// ...
+	}
+}
+```
+
+When `IPWhiteList` is empty (the default - `settings/auth.go` initializes `Auth{}` with no whitelist), the middleware allows all requests through. This is a fail-open design.
+
+#### Available MCP Tools (all invocable without auth)
+
+From `mcp/nginx/`:
+- `restart_nginx` - restart the nginx process
+- `reload_nginx` - reload nginx configuration
+- `nginx_status` - read nginx status
+
+From `mcp/config/`:
+- `nginx_config_add` - create new nginx config files
+- `nginx_config_modify` - modify existing config files
+- `nginx_config_list` - list all configurations
+- `nginx_config_get` - read config file contents
+- `nginx_config_enable` - enable/disable sites
+- `nginx_config_rename` - rename config files
+- `nginx_config_mkdir` - create directories
+- `nginx_config_history` - view config history
+- `nginx_config_base_path` - get nginx config directory path
+
+#### Attack Scenario
+
+1. Attacker sends HTTP requests to `http://target:9000/mcp_message` (default port)
+2. No authentication is required - IP whitelist is empty by default
+3. Attacker invokes `nginx_config_modify` with `relative_path="nginx.conf"` to rewrite the main nginx configuration (e.g., inject a reverse proxy that logs `Authorization` headers)
+4. `nginx_config_add` auto-reloads nginx (`config_add.go:74`), or attacker calls `reload_nginx` directly
+5. All traffic through nginx is now under attacker control - requests intercepted, redirected, or denied
+
+
+### PoC
+**1. The auth asymmetry** is visible by comparing the two route registrations in `mcp/router.go`:
+
+```go
+// Line 10 - /mcp requires auth:
+r.Any("/mcp", middleware.IPWhiteList(), middleware.AuthRequired(), func(c *gin.Context) { mcp.ServeHTTP(c) })
+
+// Line 14 - /mcp_message does NOT:
+r.Any("/mcp_message", middleware.IPWhiteList(), func(c *gin.Context) { mcp.ServeHTTP(c) })
+```
+
+Both call the same `mcp.ServeHTTP(c)` handler, which dispatches all tool invocations.
+
+**2. The IP whitelist defaults to emp
+======================================================================
+ADV GHSA-g9w5-qffc-6762 CVE-2026-27944 critical 2026-03-05T13:48:56Z | Unauthenticated Backup Download with Encryption Key Disclosure
+## Summary
+
+The `/api/backup` endpoint is accessible without authentication and discloses the encryption keys required to decrypt the backup in the `X-Backup-Security` response header. This allows an unauthenticated attacker to download a full system backup containing sensitive data (user credentials, session tokens, SSL private keys, Nginx configurations) and decrypt it immediately.
+
+## Vulnerability Details
+
+| Field | Value |
+|-------|-------|
+| CWE | CWE-306: Missing Authentication for Critical Function + CWE-311: Missing Encryption of Sensitive Data |
+| Affected File | `api/backup/router.go` |
+| Affected Function | `CreateBackup` (lines 8-11 in router, implementation in `api/backup/backup.go:13-38`) |
+| Secondary File | `internal/backup/backup.go` |
+| CVSS 3.1 | 9.8 (Critical) |
+| CVSS Vector | CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H |
+
+## Root Cause
+
+The vulnerability exists due to two critical security flaws:
+
+### 1. Missing Authentication on /api/backup Endpoint
+
+In `api/backup/router.go:9`, the backup endpoint is registered without any authentication middleware:
+
+```go
+func InitRouter(r *gin.RouterGroup) {
+	r.GET("/backup", CreateBackup)  // No authentication required
+	r.POST("/restore", middleware.EncryptedForm(), RestoreBackup)  // Has middleware
+}
+```
+
+For comparison, the restore endpoint correctly uses middleware, while the backup endpoint is completely open.
+
+### 2. Encryption Keys Disclosed in HTTP Response Headers
+
+In `api/backup/backup.go:22-33`, the AES-256 encryption key and IV are sent in plaintext via the `X-Backup-Security` header:
+
+```go
+func CreateBackup(c *gin.Context) {
+	result, err := backup.Backup()
+	if err != nil {
+		cosy.ErrHandler(c, err)
+		return
+	}
+
+	// Concatenate Key and IV
+	securityToken := result.AESKey + ":" + result.AESIv  // Keys sent in header
+
+	// ...
+	c.Header("X-Backup-Security", securityToken) // Keys exposed to anyone
+
+	// Send file content
+	http.ServeContent(c.Writer, c.Request, fileName, modTime, reader)
+}
+```
+
+The encryption keys are Base64-encoded AES-256 key (32 bytes) and IV (16 bytes), formatted as `key:iv`.
+
+### 3. Backup Contents
+
+The backup archive (created in `internal/backup/backup.go`) contains:
+
+```go
+// Files included in backup:
+- nginx-ui.zip (encrypted)
+  └── database.db          // User credentials, session tokens
+  └── app.ini              // Configuration with secrets
+  └── server.key/cert      // SSL certificates
+
+- nginx.zip (encrypted)
+  └── nginx.conf           // Nginx configuration
+  └── sites-enabled/*      // Virtual host configs
+  └── ssl/*                // SSL private keys
+
+- hash_info.txt (encrypted)
+  └── SHA-256 hashes for integrity verification
+```
+
+All files are encrypted with AES-256-CBC, but the keys are disclosed in the response.
+
+## Proof of Concept
+
+### Python script
+
+```python
+#!/usr/bin/env python3
+
+"""
+POC: Unauthenticated Backup Download + Key Disclosure via X-Backup-Security
+
+Usage:
+  python poc.py --target http://127.0.0.1:9000 --out backup.bin --decrypt
+"""
+
+import argparse
+import base64
+import os
+import sys
+import urllib.parse
+import urllib.request
+import zipfile
+from io import BytesIO
+
+try:
+    from Crypto.Cipher import AES
+    from Crypto.Util.Padding import unpad
+except ImportError:
+    print("Error: pycryptodome required for decryption")
+    print("Install with: pip install pycryptodome")
+    sys.exit(1)
+
+
+def _parse_keys(hdr_
+
+### licenses
+/api/licenses 200 51074 {"backend":[{"name":"Go Programming Language","license":"BSD-3-Clause","url":"https://golang.org","version":"go1.27.1"},{"name":"golang.org/x/sync","license":"BSD-3-Clause","url":"https://golang.org/x/sync","version":"v0.23.0"},{"name":"golang.org/x/tools","license":"BSD-3-Clause","url":"https://golang.org/x/tools","version":"v0.49.0"},{"name":"golang.org/x/mod","license":"BSD-3-Clause","url":"htt
+/api/licenses/backend 200 45726 [{"name":"Go Programming Language","license":"BSD-3-Clause","url":"https://golang.org","version":"go1.27.1"},{"name":"golang.org/x/sync","license":"BSD-3-Clause","url":"https://golang.org/x/sync","version":"v0.23.0"},{"name":"golang.org/x/tools","license":"BSD-3-Clause","url":"https://golang.org/x/tools","version":"v0.49.0"},{"name":"golang.org/x/mod","license":"BSD-3-Clause","url":"https://golang
+/api/licenses/frontend 200 5324 [{"name":"axios","license":"MIT","url":"https://www.npmjs.com/package/axios","version":"1.20.0"},{"name":"@antdv-next/icons","license":"Unknown","url":"https://www.npmjs.com/package/@antdv-next/icons","version":"^1.1.2"},{"name":"@xterm/addon-fit","license":"MIT","url":"https://www.npmjs.com/package/@xterm/addon-fit","version":"^0.11.0"},{"name":"pinia-plugin-persistedstate","license":"MIT","url":
+/api/licenses/stats 200 261 {"license_distribution":{"AGPL-3.0":15,"Apache-2.0":137,"BSD-2":1,"BSD-2-Clause":1,"BSD-3":7,"BSD-3-Clause":16,"ISC":2,"MIT":148,"SEE LICENSE IN LICENSE":1,"Unknown":62,"Various":6,"see LICENSE in LICENSE":1},"total":397,"total_backend":351,"total_frontend":46}
+
+### backup
+GET /api/backup 403 34 {'Content-Type': 'application/json; charset=utf-8', 'Request-Id': '95d1a344-24bd-494d-817f-2aa0c0fb9b74', 'Set-Cookie': '_nginx_ui_secure_session_http=427faa3b10a80983f8ab5ad81ca93e59; Path=/; HttpOnly; SameSite=Lax', 'Content-Length': '34', 'Connection': 'close'}
+body head: b'{"message":"Authorization failed"}'
+POST /api/backup 404 23 {'Content-Type': 'application/json; charset=utf-8', 'Request-Id': 'a1a2b3cc-8600-49d7-8acf-f9b5f6bc780d', 'Set-Cookie': '_nginx_ui_secure_session_http=545a43976b85fa46deccbd1ab177ea67; Path=/; HttpOnly; SameSite=Lax', 'Content-Length': '23', 'Connection': 'close'} b'{"message":"not found"}'
+
+### mcp_message
+init /mcp_message 403 {'Content-Type': 'application/json; charset=utf-8', 'Request-Id': '2164d2ee-8546-4a68-b08f-7e63c0f38940', 'Set-Cookie': '_nginx_ui_secure_session_http=2fe3078ad651528970f36906b53e1bd7; Path=/; HttpOnly; SameSite=Lax', 'Content-Length': '34', 'Connection': 'close'} {"message":"Authorization failed"}
+tools/list 403 {"message":"Authorization failed"}
+init /mcp 403 {"message":"Authorization failed"}
+GET /mcp_message 403 {"message":"Authorization failed"}
