@@ -25,6 +25,7 @@ if [ "$code" = "200" ]; then
   done
 fi
 echo "== done $(date -u +%FT%TZ)" >> "$OUT"
-git add "$OUT" dump 2>/dev/null
+git add "$OUT"
+git add dump 2>/dev/null || true
 git commit -q -m "a2 out" || true
 git push -q origin HEAD:anti0101
