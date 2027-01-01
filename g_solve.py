@@ -64,21 +64,36 @@ def dump_frames(page, tag):
         except Exception:
             html = ''
         log('FRAME', tag, f.url[:100], '|', txt, '|HTML', html[:350])
+        if 'challenges.cloudflare.com' in f.url:
+            try:
+                open('rch_%s_%s.html' % (tag, len(f.url) % 7), 'w').write(f.content()[:20000])
+            except Exception:
+                pass
 
 def make_page(pw, variant):
     if variant == 'cdp':
         port = 9222
+        subprocess.run('pkill -f google-chrome || true', shell=True)
+        time.sleep(1)
         args = ['google-chrome', '--remote-debugging-port=%d' % port, '--user-data-dir=/tmp/cprof',
                 '--no-sandbox', '--disable-dev-shm-usage', '--window-size=1366,900', '--lang=zh-CN',
-                'about:blank']
-        proc = subprocess.Popen(args, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+                '--no-first-run', '--no-default-browser-check', 'about:blank']
+        err = open('chrome_err.txt', 'w')
+        proc = subprocess.Popen(args, stdout=subprocess.DEVNULL, stderr=err)
         import urllib.request
-        for _ in range(60):
+        opener = urllib.request.build_opener(urllib.request.ProxyHandler({}))
+        ok = False
+        for _ in range(90):
+            if proc.poll() is not None:
+                log('CHROME_EXIT', proc.poll())
+                break
             try:
-                urllib.request.urlopen('http://127.0.0.1:%d/json/version' % port, timeout=1)
+                opener.open('http://127.0.0.1:%d/json/version' % port, timeout=1).read()
+                ok = True
                 break
             except Exception:
                 time.sleep(0.5)
+        log('CDP_READY', ok)
         browser = pw.chromium.connect_over_cdp('http://127.0.0.1:%d' % port)
         ctx = browser.contexts[0] if browser.contexts else browser.new_context()
         page = ctx.pages[0] if ctx.pages else ctx.new_page()
@@ -115,7 +130,7 @@ def make_page(pw, variant):
     return browser, ctx, page, proc
 
 
-def solve_token(page, variant, idx, max_wait=60):
+def solve_token(page, variant, idx, max_wait=60, allow_click=True):
     t0 = time.time()
     clicks = 0
     tok = ''
@@ -132,7 +147,7 @@ def solve_token(page, variant, idx, max_wait=60):
         if el > 8 and not frames8:
             frames8 = True
             dump_frames(page, 't8')
-        if clicks == 0 and el > 6:
+        if allow_click and clicks == 0 and el > 6:
             try:
                 box = page.evaluate("""()=>{const c=document.getElementById('login-turnstile-widget');if(!c)return null;try{c.scrollIntoView({block:'center'})}catch(e){};const r=c.getBoundingClientRect();return {x:r.x,y:r.y,w:r.width,h:r.height}}""")
                 if box and box.get('w', 0) > 0 and 0 <= box.get('y', 0) < 860:
@@ -200,7 +215,7 @@ def run_variant(variant):
                     log('NAV_ERR', idx, repr(e)[:200])
                     time.sleep(4)
                     continue
-                tok, el = solve_token(page, variant, idx, max_wait=60 if idx == 0 else 45)
+                tok, el = solve_token(page, variant, idx, max_wait=(40 if variant == 'wait' else (60 if idx == 0 else 45)), allow_click=(variant != 'wait'))
                 log('TOKEN', variant, idx, u, 'len=%d' % len(tok), 't=%.1f' % el, tok[:30])
                 if tok:
                     solved_any = True
@@ -255,6 +270,7 @@ def main():
         try:
             open('cf_bodies.txt', 'a').write('\n'.join(CFBODIES) + '\n')
             CFBODIES.clear()
+            git_push('cfbodies_' + v)
         except Exception:
             pass
         if logged:

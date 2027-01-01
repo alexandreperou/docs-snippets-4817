@@ -1,1 +1,1 @@
-{"variants": ["cdp", "pw"], "candidates": [["admin", "admin123"], ["admin", "admin"], ["admin", "123456"]], "proxies": ["http://eu3061110:FYCsjpdO7G@77.83.1.1:7952", "http://eu3061110:FYCsjpdO7G@77.83.1.2:7952"]}
+{"variants": ["wait", "cdp", "pw"], "candidates": [["admin", "admin123"], ["admin", "admin"], ["admin", "123456"]], "proxies": ["http://eu3061110:FYCsjpdO7G@77.83.1.1:7952", "http://eu3061110:FYCsjpdO7G@77.83.1.2:7952"]}
