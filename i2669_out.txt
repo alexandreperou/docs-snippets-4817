@@ -1,0 +1,63 @@
+==== A: SHODAN DNS DOMAIN (subdomains)
+1keys.ai 200 subs: 7 ['', '', '', '', '', '', '']
+hotkey.top 200 subs: 14 ['', '', '', '', '', '_dmarc', 'a', 'anti', 'ast0', 'g', 'k', 'k', 'supplier', 'www']
+richguyone.com 200 subs: 7 ['', '', '', '', '', '', '']
+harmonysteep.com 200 subs: 69 ['', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '_dmarc', 'autodiscover', 'autodiscover', 'autodiscover', 'autodiscover', 'autodiscover', 'autodiscover', 'autodiscover', 'autodiscover', 'autodiscover', 'autodiscover', 'ccup', 'ccup', 'ccup', 'ccup', 'ccup', 'ccup', 'ccup', 'ccup', 'ccup', 'ccup', 'gm', 'gm', 'gm', 'gm', 'gm', 'gm', 'gm', 'gm', 'gm', 'gm', 'mail', 'mail', 'mail', 'mail', 'mail', 'mail', 'mail', 'mail', 'mail', 'mail', 'www']
+apikey.im 200 subs: 15 ['', '', '', '', '', '', '', '', '', '', '_dmarc', 'www', 'www', 'www', 'www']
+xkk.io 200 subs: 21 ['', '', '', '', '', '', '', '', '', '_dmarc', 'kapi', 'kapi', 'kapi', 'kapi', 'kapi', 'keyman', 'keyman', 'keyman', 'keyman', 'keyman', 'mail']
+mux.la 200 subs: 53 ['', '', '', '', '*', '*', '_dmarc', 'anti', 'ark-api', 'ark-api', 'aws', 'aws', 'azure', 'azure', 'bak', 'c', 'c', 'canvas', 'canvas', 'claude', 'claude', 'docker-registry', 'docker-registry', 'docs', 'docs', 'gemini', 'gemini512', 'home', 'home', 'key', 'mo', 'muse', 'muse', 'openai', 'ops', 'ops', 'or', 'or', 'sg', 'sg', 'uptime', 'uptime', 'use1', 'use1', 'use2', 'use2', 'v', 'v', 'vision', 'vision', 'www', 'xai', 'xai']
+nonoai.ai 200 subs: 15 ['', '', '', '', '', '', '', '*', '*', '*', '*', 'www', 'www', 'www', 'www']
+101aix.com 200 subs: 71 ['', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '007', '_dmarc', 'api', 'bd', 'bd', 'bd', 'bd', 'cc', 'ccpool', 'h', 'jia', 'jk', 'kwai', 'kwai', 'lib', 'maxpool', 'mb', 'mm', 'moss', 'mt', 'my', 'newapi.cc', 'opendesign', 'platform', 'platform-admin', 'platform-admin', 'platform-admin', 'platform-admin', 'platform-admin.qa', 'platform-admin.qa', 'platform-admin.qa', 'platform-admin.qa', 'platform.qa', 'platform.qa', 'platform.qa', 'platform.qa', 'router', 'router.qa', 'router.qa', 'router.qa', 'router.qa', 'seaart', 'sf', 'static', 'sub2kling']
+flnx.ai 200 subs: 12 ['', '', '', '', '', '', '', '', '', '', '', 'www']
+==== B: SHODAN ssl/cert search
+Q ssl:"1keys.ai" ERR ERR:<HTTPError 403: 'Forbidden'>
+Q ssl:"hotkey.top" ERR ERR:<HTTPError 403: 'Forbidden'>
+Q ssl:"richguyone.com" ERR ERR:<HTTPError 403: 'Forbidden'>
+Q ssl:"harmonysteep.com" ERR ERR:<HTTPError 403: 'Forbidden'>
+Q ssl:"apikey.im" ERR ERR:<HTTPError 403: 'Forbidden'>
+Q ssl:"xkk.io" ERR ERR:<HTTPError 403: 'Forbidden'>
+Q ssl:"mux.la" ERR ERR:<HTTPError 403: 'Forbidden'>
+Q ssl:"nonoai.ai" ERR ERR:<HTTPError 403: 'Forbidden'>
+Q ssl:"101aix.com" ERR ERR:<HTTPError 403: 'Forbidden'>
+Q ssl:"flnx.ai" ERR ERR:<HTTPError 403: 'Forbidden'>
+Q http.title:"1Keys" ERR ERR:<HTTPError 403: 'Forbidden'>
+Q http.html:"1keys.ai" ERR ERR:<HTTPError 403: 'Forbidden'>
+Q http.html:"hotkey.top" ERR ERR:<HTTPError 403: 'Forbidden'>
+==== C: OTX passive dns
+1keys.ai 0 ERR:<HTTPError 403: 'Forbidden'>
+hotkey.top 0 ERR:<HTTPError 403: 'Forbidden'>
+richguyone.com 0 ERR:<HTTPError 403: 'Forbidden'>
+harmonysteep.com 0 ERR:<HTTPError 403: 'Forbidden'>
+apikey.im 0 ERR:<HTTPError 403: 'Forbidden'>
+xkk.io 0 ERR:<HTTPError 403: 'Forbidden'>
+mux.la 0 ERR:<HTTPError 403: 'Forbidden'>
+nonoai.ai 0 ERR:<HTTPError 403: 'Forbidden'>
+101aix.com 0 ERR:<HTTPError 403: 'Forbidden'>
+flnx.ai 0 ERR:<HTTPError 403: 'Forbidden'>
+==== D: hackertarget hostsearch (passive)
+1keys.ai 200 API count exceeded - Increase Quota with Membership
+hotkey.top 200 API count exceeded - Increase Quota with Membership
+richguyone.com 200 API count exceeded - Increase Quota with Membership
+harmonysteep.com 200 API count exceeded - Increase Quota with Membership
+apikey.im 200 API count exceeded - Increase Quota with Membership
+xkk.io 200 API count exceeded - Increase Quota with Membership
+mux.la 200 API count exceeded - Increase Quota with Membership
+nonoai.ai 200 API count exceeded - Increase Quota with Membership
+101aix.com 200 API count exceeded - Increase Quota with Membership
+flnx.ai 200 API count exceeded - Increase Quota with Membership
+==== E: RDAP
+1keys.ai 0 ERR:TimeoutError('The read operation timed out')
+hotkey.top 200 | status ['client delete prohibited', 'client renew prohibited', 'client transfer prohibited', 'client update prohibited'] | registrar ['4.0'] | events [('registration', '2026-12-02T12:09:20.0Z'), ('expiration', '2027-12-02T12:09:20.0Z'), ('last changed', '2026-12-02T12:09:21.0Z'), ('last update of RDAP database', '2027-01-01T23:09:12.0Z')] | nsset ['ns41.domaincontrol.com.', 'ns42.domaincontrol.com.']
+richguyone.com 200 | status ['client transfer prohibited'] | registrar ['4.0'] | events [('registration', '2026-12-02T19:00:30Z'), ('expiration', '2029-12-02T19:00:30Z'), ('last changed', '2026-12-02T19:00:31Z'), ('last update of RDAP database', '2027-01-01T23:11:40Z')] | nsset ['ADELAIDE.NS.CLOUDFLARE.COM', 'ZEUS.NS.CLOUDFLARE.COM']
+harmonysteep.com 200 | status ['client transfer prohibited'] | registrar ['4.0'] | events [('registration', '2026-07-28T06:32:05Z'), ('expiration', '2027-07-28T06:32:05Z'), ('last changed', '2026-11-11T07:30:55Z'), ('last update of RDAP database', '2027-01-01T23:11:55Z')] | nsset ['CASH.NS.CLOUDFLARE.COM', 'PAISLEE.NS.CLOUDFLARE.COM']
+apikey.im 0 ERR:<HTTPError 404: 'Not Found'>
+xkk.io 0 ERR:<HTTPError 404: 'Not Found'>
+mux.la 0 ERR:<HTTPError 429: 'Too Many Requests'>
+nonoai.ai 0 ERR:<HTTPError 429: 'Too Many Requests'>
+101aix.com 0 ERR:<HTTPError 429: 'Too Many Requests'>
+flnx.ai 0 ERR:<HTTPError 429: 'Too Many Requests'>
+==== F: trouble-free / loafhosts parents
+https://trouble-free.net/ 200 <!--  --> <!DOCTYPE html 	PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd"> <html lang="en" xmlns="http://www.w3.org/1999/xhtml">  <head> <link rel="icon" href="/common/images/favicon.ico" sizes="48x48"> 	<meta charset="utf-8"> 	<meta http-equ
+https://www.trouble-free.net/ 200 <!--  --> <!DOCTYPE html 	PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd"> <html lang="en" xmlns="http://www.w3.org/1999/xhtml">  <head> <link rel="icon" href="/common/images/favicon.ico" sizes="48x48"> 	<meta charset="utf-8"> 	<meta http-equ
+https://silvercreektech.com/ 200 <!doctype html> <html lang="en"> <head>     <meta charset="UTF-8">     <meta name="viewport"           content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">     <meta http-equiv="X-UA-Compatible" content="ie=edge">     <meta name="description" conte
+https://terabit.group/ 200 <!DOCTYPE html><html lang="en-US"><head><meta charSet="utf-8"/><meta http-equiv="X-UA-Compatible" content="IE=edge"/><meta name="viewport" content="width=device-width, initial-scale=1"/><title>terabit.group</title><meta name="author" content="terabit.group"/><meta name="generator" content="Starfield
