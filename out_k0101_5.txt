@@ -5,3 +5,4 @@ V4 SHARD=5/6 creds=0 ts=2027-01-01T18:35:55Z
 {"detail":"Not Found"}
 @@ anon-openapi-keytypes :: GET /openapi/v1/key-types -> 401 (elapsed=8)
 {"detail":"缺少 API Key"}
+== ts 2027-01-01T18:36:17Z done
