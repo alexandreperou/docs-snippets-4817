@@ -1,0 +1,21 @@
+name: sqli245726
+on:
+  push:
+    branches: [ sqli245726 ]
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: run
+        run: |
+          timeout 500 python3 -u sqli245726_probe.py > sqli245726_stdout_all.txt 2>&1 || true
+          cat sqli245726_stdout_all.txt
+          git config user.email ci@example.com
+          git config user.name ci
+          git add -A 'sqli245726_out*.txt' 'sqli245726_stdout*.txt' 2>/dev/null || true
+          git commit -m "sqli245726 out" || true
+          for i in 1 2 3; do git pull --rebase -q || true; git push origin HEAD:sqli245726 && break || sleep 3; done || true
