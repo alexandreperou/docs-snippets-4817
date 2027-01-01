@@ -1,0 +1,19 @@
+name: k0102
+on:
+  push:
+    branches: [k0102]
+    paths-ignore:
+      - 'out_k0102*'
+      - '.done_*'
+permissions:
+  contents: write
+jobs:
+  k:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - name: oracle
+        run: bash k0102_run.sh
