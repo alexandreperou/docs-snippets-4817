@@ -1,0 +1,179 @@
+=== TAB 1: CDX domain listings (collapse urlkey) ===
+### CDX url=1keys.ai&matchType=domain&output=txt&collapse=urlkey&fl=timestamp,original,statuscode,mimetype&limit=400 -> 200 (3.55s) len=46
+20261219031602 http://1keys.ai/ 200 text/html
+
+### CDX url=hotkey.top&matchType=domain&output=txt&collapse=urlkey&fl=timestamp,original,statuscode,mimetype&limit=400 -> 200 (11.27s) len=108
+20240509190116 http://www.hotkey.top/ 302 text/html
+20241212105508 https://hotkey.top/privacy 200 text/html
+
+=== TAB 2: CDX filter token in url ===
+### CDX url=1keys.ai&matchType=domain&output=txt&collapse=urlkey&filter=original:.*token.*&fl=timestamp,original,statuscode&limit=200 -> 200 (8.38s) len=0
+
+### CDX url=1keys.ai&matchType=domain&output=txt&collapse=urlkey&filter=original:.*vks_.*&fl=timestamp,original,statuscode&limit=200 -> 200 (13.34s) len=0
+
+### CDX url=hotkey.top&matchType=domain&output=txt&collapse=urlkey&filter=original:.*token.*&fl=timestamp,original,statuscode&limit=200 -> 200 (7.7s) len=0
+
+### CDX url=hotkey.top&matchType=domain&output=txt&collapse=urlkey&filter=original:.*vks_.*&fl=timestamp,original,statuscode&limit=200 -> 200 (28.33s) len=0
+
+=== TAB 3: archived snapshots of key pages (look for tokens in HTML) ===
+### available 1keys.ai/ -> 200 {"url": "1keys.ai/", "archived_snapshots": {"closest": {"status": "200", "available": true, "url": "http://web.archive.org/web/20261219031602/http://1keys.ai/", "timestamp": "20261219031602"}}}
+### available g.hotkey.top/ -> 200 {"url": "g.hotkey.top/", "archived_snapshots": {}}
+### available www.1keys.ai/ -> 200 {"url": "www.1keys.ai/", "archived_snapshots": {"closest": {"status": "200", "available": true, "url": "http://web.archive.org/web/20261219031602/http://1keys.ai/", "timestamp": "20261219031602"}}}
+=== TAB 4: Common Crawl index (all recent collections) ===
+### CC CC-MAIN-2026-51 1keys.ai -> 502 (28.86s) <html>
+<head><title>502 Bad Gateway</title></head>
+<body>
+<center><h1>502 Bad Gateway</h1></center>
+<hr><center>nginx/1.31.11</center>
+</body>
+</html>
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+
+### CC CC-MAIN-2026-51 hotkey.top -> 504 (30.12s) <html>
+<head><title>504 Gateway Time-out</title></head>
+<body>
+<center><h1>504 Gateway Time-out</h1></center>
+<hr><center>nginx/1.31.11</center>
+</body>
+</html>
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+
+### CC CC-MAIN-2026-47 1keys.ai -> 504 (30.15s) <html>
+<head><title>504 Gateway Time-out</title></head>
+<body>
+<center><h1>504 Gateway Time-out</h1></center>
+<hr><center>nginx/1.31.11</center>
+</body>
+</html>
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+
+### CC CC-MAIN-2026-47 hotkey.top -> 504 (30.1s) <html>
+<head><title>504 Gateway Time-out</title></head>
+<body>
+<center><h1>504 Gateway Time-out</h1></center>
+<hr><center>nginx/1.31.11</center>
+</body>
+</html>
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+
+### CC CC-MAIN-2026-43 1keys.ai -> 504 (30.16s) <html>
+<head><title>504 Gateway Time-out</title></head>
+<body>
+<center><h1>504 Gateway Time-out</h1></center>
+<hr><center>nginx/1.31.11</center>
+</body>
+</html>
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+
+### CC CC-MAIN-2026-43 hotkey.top -> 504 (30.1s) <html>
+<head><title>504 Gateway Time-out</title></head>
+<body>
+<center><h1>504 Gateway Time-out</h1></center>
+<hr><center>nginx/1.31.11</center>
+</body>
+</html>
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+
+### CC CC-MAIN-2026-39 1keys.ai -> 504 (30.17s) <html>
+<head><title>504 Gateway Time-out</title></head>
+<body>
+<center><h1>504 Gateway Time-out</h1></center>
+<hr><center>nginx/1.31.11</center>
+</body>
+</html>
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+
+### CC CC-MAIN-2026-39 hotkey.top -> 504 (30.15s) <html>
+<head><title>504 Gateway Time-out</title></head>
+<body>
+<center><h1>504 Gateway Time-out</h1></center>
+<hr><center>nginx/1.31.11</center>
+</body>
+</html>
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+
+### CC CC-MAIN-2026-34 1keys.ai -> 504 (30.12s) <html>
+<head><title>504 Gateway Time-out</title></head>
+<body>
+<center><h1>504 Gateway Time-out</h1></center>
+<hr><center>nginx/1.31.11</center>
+</body>
+</html>
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+
+### CC CC-MAIN-2026-34 hotkey.top -> 504 (30.14s) <html>
+<head><title>504 Gateway Time-out</title></head>
+<body>
+<center><h1>504 Gateway Time-out</h1></center>
+<hr><center>nginx/1.31.11</center>
+</body>
+</html>
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+
+=== TAB 5: GitHub code search via public API (no PAT) for vks_ + target domains ===
+### gh %22vks_%22+%221keys.ai%22 -> 401 {
+  "message": "Requires authentication",
+  "documentation_url": "https://docs.github.com/rest",
+  "status": "401"
+}
+### gh vks_+hotkey.top -> 401 {
+  "message": "Requires authentication",
+  "documentation_url": "https://docs.github.com/rest",
+  "status": "401"
+}
+### gh %22%3Ftoken%3D%22+1keys -> 401 {
+  "message": "Requires authentication",
+  "documentation_url": "https://docs.github.com/rest",
+  "status": "401"
+}
+DONE
