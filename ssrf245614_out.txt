@@ -48,3 +48,18 @@ PT tid=gemini {"m": "POST", "u": "https://richguyone.com/api/kvtgemeni/google/pr
 HIT-PT gemini {'m': 'POST', 'u': 'https://richguyone.com/api/kvtgemeni/google/proxy-test', 'code': 400, 'dt': 0.27, 'len': 53, 'body': '{"error":"该任务暂不支持 Google 自动开户"}'}
 PT tid=gpt {"m": "POST", "u": "https://richguyone.com/api/kvtgemeni/google/proxy-test", "code": 400, "dt": 0.27, "len": 53, "body": "{\"error\":\"该任务暂不支持 Google 自动开户\"}"}
 HIT-PT gpt {'m': 'POST', 'u': 'https://richguyone.com/api/kvtgemeni/google/proxy-test', 'code': 400, 'dt': 0.27, 'len': 53, 'body': '{"error":"该任务暂不支持 Google 自动开户"}'}
+WH tid=primary-vertex {"m": "POST", "u": "https://richguyone.com/api/kvtgemeni/google/webhook-test", "code": 400, "dt": 0.27, "len": 53, "body": "{\"error\":\"该任务暂不支持 Google 自动开户\"}"}
+HIT-WH primary-vertex {'m': 'POST', 'u': 'https://richguyone.com/api/kvtgemeni/google/webhook-test', 'code': 400, 'dt': 0.27, 'len': 53, 'body': '{"error":"该任务暂不支持 Google 自动开户"}'}
+WH tid=primary-azure {"m": "POST", "u": "https://richguyone.com/api/kvtgemeni/google/webhook-test", "code": 400, "dt": 0.71, "len": 53, "body": "{\"error\":\"该任务暂不支持 Google 自动开户\"}"}
+HIT-WH primary-azure {'m': 'POST', 'u': 'https://richguyone.com/api/kvtgemeni/google/webhook-test', 'code': 400, 'dt': 0.71, 'len': 53, 'body': '{"error":"该任务暂不支持 Google 自动开户"}'}
+WH tid=e2gemeni {"m": "POST", "u": "https://richguyone.com/api/kvtgemeni/google/webhook-test", "code": 400, "dt": 0.26, "len": 53, "body": "{\"error\":\"该任务暂不支持 Google 自动开户\"}"}
+HIT-WH e2gemeni {'m': 'POST', 'u': 'https://richguyone.com/api/kvtgemeni/google/webhook-test', 'code': 400, 'dt': 0.26, 'len': 53, 'body': '{"error":"该任务暂不支持 Google 自动开户"}'}
+WH tid=e2azure {"m": "POST", "u": "https://richguyone.com/api/kvtgemeni/google/webhook-test", "code": 400, "dt": 0.88, "len": 53, "body": "{\"error\":\"该任务暂不支持 Google 自动开户\"}"}
+HIT-WH e2azure {'m': 'POST', 'u': 'https://richguyone.com/api/kvtgemeni/google/webhook-test', 'code': 400, 'dt': 0.88, 'len': 53, 'body': '{"error":"该任务暂不支持 Google 自动开户"}'}
+WH tid=vertex {"m": "POST", "u": "https://richguyone.com/api/kvtgemeni/google/webhook-test", "code": 400, "dt": 0.71, "len": 53, "body": "{\"error\":\"该任务暂不支持 Google 自动开户\"}"}
+HIT-WH vertex {'m': 'POST', 'u': 'https://richguyone.com/api/kvtgemeni/google/webhook-test', 'code': 400, 'dt': 0.71, 'len': 53, 'body': '{"error":"该任务暂不支持 Google 自动开户"}'}
+WH tid=azure {"m": "POST", "u": "https://richguyone.com/api/kvtgemeni/google/webhook-test", "code": 400, "dt": 0.28, "len": 53, "body": "{\"error\":\"该任务暂不支持 Google 自动开户\"}"}
+HIT-WH azure {'m': 'POST', 'u': 'https://richguyone.com/api/kvtgemeni/google/webhook-test', 'code': 400, 'dt': 0.28, 'len': 53, 'body': '{"error":"该任务暂不支持 Google 自动开户"}'}
+WH tid=gemeni {"m": "POST", "u": "https://richguyone.com/api/kvtgemeni/google/webhook-test", "code": 400, "dt": 0.72, "len": 53, "body": "{\"error\":\"该任务暂不支持 Google 自动开户\"}"}
+HIT-WH gemeni {'m': 'POST', 'u': 'https://richguyone.com/api/kvtgemeni/google/webhook-test', 'code': 400, 'dt': 0.72, 'len': 53, 'body': '{"error":"该任务暂不支持 Google 自动开户"}'}
+DONE-245614-P3
