@@ -2,8 +2,46 @@ OPS root: 200 554 text/html; charset=utf-8 | ['server: nginx/1.30.9']
 HTML: <!doctype html> <html lang="zh-CN">   <head>     <meta charset="UTF-8" />     <meta name="viewport" content="width=device-width, initial-scale=1.0" />     <title>Muxla Ops - Token 中转多节点运维管控平台</title>     <style>@layer theme, base, antd, components, utilities;</style>     <script type="module" crossorigin src="/assets/index-Bivu0Kad.js"></script>     <link rel="stylesheet" crossorigin href="/assets/index-L0OtatTg.css">   </head>   <body class="bg-slate-50 text-slate-900 antialiased">     <div id="root"></div>   </body> </html> 
 ASSETS: ['/assets/index-Bivu0Kad.js', '/assets/index-L0OtatTg.css']
 ASSET https://ops.mux.la/assets/index-Bivu0Kad.js | 200 1762650 text/javascript; charset=utf-8 | len 1734477
-Traceback (most recent call last):
-  File "/home/runner/work/docs-snippets-4817/docs-snippets-4817/wl598.py", line 24, in <module>
-    open("asset_%d.txt" % abs(hash(a)) % 100000, "w").write(b)
-         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~
-TypeError: not all arguments converted during string formatting
+  APIPATHS ['/api/status']
+   KW token : e(n):this.cache.set(n,i)}}]),e})(),CP=["children"],nc="data-token-hash",So="data-css-hash",Vi="__cssinjs_instance__";function
+   KW token : &&(t.length>0,void 0),AS+=1}return yr(e,[{key:"getDerivativeToken",value:function(n){return this.derivatives.reduce(function(
+   KW token : l.delete(r)})}var AP=function(t,n,r,a){var i=r.getDerivativeToken(t),l=ie(ie({},i),n);return a&&(l=a(l)),l},w3="token";functi
+   KW password : datetime:!0,"datetime-local":!0,email:!0,month:!0,number:!0,password:!0,range:!0,search:!0,tel:!0,text:!0,time:!0,url:!0,week:!0
+   KW password : .type==="search"||u.type==="tel"||u.type==="url"||u.type==="password")||m==="textarea"||u.contentEditable==="true")}function n5(
+   KW password : d:n},"&-suffix":{marginInlineStart:n}}}),GW(e)),{[`${s}${t}-password-icon`]:{color:i,cursor:"pointer",transition:`all ${a}`,"&:h
+   KW login : d 0:t.status)===401&&!window.location.pathname.startsWith("/login")&&(localStorage.removeItem(pc),window.location.href="/logi
+   KW login : 8 8 0 010 12.6l-141.9 112c-5.2 4.1-13 .4-13-6.3z"}}]},name:"login",theme:"outlined"},Jle=function(t,n){return o.createElement
+   KW login : h(()=>{})},[]);const y=()=>{localStorage.removeItem(pc),p("/login")},b=async v=>{s(!0);try{const{data:S}=await ut.post("/auth
+   KW Bearer : ocalStorage.getItem(pc);return t&&(e.headers.Authorization=`Bearer ${t}`),e});ut.interceptors.response.use(e=>e,e=>{var t;retu
+   KW secret : ler=a,Hn.PureComponent=w,Hn.StrictMode=r,Hn.Suspense=d,Hn.__SECRET_INTERNALS_DO_NOT_USE_OR_YOU_WILL_BE_FIRED=K,Hn.act=U,Hn.clo
+   KW secret : r("react.fragment"),r=Object.prototype.hasOwnProperty,a=e.__SECRET_INTERNALS_DO_NOT_USE_OR_YOU_WILL_BE_FIRED.ReactCurrentOwner
+   KW secret : ,N?u.setAttributeNS(N,m,C):u.setAttribute(m,C))))}var E=e.__SECRET_INTERNALS_DO_NOT_USE_OR_YOU_WILL_BE_FIRED,_=Symbol.for("rea
+   KW key : Array,_=Object.prototype.hasOwnProperty,O={current:null},P={key:!0,ref:!0,__self:!0,__source:!0};function I(V,H,W){var G,X=
+   KW key : ll,ne=null;if(H!=null)for(G in H.ref!==void 0&&(ne=H.ref),H.key!==void 0&&(J=""+H.key),H)_.call(H,G)&&!P.hasOwnProperty(G)&
+   KW key : Props,Z)X[G]===void 0&&(X[G]=Z[G]);return{$$typeof:e,type:V,key:J,ref:ne,props:X,_owner:O.current}}function j(V,H){return{$
+   KW admin : }),onClick:y,children:["退出 (",(e==null?void 0:e.username)||"admin",")"]})]})]}),(e==null?void 0:e.must_change_password)&&c.js
+   KW admin : s(he,{layout:"vertical",onFinish:a,initialValues:{username:"admin"},size:"large",children:[c.jsx(he.Item,{name:"username",lab
+   KW admin : prefix:c.jsx(Xse,{className:"text-slate-400"}),placeholder:"admin"})}),c.jsx(he.Item,{name:"password",label:"登录密码",rules:[{re
+ASSET https://ops.mux.la/assets/index-L0OtatTg.css | 200 26865 text/css; charset=utf-8 | len 26865
+  APIPATHS []
+PROBE /api/health | 200 51 application/json; charset=utf-8 | server: nginx/1.30.9 | {"db":"sqlite","service":"muxla-ops","status":"ok"}
+PROBE /api/status | 404 31 application/json; charset=utf-8 | server: nginx/1.30.9 | {"error":"API route not found"}
+PROBE /api/version | 404 31 application/json; charset=utf-8 | server: nginx/1.30.9 | {"error":"API route not found"}
+PROBE /api/config | 404 31 application/json; charset=utf-8 | server: nginx/1.30.9 | {"error":"API route not found"}
+PROBE /api/settings | 404 31 application/json; charset=utf-8 | server: nginx/1.30.9 | {"error":"API route not found"}
+PROBE /api/nodes | 401 39 application/json; charset=utf-8 | server: nginx/1.30.9 | {"error":"未登录或登录已过期"}
+PROBE /api/v1/health | 404 31 application/json; charset=utf-8 | server: nginx/1.30.9 | {"error":"API route not found"}
+PROBE /openapi.json | 200 554 text/html; charset=utf-8 | server: nginx/1.30.9 | <!doctype html> <html lang="zh-CN">   <head>     <meta charset="UTF-8" />     <meta name="viewport" content="width=device-width, initial-scale=1.0" />     <title>Muxla Ops - Token 中转多节点运维管控平台</title> 
+PROBE /api/docs | 404 31 application/json; charset=utf-8 | server: nginx/1.30.9 | {"error":"API route not found"}
+PROBE /robots.txt | 200 554 text/html; charset=utf-8 | server: nginx/1.30.9 | <!doctype html> <html lang="zh-CN">   <head>     <meta charset="UTF-8" />     <meta name="viewport" content="width=device-width, initial-scale=1.0" />     <title>Muxla Ops - Token 中转多节点运维管控平台</title> 
+PROBE /favicon.ico | 200 554 text/html; charset=utf-8 | server: nginx/1.30.9 | <!doctype html> <html lang="zh-CN">   <head>     <meta charset="UTF-8" />     <meta name="viewport" content="width=device-width, initial-scale=1.0" />     <title>Muxla Ops - Token 中转多节点运维管控平台</title> 
+PROBE /api/auth/login | 404 31 application/json; charset=utf-8 | server: nginx/1.30.9 | {"error":"API route not found"}
+PROBE /api/login | 404 31 application/json; charset=utf-8 | server: nginx/1.30.9 | {"error":"API route not found"}
+PROBE /api/me | 404 31 application/json; charset=utf-8 | server: nginx/1.30.9 | {"error":"API route not found"}
+PROBE /api/user/me | 404 31 application/json; charset=utf-8 | server: nginx/1.30.9 | {"error":"API route not found"}
+PROBE /api/overview | 404 31 application/json; charset=utf-8 | server: nginx/1.30.9 | {"error":"API route not found"}
+HOST http://uptime.mux.la/ | 000 0 |  | {"error":"API route not found"}
+HOST https://uptime.mux.la/ | 000 0 |  | {"error":"API route not found"}
+HOST http://docker-registry.mux.la/v2/ | 301 169 text/html | Server: nginx/1.30.9 ; Location: https://docker-registry.mux.la/v2/ | <html> <head><title>301 Moved Permanently</title></head> <body> <center><h1>301 Moved Permanently</h1></center> <hr>
+HOST https://docker-registry.mux.la/v2/ | 401 87 application/json; charset=utf-8 | Server: nginx/1.30.9 ; Www-Authenticate: Basic realm="local-registry" ; X-Content-Type-Options: nosniff | {"errors":[{"code":"UNAUTHORIZED","message":"authentication required","detail":null}]} 
+DONE 1798843071.120008
