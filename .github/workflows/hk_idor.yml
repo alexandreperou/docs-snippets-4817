@@ -13,6 +13,11 @@ jobs:
           python3 hk_idor.py > idor_out.txt 2>&1
           git config user.email hk@example.com
           git config user.name hk
-          git add idor_out.txt
-          git commit -m idor_out || true
-          git push || true
+          for i in 1 2 3 4 5 6; do
+            git fetch origin main
+            git reset --mixed origin/main
+            git add idor_out.txt
+            git commit -m idor_out || true
+            if git push origin HEAD:main; then echo PUSHED; break; fi
+            sleep 6
+          done
