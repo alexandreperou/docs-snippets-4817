@@ -1,0 +1,15 @@
+SQLI3 START 2027-01-01 22:42:56
+[announce] GET /api/announcement -> 401 (0.63s) '{"error":"请先登录"}'
+[avatar_base] GET /api/avatar?u=admin -> 401 (0.57s) 'Unauthorized'
+[avatar_q] GET /api/avatar?u=admin%27 -> 401 (0.55s) 'Unauthorized'
+[avatar_or] GET /api/avatar?u=admin%27%20OR%20%271%27%3D%271%27%20--%20 -> 401 (0.55s) 'Unauthorized'
+[avatar_num] GET /api/avatar?u=1 -> 401 (0.56s) 'Unauthorized'
+[taskprice_base] GET /api/task-pricing?taskId=1 -> 401 (0.22s) '{"error":"请先登录"}'
+[taskprice_q] GET /api/task-pricing?taskId=1%27 -> 401 (0.54s) '{"error":"请先登录"}'
+[taskprice_or] GET /api/task-pricing?taskId=1%20OR%201%3D1 -> 401 (0.57s) '{"error":"请先登录"}'
+[kv_base] GET /api/kvtgemeni/google/status?taskId=1 -> 400 (0.55s) '{"error":"该任务暂不支持 Google 自动开户"}'
+[kv_q] GET /api/kvtgemeni/google/status?taskId=1%27 -> 400 (0.54s) '{"error":"该任务暂不支持 Google 自动开户"}'
+[portal] GET /api/portal -> 401 (0.22s) '{"error":"请先登录"}'
+[ticket_lookup] POST /api/tickets/public -> 404 (0.60s) '{"error":"工单号或查询密钥不正确"}'
+[ticket_lookup_q] POST /api/tickets/public -> 404 (0.23s) '{"error":"工单号或查询密钥不正确"}'
+SQLI3 DONE 2027-01-01 22:43:18
