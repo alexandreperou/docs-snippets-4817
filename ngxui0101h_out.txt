@@ -1,0 +1,40 @@
+licenses keys: ['backend', 'frontend']
+be HIT {"name": "github.com/tufanbarisyildirim/gonginx", "license": "MIT", "url": "https://github.com/tufanbarisyildirim/gonginx", "version": "v0.0.0-20260220081509-8e17ce617db3"}
+be HIT {"name": "github.com/0xJacky/pofile", "license": "Unknown", "url": "https://github.com/0xJacky/pofile", "version": "v1.1.2"}
+fe HIT {"name": "@0xjacky/vue-github-button", "license": "BSD-2-Clause", "url": "https://www.npmjs.com/package/@0xjacky/vue-github-button", "version": "^3.1.1"}
+be count 351 fe count 46
+FE: axios=1.20.0 | @antdv-next/icons=^1.1.2 | @xterm/addon-fit=^0.11.0 | pinia-plugin-persistedstate=^4.7.1 | unocss=^66.10.5 | @vueuse/router=^15.0.0 | sse.js=^2.8.0 | i18n-iso-countries=^7.14.0 | vue3-apexcharts=1.6.0 | vue-router=^5.3.1 | universal-cookie=^8.1.2 | sortablejs=^1.15.7 | vue-echarts=^8.3.0 | pinia=^4.0.3 | @xterm/addon-attach=^0.12.0 | @vueuse/components=^15.0.0 | vue-dompurify-html=^5.3.0 | marked=^18.0.14 | vite-plugin-build-id=0.7.0 | @uozi-admin/curd=^6.0.3 | @vueuse/integrations=^15.0.0 | @fingerprintjs/fingerprintjs=^5.2.0 | vuedraggable=^4.1.0 | @formkit/auto-animate=^0.10.0 | @xterm/xterm=^6.0.0 | antdv-next=~1.5.6 | @uozi-admin/request=^2.9.1 | uuid=^14.0.2 | vue=^3.5.43 | lodash=^4.18.1 | @vueuse/core=^15.0.0 | apexcharts=^7.5.1 | vue3-gettext=4.0.1 | xlsx=https://cdn.sheetjs.com/xlsx-0.20.3/xlsx-0.20.3.tgz | splitpanes=^4.1.2 | nprogress=^0.2.0 | vue3-ace-editor=2.2.4 | echarts=^6.1.0 | highlight.js=^11.12.0 | marked-highlight=^2.2.4 | jsencrypt=^3.5.4 | dayjs=^1.11.23 | @simplewebauthn/browser=^14.0.0 | @vue/reactivity=^3.5.43 | @0xjacky/vue-github-button=^3.1.1 | @vue/shared=^3.5.43
+
+### existence probes
+POST /api/restore -> 403 {"message":"Authorization failed"}
+GET /api/restore -> 404 {"message":"not found"}
+POST /api/llm/models -> 403 {"message":"Authorization failed"}
+GET /api/config -> 403 {"message":"Authorization failed"}
+GET /api/nodes -> 403 {"message":"Authorization failed"}
+GET /api/auto_backup -> 403 {"message":"Authorization failed"}
+GET /api/site_navigation/health_check/1 -> 403 {"message":"Authorization failed"}
+GET /api/sites/1/config -> 404 {"message":"not found"}
+GET /api/token/short -> 404 {"message":"not found"}
+POST /api/token/short -> 403 {"message":"Authorization failed"}
+GET /api/settings/reload -> 404 {"message":"not found"}
+GET /api/cluster -> 404 {"message":"not found"}
+GET /api/cert_deploy_targets -> 404 {"message":"not found"}
+GET /api/upstream_discoveries -> 404 {"message":"not found"}
+GET /api/blocklist_sources -> 404 {"message":"not found"}
+GET /api/nginx_log -> 403 {"message":"Authorization failed"}
+GET /api/self_check -> 403 {"message":"Authorization failed"}
+GET /api/config_histories -> 403 {"message":"Authorization failed"}
+POST /api/otp_enroll -> 403 {"message":"Authorization failed"}
+
+### login attempts (max 10)
+LOGIN zzz_nouser_0101/x -> 500 {"scope":"user","code":40301,"message":"password incorrect"}
+LOGIN admin/Muxla2026! -> 500 {"scope":"user","code":40301,"message":"password incorrect"}
+LOGIN admin/Muxla@123 -> 500 {"scope":"user","code":40301,"message":"password incorrect"}
+LOGIN admin/muxla.la -> 500 {"scope":"user","code":40301,"message":"password incorrect"}
+LOGIN admin/hotkey@2026 -> 500 {"scope":"user","code":40301,"message":"password incorrect"}
+LOGIN admin/Hotkey@2026 -> 500 {"scope":"user","code":40301,"message":"password incorrect"}
+LOGIN admin/1keys@2026 -> 500 {"scope":"user","code":40301,"message":"password incorrect"}
+LOGIN admin/1keys.ai@2026 -> 500 {"scope":"user","code":40301,"message":"password incorrect"}
+LOGIN admin/HarmonySteep2026 -> 500 {"scope":"user","code":40301,"message":"password incorrect"}
+LOGIN admin/demo -> 500 {"scope":"user","code":40301,"message":"password incorrect"}
+done
