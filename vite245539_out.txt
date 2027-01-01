@@ -88,3 +88,6 @@ DNS g.hotkey.top -> ['205.209.110.82']
 
 
 ... timeout on /package.json; sleep 20s and retry once
+=== /package.json -> code=0 ct= len=0 sha= dt=8.07 <urlopen error timed out>
+
+
