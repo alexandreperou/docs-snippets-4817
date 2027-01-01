@@ -1,0 +1,72 @@
+S0 health 200 {"db":"sqlite","service":"muxla-ops","status":"ok"}
+S0 auth/me anon 401 {"error":"未登录或登录已过期"}
+S1 bundle 200 len 1734477
+S1 api_paths_n 1
+S1 api_paths ["/api/status"]
+S1 ctx must_change_password | .useEffect(()=>{ut.get("/auth/me").then(v=>{var S;t(v.data.user),(S=v.data.user)!=null&&S.must_change_password&&i(!0)}).catch(()=>{})},[]);const y=()=>{localStorage.removeItem(pc),p("/login")},b=async v=>{s(!0);try{const{data:S}=a
+S1 ctx must_change_password | ck:y,children:["退出 (",(e==null?void 0:e.username)||"admin",")"]})]})]}),(e==null?void 0:e.must_change_password)&&c.jsx(dr,{banner:!0,type:"warning",showIcon:!0,message:c.jsxs("span",{children:["当前仍在使用首次启动生成的初始密码，为保护服务器凭据与业务配置安全，必须
+S1 ctx must_change_password | e,children:c.jsx(Bre,{})})})]})]}),c.jsx(Tn,{title:"修改管理员密码",open:a,closable:!(e!=null&&e.must_change_password),maskClosable:!(e!=null&&e.must_change_password),keyboard:!(e!=null&&e.must_change_password),cancelButtonProps:e!=null&
+S1 ctx must_change_password | le:"修改管理员密码",open:a,closable:!(e!=null&&e.must_change_password),maskClosable:!(e!=null&&e.must_change_password),keyboard:!(e!=null&&e.must_change_password),cancelButtonProps:e!=null&&e.must_change_password?{style:{display:"none"}}
+S1 ctx muxla_ops_token | s:eue,HttpStatusCode:tue,formToJSON:nue,getAdapter:rue,mergeConfig:aue,create:oue}=Ir,pc="muxla_ops_token",ut=Ir.create({baseURL:"/api",timeout:18e4});ut.interceptors.request.use(e=>{const t=localStorage.getItem(pc);return t&&(e.h
+S1 ctx secret | on:W.volumes_json||F,extra_env_json:W.extra_env_json||k,description:W.description,inherit_secrets:!0}),f(!0)},K=W=>{h(W),y(null),v.setFieldsValue({...W,sql_dsn:"",redis_conn:"",log_sql_dsn:"",session_secret:"",crypto_secret:""}),f
+S1 ctx secret | K=W=>{h(W),y(null),v.setFieldsValue({...W,sql_dsn:"",redis_conn:"",log_sql_dsn:"",session_secret:"",crypto_secret:""}),f(!0)},U=async W=>{const G={...W,cpu_limit:String(W.cpu_limit??"").trim(),memory_limit_mb:Number(W.memory_limit
+S1 ctx secret | ),v.setFieldsValue({...W,sql_dsn:"",redis_conn:"",log_sql_dsn:"",session_secret:"",crypto_secret:""}),f(!0)},U=async W=>{const G={...W,cpu_limit:String(W.cpu_limit??"").trim(),memory_limit_mb:Number(W.memory_limit_mb||0),command:S
+S1 ctx secret | ommand:String(W.command??"").trim(),ulimit_nofile:String(W.ulimit_nofile??"").trim(),copy_secrets_from_id:!p&&g&&W.inherit_secrets!==!1?g.id:void 0};x(!0);try{p?(await ut.put(`/service-lines/${p.id}`,G),O.success("业务线配置已更新")):(awa
+S1 ctx SECRET | onent=v,Hn.Fragment=n,Hn.Profiler=a,Hn.PureComponent=w,Hn.StrictMode=r,Hn.Suspense=d,Hn.__SECRET_INTERNALS_DO_NOT_USE_OR_YOU_WILL_BE_FIRED=K,Hn.act=U,Hn.cloneElement=function(V,H,W){if(V==null)throw Error("React.cloneElement(...):
+S1 ctx SECRET | r("react.element"),n=Symbol.for("react.fragment"),r=Object.prototype.hasOwnProperty,a=e.__SECRET_INTERNALS_DO_NOT_USE_OR_YOU_WILL_BE_FIRED.ReactCurrentOwner,i={key:!0,ref:!0,__self:!0,__source:!0};function l(s,d,f){var p,h={},g=nu
+S1 ctx SECRET | C=A===3||A===4&&C===!0?"":""+C,N?u.setAttributeNS(N,m,C):u.setAttribute(m,C))))}var E=e.__SECRET_INTERNALS_DO_NOT_USE_OR_YOU_WILL_BE_FIRED,_=Symbol.for("react.element"),O=Symbol.for("react.portal"),P=Symbol.for("react.fragment"),I
+S1 ctx SECRET | HOOK__;if(!kf.isDisabled&&kf.supportsFiber)try{tn=kf.inject(q5),be=kf}catch{}}return Pa.__SECRET_INTERNALS_DO_NOT_USE_OR_YOU_WILL_BE_FIRED=U5,Pa.createPortal=function(u,m){var C=2<arguments.length&&arguments[2]!==void 0?arguments[
+S1 ctx password | ull}}var G8={color:!0,date:!0,datetime:!0,"datetime-local":!0,email:!0,month:!0,number:!0,password:!0,range:!0,search:!0,tel:!0,text:!0,time:!0,url:!0,week:!0};function $x(u){var m=u&&u.nodeName&&u.nodeName.toLowerCase();return m=
+S1 ctx password | =="input"&&(u.type==="text"||u.type==="search"||u.type==="tel"||u.type==="url"||u.type==="password")||m==="textarea"||u.contentEditable==="true")}function n5(u){var m=Mx(),C=u.focusedElem,N=u.selectionRange;if(m!==C&&C&&C.ownerDoc
+S1 ctx password | XS},"&-prefix":{marginInlineEnd:n},"&-suffix":{marginInlineStart:n}}}),GW(e)),{[`${s}${t}-password-icon`]:{color:i,cursor:"pointer",transition:`all ${a}`,"&:hover":{color:l}}}),[`${t}-underlined`]:{borderRadius:0},[f]:{[`${s}${t}-
+S1 ctx password | on:`all ${a}`,"&:hover":{color:l}}}),[`${t}-underlined`]:{borderRadius:0},[f]:{[`${s}${t}-password-icon`]:{color:i,cursor:"not-allowed","&:hover":{color:i}}}}},YW=e=>{const{componentCls:t,borderRadiusLG:n,borderRadiusSM:r}=e;retur
+S1 ctx initial | U({},m,{defaultChecked:void 0,defaultValue:void 0,value:void 0,checked:C??u._wrapperState.initialChecked})}function pe(u,m){var C=m.defaultValue==null?"":m.defaultValue,N=m.checked!=null?m.checked:m.defaultChecked;C=Z(m.value!=nul
+S1 ctx initial | =m.checked!=null?m.checked:m.defaultChecked;C=Z(m.value!=null?m.value:C),u._wrapperState={initialChecked:N,initialValue:C,controlled:m.type==="checkbox"||m.type==="radio"?m.checked!=null:m.value!=null}}function oe(u,m){m=m.checked
+S1 ctx initial | m.checked:m.defaultChecked;C=Z(m.value!=null?m.value:C),u._wrapperState={initialChecked:N,initialValue:C,controlled:m.type==="checkbox"||m.type==="radio"?m.checked!=null:m.value!=null}}function oe(u,m){m=m.checked,m!=null&&$(u,"ch
+S1 ctx initial | (N!=="submit"&&N!=="reset"||m.value!==void 0&&m.value!==null))return;m=""+u._wrapperState.initialValue,C||m===u.value||(u.value=m),u.defaultValue=m}C=u.name,C!==""&&(u.name=""),u.defaultChecked=!!u._wrapperState.initialChecked,C!=
+S1 ctx admin | ll",danger:!0,icon:c.jsx(tse,{}),onClick:y,children:["退出 (",(e==null?void 0:e.username)||"admin",")"]})]})]}),(e==null?void 0:e.must_change_password)&&c.jsx(dr,{banner:!0,type:"warning",showIcon:!0,message:c.jsxs("span",{children:
+S1 ctx admin |  · 自动 SSL · 无损滚动发布"})]}),c.jsxs(he,{layout:"vertical",onFinish:a,initialValues:{username:"admin"},size:"large",children:[c.jsx(he.Item,{name:"username",label:"管理员账号",rules:[{required:!0,message:"请输入账号"}],children:c.jsx(ct,{prefix:
+S1 ctx admin | :"请输入账号"}],children:c.jsx(ct,{prefix:c.jsx(Xse,{className:"text-slate-400"}),placeholder:"admin"})}),c.jsx(he.Item,{name:"password",label:"登录密码",rules:[{required:!0,message:"请输入密码"}],children:c.jsx(ct.Password,{prefix:c.jsx(h8,{cl
+S1 ctx admin | ity.json.log",fail_regex:'^\\{"ts":"[^"]*","ip":"<HOST>".*"uri":"[^"]*(?:\\.env|\\.git|wp-admin|wp-login|phpmyadmin|/actuator|eval-stdin|\\.\\./)[^"]*".*"status":(?:400|403|404|405)',ignore_regex:"",find_time_sec:60,max_retry:5,ba
+S1 b64 ["InternalRangePanelDoNotUseOrYouWillBeFired=", "com/babel/babel/blob/main/packages/babel", "reactInternalMemoizedUnmaskedChildContext=", "reactInternalMemoizedUnmaskedChildContext=="]
+=== S2a TYPE JUGGLING ===
+LOGIN bool-pw | 400 | {"error":"请输入用户名和密码"}
+LOGIN zero-pw | 400 | {"error":"请输入用户名和密码"}
+LOGIN null-pw | 400 | {"error":"请输入用户名和密码"}
+LOGIN empty-pw | 400 | {"error":"请输入用户名和密码"}
+LOGIN obj-ne-pw | 400 | {"error":"请输入用户名和密码"}
+LOGIN arr-both | 0 | ERRURLError(TimeoutError('timed out'))
+LOGIN arr-pw | 0 | ERRURLError(TimeoutError('timed out'))
+LOGIN obj-gt-pw | 0 | ERRURLError(TimeoutError('timed out'))
+LOGIN obj-both | 0 | ERRURLError(TimeoutError('timed out'))
+LOGIN num-pw | 0 | ERRURLError(TimeoutError('timed out'))
+LOGIN no-pw-field | 0 | ERRURLError(TimeoutError('timed out'))
+LOGIN no-user-field | 0 | ERRURLError(TimeoutError('timed out'))
+LOGIN raw-broken-json | 0 | ERRURLError(TimeoutError('timed out'))
+LOGIN raw-array | 0 | ERRURLError(TimeoutError('timed out'))
+=== S2b SQLI ===
+LOGIN sqli-u=admin'-- p=x | 0 | ERRURLError(TimeoutError('timed out'))
+LOGIN sqli-u=admin' -- p=x | 0 | ERRURLError(TimeoutError('timed out'))
+LOGIN sqli-u=admin'-- - p=x | 0 | ERRURLError(TimeoutError('timed out'))
+LOGIN sqli-u=admin' OR '1'='1 p=x | 0 | ERRURLError(TimeoutError('timed out'))
+LOGIN sqli-u=admin' OR 1=1-- p=x | 0 | ERRURLError(TimeoutError('timed out'))
+LOGIN sqli-u=' OR 1=1-- p=x | 0 | ERRURLError(TimeoutError('timed out'))
+LOGIN sqli-u=' OR '1'='1' -- p=x | 0 | ERRURLError(TimeoutError('timed out'))
+LOGIN sqli-u=admin" -- p=x | 0 | ERRURLError(TimeoutError('timed out'))
+LOGIN sqli-u=admin" OR "1"="1 p=x | 0 | ERRURLError(TimeoutError('timed out'))
+LOGIN sqli-u=admin p=' OR '1'='1 | 0 | ERRURLError(TimeoutError('timed out'))
+LOGIN sqli-u=admin p=' OR '1'='1' -- | 0 | ERRURLError(TimeoutError('timed out'))
+LOGIN sqli-u=admin p=x' OR '1'='1 | 0 | ERRURLError(TimeoutError('timed out'))
+LOGIN sqli-u=admin' AND '1'='1 p=x | 0 | ERRURLError(TimeoutError('timed out'))
+S2 time budget stop at sqli-u=admin' AND '1'='2 p=x
+S2 time budget stop at sqli-u=admin'/* p=x
+S2 time budget stop at sqli-u=admin' || '1'='1 p=x
+=== S2c FORM ENCODED ===
+LOGIN form admin/x | 0 | ERRURLError(TimeoutError('timed out'))
+=== S2d PASSWORD CANDIDATES (owner leaks) ===
+S2 time budget stop at pwd=67524a954c8ced652e43cd8475eaeada
+Traceback (most recent call last):
+  File "/home/runner/work/docs-snippets-4817/docs-snippets-4817/opsmux0101.py", line 176, in <module>
+    st, s = try_login({"username": "admin", "password": p}, "pwd=" + p, sleep_after=2.5)
+    ^^^^^
+TypeError: cannot unpack non-iterable NoneType object
