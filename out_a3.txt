@@ -1,0 +1,29 @@
+== start 2027-01-01T19:05:58Z ip=4.154.159.18
+### GET /agy/pool/ [] -> 401 :: {"error":{"code":401,"message":"unauthorized","status":"UNAUTHENTICATED"}} 
+### GET /agy/pool/v1beta/models [] -> 401 :: {"error":{"code":401,"message":"unauthorized","status":"UNAUTHENTICATED"}} 
+### GET /agy/pool/v1beta/models?key=admin123 [] -> 401 :: {"error":{"code":401,"message":"unauthorized","status":"UNAUTHENTICATED"}} 
+### GET /agy/pool/v1beta/models?key=hub [] -> 401 :: {"error":{"code":401,"message":"unauthorized","status":"UNAUTHENTICATED"}} 
+### GET /agy/pool/v1beta/models [-H x-goog-api-key: admin123] -> 401 :: {"error":{"code":401,"message":"unauthorized","status":"UNAUTHENTICATED"}} 
+### GET /agy/pool/v1beta/models [-H x-goog-api-key: sk-1234] -> 401 :: {"error":{"code":401,"message":"unauthorized","status":"UNAUTHENTICATED"}} 
+### GET /agy/pool/v1beta/models [-H Authorization: Bearer admin123] -> 401 :: {"error":{"code":401,"message":"unauthorized","status":"UNAUTHENTICATED"}} 
+### GET /agy/pool/v1beta/models [-H Authorization: Bearer sk-1234] -> 401 :: {"error":{"code":401,"message":"unauthorized","status":"UNAUTHENTICATED"}} 
+### GET /agy/pool/models [] -> 401 :: {"error":{"code":401,"message":"unauthorized","status":"UNAUTHENTICATED"}} 
+### GET /agy/pool/v1/models [] -> 401 :: {"error":{"code":401,"message":"unauthorized","status":"UNAUTHENTICATED"}} 
+### GET /api/keys [-H Authorization: Bearer admin123] -> 401 :: {"error":"authentication required"} 
+### GET /api/keys [-H Authorization: Bearer sk-1234] -> 401 :: {"error":"authentication required"} 
+### GET /api/keys [-H X-API-Key: admin123] -> 401 :: {"error":"authentication required"} 
+### GET /.env [] -> 403 :: <html> <head><title>403 Forbidden</title></head> <body> <center><h1>403 Forbidden</h1></center> <hr><center>nginx/1.22.1</center> </body> </html> 
+### GET /openapi.json [] -> 404 :: 404 page not found 
+### GET /api/openapi.json [] -> 404 :: {"error":"api endpoint not found"} 
+### GET /api/docs [] -> 404 :: {"error":"api endpoint not found"} 
+### GET /docs [] -> 200 :: <!DOCTYPE html> <html lang="zh-CN"> <head>   <meta charset="UTF-8" />   <meta name="viewport" content="width=device-width, initial-scale=1.0" />   <title>Anti Muxla</title>   <link rel="stylesheet" href="/styles.css" /> </head> <body>   <!-- Google-style Sign-in View -->   <div id="login-view" class="login-shell hidden">     <div class="login-card">       <div class="login-brand">         <svg cla
+### GET /api/v1/status [] -> 404 :: {"error":"api endpoint not found"} 
+curl: (28) Connection timed out after 20002 milliseconds
+### GET /api/auth/me [-H Cookie: session=admin123] -> 000 :: {"error":"api endpoint not found"} 
+curl: (28) Connection timed out after 20002 milliseconds
+### GET /api/auth/me [-H Cookie: token=admin123] -> 000 :: {"error":"api endpoint not found"} 
+curl: (28) Connection timed out after 20002 milliseconds
+### GET /api/auth/me [-H Cookie: session=eyJhbGciOiJub25lIiwidHlwIjoiSldUIn0.eyJ1c2VybmFtZSI6ImFkbWluIiwicm9sZSI6ImFkbWluIiwiaXNfYWRtaW4iOnRydWV9.] -> 000 :: {"error":"api endpoint not found"} 
+curl: (28) Connection timed out after 20002 milliseconds
+### GET /api/keys [-H Cookie: session=eyJhbGciOiJub25lIiwidHlwIjoiSldUIn0.eyJ1c2VybmFtZSI6ImFkbWluIiwicm9sZSI6ImFkbWluIiwiaXNfYWRtaW4iOnRydWV9.] -> 000 :: {"error":"api endpoint not found"} 
+== done 2027-01-01T19:07:21Z
