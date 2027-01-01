@@ -1,108 +1,13 @@
-admin|admin|tok= -> 400 | sc= | {"error":"?????????????????????"}
+creds count 5 delay 8.0
+root|123456|tok= -> 401 | ra= | {"error":"账号或密码错误"}
 
-admin|admin|tok=x -> 400 | sc= | {"error":"???????????????"}
+manager|manager123|tok= -> 401 | ra= | {"error":"账号或密码错误"}
 
-admin|wrongzz1|tok= -> 400 | sc= | {"error":"?????????????????????"}
+principal|principal123|tok= -> 401 | ra= | {"error":"账号或密码错误"}
 
-admin|admin123|tok= -> 400 | sc= | {"error":"?????????????????????"}
+supplier|supplier123|tok= -> 401 | ra= | {"error":"账号或密码错误"}
 
-admin|123456|tok= -> 400 | sc= | {"error":"?????????????????????"}
+administrator|admin123|tok= -> 401 | ra= | {"error":"账号或密码错误"}
 
-admin|admin123456|tok= -> 429 | sc= | {"error":"??????????????"}
-
-admin|password|tok= -> 429 | sc= | {"error":"??????????????"}
-
-admin|admin888|tok= -> 429 | sc= | <html>
-<head><title>429 Too Many Requests</title></head>
-<body>
-<center><h1>429 Too Many Requests</h1></center>
-<hr><center>nginx</center>
-</body>
-</html>
-<!-- a padding to disable MSIE and Chrome friendly error page -->
-<!-- a padding to disable MSIE and Chrome friendly error page -->
-<!-- a padding to disable MSIE and Chrome friendly error page -->
-<!-- a padding to disable MSIE and Ch
-admin|hotkey123|tok= -> 429 | sc= | <html>
-<head><title>429 Too Many Requests</title></head>
-<body>
-<center><h1>429 Too Many Requests</h1></center>
-<hr><center>nginx</center>
-</body>
-</html>
-<!-- a padding to disable MSIE and Chrome friendly error page -->
-<!-- a padding to disable MSIE and Chrome friendly error page -->
-<!-- a padding to disable MSIE and Chrome friendly error page -->
-<!-- a padding to disable MSIE and Ch
-admin|admin@123|tok= -> 429 | sc= | {"error":"??????????????"}
-
-root|123456|tok= -> 429 | sc= | <html>
-<head><title>429 Too Many Requests</title></head>
-<body>
-<center><h1>429 Too Many Requests</h1></center>
-<hr><center>nginx</center>
-</body>
-</html>
-<!-- a padding to disable MSIE and Chrome friendly error page -->
-<!-- a padding to disable MSIE and Chrome friendly error page -->
-<!-- a padding to disable MSIE and Chrome friendly error page -->
-<!-- a padding to disable MSIE and Ch
-root|admin123|tok= -> 429 | sc= | <html>
-<head><title>429 Too Many Requests</title></head>
-<body>
-<center><h1>429 Too Many Requests</h1></center>
-<hr><center>nginx</center>
-</body>
-</html>
-<!-- a padding to disable MSIE and Chrome friendly error page -->
-<!-- a padding to disable MSIE and Chrome friendly error page -->
-<!-- a padding to disable MSIE and Chrome friendly error page -->
-<!-- a padding to disable MSIE and Ch
-manager|manager123|tok= -> 429 | sc= | <html>
-<head><title>429 Too Many Requests</title></head>
-<body>
-<center><h1>429 Too Many Requests</h1></center>
-<hr><center>nginx</center>
-</body>
-</html>
-<!-- a padding to disable MSIE and Chrome friendly error page -->
-<!-- a padding to disable MSIE and Chrome friendly error page -->
-<!-- a padding to disable MSIE and Chrome friendly error page -->
-<!-- a padding to disable MSIE and Ch
-principal|principal123|tok= -> 429 | sc= | <html>
-<head><title>429 Too Many Requests</title></head>
-<body>
-<center><h1>429 Too Many Requests</h1></center>
-<hr><center>nginx</center>
-</body>
-</html>
-<!-- a padding to disable MSIE and Chrome friendly error page -->
-<!-- a padding to disable MSIE and Chrome friendly error page -->
-<!-- a padding to disable MSIE and Chrome friendly error page -->
-<!-- a padding to disable MSIE and Ch
-supplier|supplier123|tok= -> 429 | sc= | {"error":"??????????????"}
-
-administrator|admin123|tok= -> 429 | sc= | <html>
-<head><title>429 Too Many Requests</title></head>
-<body>
-<center><h1>429 Too Many Requests</h1></center>
-<hr><center>nginx</center>
-</body>
-</html>
-<!-- a padding to disable MSIE and Chrome friendly error page -->
-<!-- a padding to disable MSIE and Chrome friendly error page -->
-<!-- a padding to disable MSIE and Chrome friendly error page -->
-<!-- a padding to disable MSIE and Ch
-supplier|supplier|tok= -> 429 | sc= | <html>
-<head><title>429 Too Many Requests</title></head>
-<body>
-<center><h1>429 Too Many Requests</h1></center>
-<hr><center>nginx</center>
-</body>
-</html>
-<!-- a padding to disable MSIE and Chrome friendly error page -->
-<!-- a padding to disable MSIE and Chrome friendly error page -->
-<!-- a padding to disable MSIE and Chrome friendly error page -->
-<!-- a padding to disable MSIE and Ch
 OK_CREDS []
-== ts 2027-01-01T17:57:37Z done
+== ts 2027-01-01T18:00:57Z done
