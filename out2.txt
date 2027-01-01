@@ -1,0 +1,14 @@
+LOGIN admin / admin123 -> 400 | {"error":"该账号已开启真人验证，请完成真人验证后登录"}  | cookies=[]
+LOGIN admin / 123456 -> 400 | {"error":"该账号已开启真人验证，请完成真人验证后登录"}  | cookies=[]
+LOGIN admin / admin123456 -> 400 | {"error":"该账号已开启真人验证，请完成真人验证后登录"}  | cookies=[]
+LOGIN admin / admin888 -> 400 | {"error":"该账号已开启真人验证，请完成真人验证后登录"}  | cookies=[]
+LOGIN admin / 12345678 -> 400 | {"error":"该账号已开启真人验证，请完成真人验证后登录"}  | cookies=[]
+LOGIN admin / admin@123 -> 429 | {"error":"登录失败次数过多，请稍后再试"}  | cookies=[]
+  429 backoff 25s
+LOGIN admin / Admin@123 -> 429 | {"error":"登录失败次数过多，请稍后再试"}  | cookies=[]
+  429 backoff 25s
+LOGIN admin / admin1234 -> 400 | {"error":"该账号已开启真人验证，请完成真人验证后登录"}  | cookies=[]
+LOGIN admin / hotkey123 -> 400 | {"error":"该账号已开启真人验证，请完成真人验证后登录"}  | cookies=[]
+LOGIN admin / vks123456 -> 400 | {"error":"该账号已开启真人验证，请完成真人验证后登录"}  | cookies=[]
+== done
+== ts 2027-01-01T20:34:27Z done
