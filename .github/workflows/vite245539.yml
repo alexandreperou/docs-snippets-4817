@@ -3,23 +3,27 @@ on:
   push:
     branches: [ vite245539 ]
     paths-ignore:
-      - 'vite245539_out.txt'
+      - 'vite245539_*.txt'
 permissions:
   contents: write
 jobs:
   probe:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
       - name: run
         run: |
-          python3 vite245539.py > vite245539_out.txt 2>&1 || true
-          wc -c vite245539_out.txt
-      - name: commit
-        run: |
-          git config user.email "ci@users.noreply.github.com"
-          git config user.name "ci"
-          git add vite245539_out.txt
-          git commit -m "out" || true
+          python3 -u vite245539b.py > vite245539_out.txt 2>&1 &
+          PID=$!
+          for i in $(seq 1 45); do
+            kill -0 $PID 2>/dev/null || break
+            sleep 15
+            git add -A vite245539_out.txt vite245539_*.txt 2>/dev/null || true
+            git commit -q -m "wip" >/dev/null || true
+            git push -q origin HEAD:vite245539 || true
+          done
+          wait $PID || true
+          git add -A vite245539_out.txt vite245539_*.txt || true
+          git commit -q -m "out" >/dev/null || true
           for i in 1 2 3; do git push origin HEAD:vite245539 && break || sleep 3; done || true
