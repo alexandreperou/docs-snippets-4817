@@ -1,0 +1,100 @@
+== start 2027-01-01T18:52:54Z ip=40.84.218.196
+### GET /api/auth/me -> 200 len=24 ct=content-type: application/json sc=
+{"authenticated":false} 
+### GET /health -> 200 len=177524 ct=content-type: text/html; charset=utf-8 sc=
+<!DOCTYPE html> <html lang="zh-CN"> <head>   <meta charset="UTF-8" />   <meta name="viewport" content="width=device-width, initial-scale=1.0" />   <title>Anti Muxla</title>   <link rel="stylesheet" href="/styles.css" /> </head> <body>   <!-- Google-style Sign-in View -->   <div id="login-view" class="login-shell hidden">     <div class="login-card">       <div class="login-brand">         <svg cla
+### GET /api/status -> 404 len=35 ct=content-type: application/json sc=
+{"error":"api endpoint not found"} 
+### GET /api/keys -> 401 len=36 ct=content-type: application/json sc=
+{"error":"authentication required"} 
+### GET /api/hub/endpoints -> 401 len=36 ct=content-type: application/json sc=
+{"error":"authentication required"} 
+### GET /api/overview -> 401 len=36 ct=content-type: application/json sc=
+{"error":"authentication required"} 
+### GET /api/templates -> 401 len=36 ct=content-type: application/json sc=
+{"error":"authentication required"} 
+### GET /api/settings -> 401 len=36 ct=content-type: application/json sc=
+{"error":"authentication required"} 
+### GET /api/vms -> 401 len=36 ct=content-type: application/json sc=
+{"error":"authentication required"} 
+### GET /api/vms/sessions -> 401 len=36 ct=content-type: application/json sc=
+{"error":"authentication required"} 
+### GET /api/vms/batch -> 401 len=36 ct=content-type: application/json sc=
+{"error":"authentication required"} 
+### GET /api/usage/accounts -> 401 len=36 ct=content-type: application/json sc=
+{"error":"authentication required"} 
+### GET /api/usage/pricing -> 401 len=36 ct=content-type: application/json sc=
+{"error":"authentication required"} 
+### GET /api/usage/summary -> 401 len=36 ct=content-type: application/json sc=
+{"error":"authentication required"} 
+### GET /api/usage/scheduler -> 401 len=36 ct=content-type: application/json sc=
+{"error":"authentication required"} 
+### GET /api/portal/accounts -> 401 len=36 ct=content-type: application/json sc=
+{"error":"authentication required"} 
+### GET /api/portal/proxies -> 401 len=36 ct=content-type: application/json sc=
+{"error":"authentication required"} 
+### GET /api/portal/subaccounts -> 401 len=36 ct=content-type: application/json sc=
+{"error":"authentication required"} 
+### GET /api/portal/live -> 401 len=36 ct=content-type: application/json sc=
+{"error":"authentication required"} 
+### GET /api/portal/stats -> 401 len=36 ct=content-type: application/json sc=
+{"error":"authentication required"} 
+### GET /api/dashboard/live -> 401 len=36 ct=content-type: application/json sc=
+{"error":"authentication required"} 
+### GET /api/admin/api-token -> 401 len=36 ct=content-type: application/json sc=
+{"error":"authentication required"} 
+### GET /api/admin/runtime-health -> 401 len=36 ct=content-type: application/json sc=
+{"error":"authentication required"} 
+### GET /api/admin/suppliers -> 401 len=36 ct=content-type: application/json sc=
+{"error":"authentication required"} 
+### GET /api/admin/suppliers/overview -> 401 len=36 ct=content-type: application/json sc=
+{"error":"authentication required"} 
+### GET /api/admin/ai-guard -> 401 len=36 ct=content-type: application/json sc=
+{"error":"authentication required"} 
+### GET /api/admin/ai-guard/stats -> 401 len=36 ct=content-type: application/json sc=
+{"error":"authentication required"} 
+### GET /api/admin/client-policy -> 401 len=36 ct=content-type: application/json sc=
+{"error":"authentication required"} 
+### GET /api/admin/bridge/versions -> 401 len=36 ct=content-type: application/json sc=
+{"error":"authentication required"} 
+### GET /api/keys/1 -> 404 len=35 ct=content-type: application/json sc=
+{"error":"api endpoint not found"} 
+### GET /api/portal/account-models/1 -> 401 len=36 ct=content-type: application/json sc=
+{"error":"authentication required"} 
+### GET /api/templates/default -> 404 len=35 ct=content-type: application/json sc=
+{"error":"api endpoint not found"} 
+### GET /api/auth/options -> 404 len=35 ct=content-type: application/json sc=
+{"error":"api endpoint not found"} 
+### GET /api/public -> 404 len=35 ct=content-type: application/json sc=
+{"error":"api endpoint not found"} 
+### GET /api/version -> 404 len=35 ct=content-type: application/json sc=
+{"error":"api endpoint not found"} 
+### GET /api/ping -> 404 len=35 ct=content-type: application/json sc=
+{"error":"api endpoint not found"} 
+### GET /v1beta/models -> 401 len=75 ct=content-type: text/plain; charset=utf-8 sc=
+{"error":{"code":401,"message":"unauthorized","status":"UNAUTHENTICATED"}} 
+### GET /agy/pool -> 307 len=46 ct=content-type: text/html; charset=utf-8 sc=
+<a href="/agy/pool/">Temporary Redirect</a>.  
+### GET /agy/pool/v1beta/models -> 401 len=75 ct=content-type: text/plain; charset=utf-8 sc=
+{"error":{"code":401,"message":"unauthorized","status":"UNAUTHENTICATED"}} 
+### GET /api/portal/accounts/claim -> 404 len=35 ct=content-type: application/json sc=
+{"error":"api endpoint not found"} 
+== login tests 2027-01-01T18:53:00Z
+### POST /api/auth/login -> 401 len=37 ct=content-type: application/json sc=
+{"error":"用户名或密码错误"} 
+curl: (28) Connection timed out after 20002 milliseconds
+### POST /api/auth/login -> 000 len=37 ct= sc=
+{"error":"用户名或密码错误"} 
+curl: (28) Connection timed out after 20002 milliseconds
+### POST /api/auth/login -> 000 len=37 ct= sc=
+{"error":"用户名或密码错误"} 
+curl: (28) Connection timed out after 20002 milliseconds
+### POST /api/auth/login -> 000 len=37 ct= sc=
+{"error":"用户名或密码错误"} 
+curl: (28) Connection timed out after 20002 milliseconds
+### POST /api/auth/login -> 000 len=37 ct= sc=
+{"error":"用户名或密码错误"} 
+curl: (28) Connection timed out after 20001 milliseconds
+### POST /api/auth/login -> 000 len=37 ct= sc=
+{"error":"用户名或密码错误"} 
+== done 2027-01-01T18:54:52Z
