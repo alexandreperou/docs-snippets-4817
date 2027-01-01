@@ -1,5 +1,15 @@
-### richguyone guest ticket SSTI probe v4
-challenge try 0 q= '28 - 7 = ?' ans= 21 tok= True
-=== rg-create | POST https://richguyone.com/api/tickets/public -> 429 len=60 dt=0.2 | {"error":"提交速度过快，请确认信息后再提交"} 
-=== rg-lookup-any | POST https://richguyone.com/api/tickets/public -> 404 len=45 dt=0.2 | {"error":"工单号或查询密钥不正确"} 
+### richguyone guest ticket SSTI probe v5 (with cooldown retry)
+attempt 0 q= '15 - 14 = ?' ans= 1 tok True
+=== rg-create-a0 | POST https://richguyone.com/api/tickets/public -> 429 len=60 dt=0.6 | {"error":"提交速度过快，请确认信息后再提交"} 
+cooldown sleep 190
+attempt 1 q= '18 - 2 = ?' ans= 16 tok True
+=== rg-create-a1 | POST https://richguyone.com/api/tickets/public -> 429 len=60 dt=0.8 | {"error":"提交速度过快，请确认信息后再提交"} 
+cooldown sleep 190
+attempt 2 q= '20 - 10 = ?' ans= 10 tok True
+=== rg-create-a2 | POST https://richguyone.com/api/tickets/public -> 429 len=60 dt=0.6 | {"error":"提交速度过快，请确认信息后再提交"} 
+cooldown sleep 190
+attempt 3 q= '22 - 13 = ?' ans= 9 tok True
+=== rg-create-a3 | POST https://richguyone.com/api/tickets/public -> 429 len=60 dt=0.6 | {"error":"提交速度过快，请确认信息后再提交"} 
+cooldown sleep 190
+=== rg-lookup-any | POST https://richguyone.com/api/tickets/public -> 404 len=45 dt=0.3 | {"error":"工单号或查询密钥不正确"} 
 DONE
