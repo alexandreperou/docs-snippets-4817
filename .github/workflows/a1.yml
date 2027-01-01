@@ -1,0 +1,14 @@
+name: a1
+on:
+  push:
+    paths-ignore:
+      - 'out_a1.txt'
+permissions:
+  contents: write
+jobs:
+  a1:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: bash a1.sh
