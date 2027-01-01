@@ -1,0 +1,9 @@
+=== headless
+headless NO TOKEN after 30s
+CHAL ["https://g.hotkey.top/api/turnstile-config", "https://g.hotkey.top/api/turnstile-config", "https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit", "https://challenges.cloudflare.com/turnstile/v0/g/17ee31ac63b7/api.js", "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rch/ewfv6/0x4AAAAAAHK_YMJD5It-MwD_/light/fbE/new/normal?lang=en"]
+=== headful xvfb
+headful NO TOKEN after 30s
+rect {"x":482.5,"y":1032.140625,"w":314,"h":70}
+clicked
+CHAL ["https://g.hotkey.top/api/turnstile-config", "https://g.hotkey.top/api/turnstile-config", "https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit", "https://challenges.cloudflare.com/turnstile/v0/g/17ee31ac63b7/api.js", "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rch/i0zmc/0x4AAAAAAHK_YMJD5It-MwD_/light/fbE/new/normal?lang=en", "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rchCgaBytMXhMq2a1Rqh5I4hHChwqHPLcHiQjdnaRv57RT8l09Wlp3f1CKF-ASpFpKI_FveO4e_SsTE"]
+== dbg 2027-01-01T18:20:15Z done
