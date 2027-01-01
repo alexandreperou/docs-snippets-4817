@@ -10,3 +10,4 @@ G540 START phase=6 2027-01-01 22:42:40
     BODY: {"error":"访问令牌无效"} 
 [P6] OPTIONS /api/auth/google/url -> 401 (0.1s) len=39 loc= allow= sc=
     BODY: {"error":"请先登录","login_required":true} 
+[P6] GET /api/auth/google/url -> 401 (0.2s) len=39 loc= allow= sc=
