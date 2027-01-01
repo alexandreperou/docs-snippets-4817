@@ -6,3 +6,7 @@ LOGIN 'root'/'admin' -> 400 {"detail":"账号或密码错误"} (shard=0 elapsed=
 LOGIN 'manager'/'manager' -> 400 {"detail":"账号或密码错误"} (shard=0 elapsed=12)
 LOGIN 'supplier'/'supplier' -> 400 {"detail":"账号或密码错误"} (shard=0 elapsed=15)
 LOGIN 'operator'/'operator123' -> 400 {"detail":"账号或密码错误"} (shard=0 elapsed=19)
+LOGIN 'test'/'test' -> -1 URLError(TimeoutError('timed out')) (shard=0 elapsed=33)
+LOGIN 'ops'/'ops123' -> -1 URLError(TimeoutError('timed out')) (shard=0 elapsed=46)
+DONE SHARD=0 elapsed=50
+== ts 2027-01-01T18:36:44Z done
