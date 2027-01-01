@@ -6,3 +6,5 @@
 === /./.env                code=0 ct= len=None sha= dt=8.07 <urlopen error timed out>
 === //.env                 code=0 ct= len=None sha= dt=8.07 <urlopen error timed out>
 === /.ENV                  code=0 ct= len=None sha= dt=8.07 <urlopen error timed out>
+=== /.env;                 code=0 ct= len=None sha= dt=8.07 <urlopen error timed out>
+=== /.env..;/              code=0 ct= len=None sha= dt=8.07 <urlopen error timed out>
