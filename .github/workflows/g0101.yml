@@ -1,0 +1,24 @@
+name: g0101
+on:
+  push:
+    branches: [g0101]
+    paths-ignore:
+      - 'out_g0101*'
+      - 'resp_g0101*'
+      - '.done*'
+permissions:
+  contents: write
+jobs:
+  g:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - name: deps
+        run: |
+          google-chrome --version || true
+          python3 -m pip install --quiet playwright patchright
+      - name: run
+        run: bash g_run.sh

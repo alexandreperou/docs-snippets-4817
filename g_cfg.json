@@ -1,0 +1,3 @@
+{"variants": ["pw", "patch", "proxy"],
+ "candidates": [["admin","admin123"],["admin","admin"],["admin","123456"],["admin","admin123456"],["admin","password"],["admin","admin888"],["admin","hotkey123"],["admin","hotkey"]],
+ "proxies": ["http://eu3061110:FYCsjpdO7G@77.83.1.1:7952", "http://eu3061110:FYCsjpdO7G@77.83.1.2:7952"]}
