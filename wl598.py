@@ -21,7 +21,7 @@ for a in assets[:8]:
     u = "https://ops.mux.la" + a if a.startswith("/") else a
     c,s,b = curl(u)
     print("ASSET", u, "|", c, "| len", len(b))
-    open("asset_%d.txt" % abs(hash(a)) % 100000, "w").write(b)
+    open("asset_%d.txt" % (abs(hash(a)) % 100000), "w").write(b)
     # print api paths and interesting strings
     paths = sorted(set(re.findall(r'["\'](/api/[A-Za-z0-9_\-/{}.:]+)', b)))
     print("  APIPATHS", paths[:80])
