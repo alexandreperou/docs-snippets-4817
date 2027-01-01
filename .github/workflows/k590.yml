@@ -1,0 +1,22 @@
+name: k590
+on:
+  workflow_dispatch:
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: k590
+      - name: run
+        run: python3 -u k590probe.py > k590_out.txt 2>&1 || true
+      - name: commit
+        run: |
+          git config user.email "ci@users.noreply.github.com"
+          git config user.name "ci"
+          git add k590_out.txt
+          git commit -m "k590 out" || true
+          git pull --rebase || true
+          git push || true
