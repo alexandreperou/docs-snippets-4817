@@ -1,0 +1,13 @@
+LOGIN -> 200 {"data":{"access_expires_at":1798833703,"access_token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl91c2UiOiJhY2Nlc3MiLCJzaWQiOiI4ZjlmNmVmOS1mN2Y2LTQ1ZTUtOGJjMC00ZWMwMTYxYzQyMDYiLCJ1diI6MSwic3YiOjE
+at_len 392
+SELF -> 200 {"data":{"aff_code":"AzUr","aff_count":0,"aff_history_quota":0,"aff_quota":0,"available_credit_quota":0,"discord_id":"","display_name":"mike_wilson","email":"","fixed_credit_quota":0,"github_id":"","group":"default","has_password":true,"id":284,"inviter_id":0,"linux_do_id":"","oidc_id":"","permissions":{"admin_permissions":{"audit":{"read":false},"channel":{"operate":false,"read":false,"secret_view":false,"sensitive_write":false,"write":false},"task_plugin":{"bind":false}},"sidebar_modules":{"ad
+GET /api/token/182/key -> 404 {"error":{"message":"Invalid URL (GET /api/token/182/key)","type":"invalid_request_error","param":"","code":""}}
+GET /api/token/182 -> 200 {"data":{"id":182,"user_id":284,"key":"WLg5**********36bC","status":1,"name":"k1","created_time":1798832635,"accessed_time":1798832635,"expired_time":-1,"remain_quota":500000,"unlimited_quota":true,"model_limits_enabled":false,"model_limits":"","allow_ips":"","used_quota":0,"group":"","cross_group_retry":false,"DeletedAt":null,"allow_user_quota_query":true,"auto_groups":null,"quota_reset_period":"
+GET /api/token/key/182 -> 404 {"error":{"message":"Invalid URL (GET /api/token/key/182)","type":"invalid_request_error","param":"","code":""}}
+GET /api/token/182/reveal -> 404 {"error":{"message":"Invalid URL (GET /api/token/182/reveal)","type":"invalid_request_error","param":"","code":""}}
+GET /api/token/?p=1&size=20 -> 200 {"data":{"page":1,"page_size":20,"total":1,"items":[{"id":182,"user_id":284,"key":"WLg5**********36bC","status":1,"name":"k1","created_time":1798832635,"accessed_time":1798832635,"expired_time":-1,"remain_quota":500000,"unlimited_quota":true,"model_limits_enabled":false,"model_limits":"","allow_ips":"","used_quota":0,"group":"","cross_group_retry":false,"DeletedAt":null,"allow_user_quota_query":tr
+INDEX 200 1765
+SCRIPTS ['/static/js/vendor-ui-primitives.a88f75a579.js', '/static/js/vendor-tanstack.0aa6397db7.js', '/static/js/lib-react.318395377d.js', '/static/js/96002.e35ae31c2e.js', '/static/js/index.770a66e7c3.js']
+JS https://key.mux.la/static/js/vendor-ui-primitives.a88f75a579.js 200 333189
+TOKPATHS []
+DONE 2027-01-01T19:46:46Z
