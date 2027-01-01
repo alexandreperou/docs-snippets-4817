@@ -34,3 +34,4 @@ ANON settings-proxies-export /api/settings/proxies/export -> -1 URLError(Timeout
 ANON announcements-latest /api/announcements/latest -> -1 URLError(TimeoutError('timed out'))
 ANON settings-notifications /api/settings/notifications -> -1 URLError(TimeoutError('timed out'))
 ANON settings-usage-sync-config /api/settings/usage-sync-config -> -1 URLError(TimeoutError('timed out'))
+ANON settings-usage-sync-alert /api/settings/usage-sync-alert -> -1 URLError(TimeoutError('timed out'))
