@@ -1,0 +1,4 @@
+DNS ['205.209.110.82']
+=== /                                             code=200 ct=text/html; charset=utf-8 len=422 sha=0fa907f4e7f2 dt=0.14 
+=== /.env                                         code=403 ct=text/html len=548 sha=25fb23868ebf dt=0.18 
+=== /.env.local                                   code=0 ct= len=None sha= dt=8.09 <urlopen error timed out>
