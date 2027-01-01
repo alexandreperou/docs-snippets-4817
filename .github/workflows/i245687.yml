@@ -9,11 +9,16 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: run
-        run: python3 i245687.py > i245687_out.txt 2>&1 || true
+        run: timeout 420 python3 i245687.py > i245687_out.txt 2>&1 || true
       - name: commit
         run: |
           git config user.email "ci@users.noreply.github.com"
           git config user.name "ci"
-          git add i245687_out.txt
-          git commit -m "i245687 out" || true
-          for i in 1 2 3; do git push && break; sleep 5; done || true
+          for i in 1 2 3 4 5 6 7 8; do
+            git fetch origin main
+            git reset --mixed origin/main
+            git add i245687_out.txt
+            git commit -m "i245687 out" || true
+            if git push origin HEAD:main; then echo PUSHED; break; fi
+            sleep 6
+          done
