@@ -1,0 +1,37 @@
+=== wordlist sweep 2027-01-01T21:13:52Z
+words 964
+sweep done, non404=0 of 964
+=== login timing oracle
+LOGIN admin xff=125.158.253.12 -> 401 0.47s len=21 | {"detail":"用户名或密码错误"}
+LOGIN administrator xff=154.253.237.136 -> 401 0.09s len=21 | {"detail":"用户名或密码错误"}
+LOGIN root xff=64.189.64.178 -> 401 0.10s len=21 | {"detail":"用户名或密码错误"}
+LOGIN staff xff=42.18.150.252 -> 401 0.10s len=21 | {"detail":"用户名或密码错误"}
+LOGIN manager xff=186.214.215.216 -> 401 0.10s len=21 | {"detail":"用户名或密码错误"}
+LOGIN principal xff=193.191.65.88 -> 401 0.11s len=21 | {"detail":"用户名或密码错误"}
+LOGIN ops xff=52.242.134.223 -> 401 0.10s len=21 | {"detail":"用户名或密码错误"}
+LOGIN operator xff=29.190.81.206 -> 401 0.11s len=21 | {"detail":"用户名或密码错误"}
+LOGIN supplier xff=86.51.27.49 -> 401 0.10s len=21 | {"detail":"用户名或密码错误"}
+LOGIN superadmin xff=99.21.206.28 -> 401 0.10s len=21 | {"detail":"用户名或密码错误"}
+LOGIN hotkey xff=171.185.170.170 -> 401 0.10s len=21 | {"detail":"用户名或密码错误"}
+LOGIN 1keys xff=107.138.253.131 -> 401 0.10s len=21 | {"detail":"用户名或密码错误"}
+LOGIN boss xff=144.4.38.135 -> 401 0.10s len=21 | {"detail":"用户名或密码错误"}
+LOGIN owner xff=103.173.194.148 -> 401 0.10s len=21 | {"detail":"用户名或密码错误"}
+LOGIN admin1 xff=54.111.31.219 -> 401 0.10s len=21 | {"detail":"用户名或密码错误"}
+LOGIN admin2 xff=58.139.98.100 -> 401 0.10s len=21 | {"detail":"用户名或密码错误"}
+LOGIN super xff=170.105.14.29 -> 401 0.09s len=21 | {"detail":"用户名或密码错误"}
+LOGIN master xff=106.247.210.121 -> 401 0.09s len=21 | {"detail":"用户名或密码错误"}
+LOGIN sysadmin xff=122.27.1.91 -> 401 0.10s len=21 | {"detail":"用户名或密码错误"}
+LOGIN service xff=162.19.70.182 -> 401 0.11s len=21 | {"detail":"用户名或密码错误"}
+LOGIN support xff=147.229.158.3 -> 401 0.10s len=21 | {"detail":"用户名或密码错误"}
+LOGIN test xff=59.27.138.139 -> 401 0.10s len=21 | {"detail":"用户名或密码错误"}
+LOGIN demo xff=80.111.226.202 -> 401 0.09s len=21 | {"detail":"用户名或密码错误"}
+LOGIN guest xff=131.227.64.23 -> 401 0.11s len=21 | {"detail":"用户名或密码错误"}
+LOGIN auditor xff=88.253.69.238 -> 401 0.10s len=21 | {"detail":"用户名或密码错误"}
+LOGIN finance xff=182.77.211.149 -> 401 0.10s len=21 | {"detail":"用户名或密码错误"}
+LOGIN dev xff=172.251.38.117 -> 401 0.09s len=21 | {"detail":"用户名或密码错误"}
+LOGIN api xff=118.244.105.85 -> 401 0.10s len=21 | {"detail":"用户名或密码错误"}
+LOGIN user xff=170.148.10.127 -> 401 0.10s len=21 | {"detail":"用户名或密码错误"}
+LOGIN user1 xff=36.195.147.16 -> 401 0.10s len=21 | {"detail":"用户名或密码错误"}
+LOGIN hk xff=74.219.174.173 -> 401 0.09s len=21 | {"detail":"用户名或密码错误"}
+LOGIN hkadmin xff=170.152.47.84 -> 401 0.10s len=21 | {"detail":"用户名或密码错误"}
+DONE 2027-01-01T21:17:56Z
