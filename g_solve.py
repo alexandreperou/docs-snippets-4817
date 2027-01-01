@@ -40,6 +40,15 @@ Object.defineProperty(navigator, 'languages', {get: () => ['zh-CN','zh','en-US',
 def log(*a):
     print(*a, flush=True)
 
+
+def git_push(note):
+    import subprocess
+    try:
+        subprocess.run('git add -A . ; git commit -q -m "g0101 '+note+'" ; git push origin HEAD:g0101', shell=True, timeout=90)
+        log('GITPUSH', note)
+    except Exception as e:
+        log('GITPUSHERR', note, repr(e)[:200])
+
 def load_cfg():
     try:
         return json.load(open('g_cfg.json'))
@@ -187,6 +196,7 @@ def run_variant(variant):
                 browser.close()
             except Exception:
                 pass
+        git_push('variant_'+variant+'_'+str(int(logged_in)))
         return solved_any, logged_in
 
 
