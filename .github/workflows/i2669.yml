@@ -1,6 +1,9 @@
 name: i2669
 on:
   workflow_dispatch:
+  push:
+    paths:
+      - 'i2669_trigger.txt'
 permissions:
   contents: write
 jobs:
