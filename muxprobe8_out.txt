@@ -1,0 +1,55 @@
+LOGIN 200 392
+/api/user/checkin POST 200 {"message":"Check-in feature is not enabled","message_key":"Check-in feature is not enabled","success":false}
+/api/user/checkin GET 200 {"message":"Check-in feature is not enabled","message_key":"Check-in feature is not enabled","success":false}
+/api/user/topup POST 200 {"message":"Payment, redemption, subscription, and invitation reward features are disabled. The administrator must confirm compliance terms before enabling them.","message_key":"Payment, redemption, subscription, and invitation reward features are disabled. The administrator must confirm compliance terms before enabling them.","success":false}
+/api/user/self/checkin POST 404 {"error":{"message":"Invalid URL (POST /api/user/self/checkin)","type":"invalid_request_error","param":"","code":""}}
+JS 4951586
+APIPATHS 103
+P /api/channel/priority/order
+P /api/channel/priority/reorder
+P /api/deployments/check-name
+P /api/option/payment_compliance
+P /api/option/user_rate_limit_usage
+P /api/user/
+P /api/user/2fa/backup_codes
+P /api/user/2fa/disable
+P /api/user/auth/refresh
+P /api/user/manage
+P /api/user/models
+P /api/user/search
+P /api/user/self
+P /api/user/self/groups
+P /api/v1/user
+P /api/v3/user
+P /api/v4/user
+KW checkin ("enabled");async function x(e){let a=[];if(e.enabled!==t.enabled&&a.push({key:"checkin_setting.enabled",value:String(e.enabled)}),e.minQuota!==t.minQuota&&a.push({key:"checkin_set
+KW checkin etting.enabled",value:String(e.enabled)}),e.minQuota!==t.minQuota&&a.push({key:"checkin_setting.min_quota",value:String(e.minQuota)}),e.maxQuota!==t.maxQuota&&a.push({key:"checkin_
+KW checkin ing.min_quota",value:String(e.minQuota)}),e.maxQuota!==t.maxQuota&&a.push({key:"checkin_setting.max_quota",value:String(e.maxQuota)}),0===a.length)return void l.oR.info(n("No chang
+KW checkin ed_at"]??0,confirmedBy:e["payment_setting.compliance_confirmed_by"]??0}})},{id:"checkin",titleKey:"Check-in Rewards",build:e=>(0,a.jsx)(v,{defaultValues:{enabled:e["checkin_setting
+KW checkin in",titleKey:"Check-in Rewards",build:e=>(0,a.jsx)(v,{defaultValues:{enabled:e["checkin_setting.enabled"],minQuota:e["checkin_setting.min_quota"],maxQuota:e["checkin_setting.max_qu
+KW checkin e=>(0,a.jsx)(v,{defaultValues:{enabled:e["checkin_setting.enabled"],minQuota:e["checkin_setting.min_quota"],maxQuota:e["checkin_setting.max_quota"]}})}],nf=(0,nh.h)({sections:ng,de
+KW check-in ;for(let e of a)await i.mutateAsync(e);c.reset(e)}return(0,a.jsx)(f.X,{title:n("Check-in Settings"),children:(0,a.jsx)(u.lV,{...c,children:(0,a.jsxs)(m.yt,{onSubmit:c.handleSubmit(
+KW check-in ave:c.handleSubmit(x),isSaving:i.isPending||v,isSaveDisabled:!d,saveLabel:"Save check-in settings"}),(0,a.jsx)(u.zB,{control:c.control,name:"enabled",render:e=>{let{field:t}=e;retu
+KW check-in s)(m.H,{children:[(0,a.jsxs)(m.z$,{children:[(0,a.jsx)(u.lR,{children:n("Enable check-in feature")}),(0,a.jsx)(u.Rr,{children:n("Allow users to check in daily for random quota rewa
+KW check-in field:t}=e;return(0,a.jsxs)(u.eI,{children:[(0,a.jsx)(u.lR,{children:n("Minimum check-in quota")}),(0,a.jsx)(u.MJ,{children:(0,a.jsx)(h.p,{type:"number",min:0,placeholder:n("1000")
+KW check-in n("1000"),...t})}),(0,a.jsx)(u.Rr,{children:n("Minimum quota amount awarded for check-in")}),(0,a.jsx)(u.C5,{})]})}}),(0,a.jsx)(u.zB,{control:c.control,name:"maxQuota",render:e=>{l
+KW check-in field:t}=e;return(0,a.jsxs)(u.eI,{children:[(0,a.jsx)(u.lR,{children:n("Maximum check-in quota")}),(0,a.jsx)(u.MJ,{children:(0,a.jsx)(h.p,{type:"number",min:0,placeholder:n("10000"
+KW topup wUser:d.ai().min(0),QuotaForInviter:d.ai().min(0),QuotaForInvitee:d.ai().min(0),TopUpLink:c.Yj(),quota_setting:c.Ik({enable_free_model_pre_consume:c.zM(),trust_quota_usd:c.vk(e=>""
+KW topup Change,disabled:s.isPending})})]})}})}),(0,a.jsx)(u.zB,{control:c.control,name:"TopUpLink",render:e=>{let{field:t}=e;return(0,a.jsxs)(u.eI,{children:[(0,a.jsx)(u.lR,{children:i("To
+KW topup ")}),(0,a.jsx)(u.MJ,{children:(0,a.jsx)(h.p,{placeholder:i("https://example.com/topup"),...t})}),(0,a.jsx)(u.Rr,{children:i("External link for users to purchase quota")}),(0,a.jsx)
+KW topup type:c.Yj().min(1,d("Payment type key is required")),icon:c.Yj().optional(),min_topup:c.Yj().optional()}),g=[{iconName:"SiAlipay",label:`${d("Alipay")} (Epay: alipay)`,name:d("Alip
+KW topup ==e),y=(0,s.mN)({resolver:(0,o.u)(m),defaultValues:{name:"",type:"",icon:"",min_topup:""}}),b=y.watch("icon");return(0,F.useEffect)(()=>{l?y.reset({name:l.name,type:l.type,icon:l.i
+KW topup Effect)(()=>{l?y.reset({name:l.name,type:l.type,icon:l.icon??eA[l.type]??"",min_topup:l.min_topup??""}):y.reset({name:"",type:"",icon:"",min_topup:""})},[l,y,t]),(0,a.jsx)(er.l,{op
+KW redemption X:100},c={UNEXPECTED:"An unexpected error occurred",LOAD_FAILED:"Failed to load redemption codes",SEARCH_FAILED:"Failed to search redemption codes",CREATE_FAILED:"Failed to create 
+KW redemption ",LOAD_FAILED:"Failed to load redemption codes",SEARCH_FAILED:"Failed to search redemption codes",CREATE_FAILED:"Failed to create redemption code",UPDATE_FAILED:"Failed to update r
+KW redemption ARCH_FAILED:"Failed to search redemption codes",CREATE_FAILED:"Failed to create redemption code",UPDATE_FAILED:"Failed to update redemption code",DELETE_FAILED:"Failed to delete re
+KW redemption REATE_FAILED:"Failed to create redemption code",UPDATE_FAILED:"Failed to update redemption code",DELETE_FAILED:"Failed to delete redemption code",DELETE_INVALID_FAILED:"Failed to d
+KW redemption PDATE_FAILED:"Failed to update redemption code",DELETE_FAILED:"Failed to delete redemption code",DELETE_INVALID_FAILED:"Failed to delete invalid redemption codes",STATUS_UPDATE_FAI
+KW redemption iled to delete redemption code",DELETE_INVALID_FAILED:"Failed to delete invalid redemption codes",STATUS_UPDATE_FAILED:"Failed to update redemption code status",NAME_LENGTH_INVALID
+KW redeem ),description:i("Manage catalog visibility and pricing.")},redemption:{title:i("Redeem codes"),description:i("Create and review invite or credit codes.")},user:{title:i("Users"),de
+KW redeem bled models","Recursion Strategy":"Recursion Strategy","Recursive":"Recursive","Redeem":"Redeem","Redeem codes":"Redeem codes","Redeemed":"Redeemed","Redeemed at":"Redeemed at","Re
+KW redeem ls","Recursion Strategy":"Recursion Strategy","Recursive":"Recursive","Redeem":"Redeem","Redeem codes":"Redeem codes","Redeemed":"Redeemed","Redeemed at":"Redeemed at","Redeemed By
+KW redeem rsion Strategy":"Recursion Strategy","Recursive":"Recursive","Redeem":"Redeem","Redeem codes":"Redeem codes","Redeemed":"Redeemed","Redeemed at":"Redeemed at","Redeemed By":"Redeem
+KW redeem :"Recursion Strategy","Recursive":"Recursive","Redeem":"Redeem","Redeem codes":"Redeem codes","Redeemed":"Redeemed","Redeemed at":"Redeemed at","Redeemed By":"Redeemed By","Redeeme
+KW redeem ategy","Recursive":"Recursive","Redeem":"Redeem","Redeem codes":"Redeem codes","Redeemed":"Redeemed","Redeemed at":"Redeemed at","Redeemed By":"Redeemed By","Redeemed:":"Redeemed:"
+DONE 2027-01-01T19:56:09Z
