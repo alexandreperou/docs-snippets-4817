@@ -1,0 +1,131 @@
+=== A. fingerprint ===
+--- GET / -> 200 len=4875 {'Content-Type': 'text/html; charset=utf-8', 'Set-Cookie': '_nginx_ui_secure_session_http=bb7ec8c7a7532119bccf2b5d42117746; Path=/; HttpOnly; SameSite=Lax'}
+<!DOCTYPE html> <html lang="en">  <head>   <meta charset="UTF-8" />   <link href="./favicon.ico" rel="icon">   <link href="./favicon-32x32.png" rel="icon" type="image/png" sizes="32x32">   <meta content="width=device-width,initial-scale=1.0,user-scalable=0" name="viewport">    <!-- PWA Manifest -->   <link rel="manifest" href="./manifest.json">    <!-- PWA Meta Tags -->   <meta name="theme-color" content="#ffffff">   <meta name="apple-mobile-web-app-capable" content="yes">   <meta name="apple-mobile-web-app-status-bar-style" content="default">   <meta name="apple-mobile-web-app-title" content=
+
+assets: ['./assets/AntdIcon-DbXdQuzd.js', './assets/CheckOutlined-BBDI5Ssv.js', './assets/DeleteOutlined-80AJSH66.js', './assets/DownloadOutlined-zmiJCZVz.js', './assets/FileOutlined-DBGfkVhM.js', './assets/FormItem-CebPy0Bd.js', './assets/InfoCircleFilled-uEgDDKi0.js', './assets/PurePanel-m85lxd8r.js', './assets/RightOutlined-BpLpGom0.js', './assets/SearchOutlined-NYsL4CMC.js', './assets/Sider-DAB-_qwE.js', './assets/TextArea-DIMlwcne.js', './assets/button-ZGuQSlVR.js', './assets/collapse-DNXyBCq_.js', './assets/context-PbyML3z6.js', './assets/context-S8Y5L1ye.js', './assets/dayjs.min-BcJkixEx.js', './assets/dist-1evT11C5.js', './assets/dist-B9NEi5Sl.js', './assets/dist-DZ7_gM6w.js', './assets/dns-B_h05Poi.js', './assets/dns-DoA_1yR3.js', './assets/empty-C2CBx0rq.js', './assets/gettext-CUUZXUcQ.js', './assets/index-BT9sDg96.css', './assets/index-DebHKBBA.js', './assets/input-3HajtOkb.js', './assets/mediaQueryUtil-aTDBKAjN.js', './assets/message-ZSH3ODOS.js', './assets/modal-ByWrCWZf.js', './assets/omit-DjId4F_o.js', './assets/preload-helper-uBIymjUX.js', './assets/rolldown-runtime-B0Z9INg1.js', './assets/row-BPeJTB8F.js', './assets/select-D1KUPhs-.js', './assets/skeleton--7p24Li1.js', './assets/space-BEIWBVzO.js', './assets/style-CvLCLWTB.js', './assets/styleChecker-Ccufte49.js', './assets/toArray-DEE5OEkk.js']
+js http://38.145.218.130:9000/./assets/AntdIcon-DbXdQuzd.js 200 20361
+js http://38.145.218.130:9000/./assets/CheckOutlined-BBDI5Ssv.js 200 729
+js http://38.145.218.130:9000/./assets/DeleteOutlined-80AJSH66.js 200 886
+js http://38.145.218.130:9000/./assets/DownloadOutlined-zmiJCZVz.js 200 852
+js http://38.145.218.130:9000/./assets/FileOutlined-DBGfkVhM.js 200 776
+js http://38.145.218.130:9000/./assets/FormItem-CebPy0Bd.js 200 46693
+js http://38.145.218.130:9000/./assets/InfoCircleFilled-uEgDDKi0.js 200 2125
+js http://38.145.218.130:9000/./assets/PurePanel-m85lxd8r.js 200 31723
+js http://38.145.218.130:9000/./assets/RightOutlined-BpLpGom0.js 200 727
+js http://38.145.218.130:9000/./assets/SearchOutlined-NYsL4CMC.js 200 1059
+js http://38.145.218.130:9000/./assets/Sider-DAB-_qwE.js 200 7946
+js http://38.145.218.130:9000/./assets/TextArea-DIMlwcne.js 200 41677
+js http://38.145.218.130:9000/./assets/button-ZGuQSlVR.js 200 99971
+js http://38.145.218.130:9000/./assets/collapse-DNXyBCq_.js 200 387
+js http://38.145.218.130:9000/./assets/context-PbyML3z6.js 200 2444
+js http://38.145.218.130:9000/./assets/context-S8Y5L1ye.js 200 30098
+js http://38.145.218.130:9000/./assets/dayjs.min-BcJkixEx.js 200 7185
+js http://38.145.218.130:9000/./assets/dist-1evT11C5.js 200 95078
+js http://38.145.218.130:9000/./assets/dist-B9NEi5Sl.js 200 39486
+js http://38.145.218.130:9000/./assets/dist-DZ7_gM6w.js 200 13195
+js http://38.145.218.130:9000/./assets/dns-B_h05Poi.js 200 633
+js http://38.145.218.130:9000/./assets/dns-DoA_1yR3.js 200 8339
+js http://38.145.218.130:9000/./assets/empty-C2CBx0rq.js 200 5484
+js http://38.145.218.130:9000/./assets/gettext-CUUZXUcQ.js 200 10685
+js http://38.145.218.130:9000/./assets/index-DebHKBBA.js 200 1765585
+js http://38.145.218.130:9000/./assets/input-3HajtOkb.js 200 25214
+js http://38.145.218.130:9000/./assets/mediaQueryUtil-aTDBKAjN.js 200 264
+js http://38.145.218.130:9000/./assets/message-ZSH3ODOS.js 200 3709
+js http://38.145.218.130:9000/./assets/modal-ByWrCWZf.js 200 3718
+js http://38.145.218.130:9000/./assets/omit-DjId4F_o.js 200 81
+js http://38.145.218.130:9000/./assets/preload-helper-uBIymjUX.js 200 1233
+js http://38.145.218.130:9000/./assets/rolldown-runtime-B0Z9INg1.js 200 901
+js http://38.145.218.130:9000/./assets/row-BPeJTB8F.js 200 4021
+js http://38.145.218.130:9000/./assets/select-D1KUPhs-.js 200 96485
+js http://38.145.218.130:9000/./assets/skeleton--7p24Li1.js 200 60983
+js http://38.145.218.130:9000/./assets/space-BEIWBVzO.js 200 6747
+js http://38.145.218.130:9000/./assets/style-CvLCLWTB.js 200 2019
+js http://38.145.218.130:9000/./assets/styleChecker-Ccufte49.js 200 459
+js http://38.145.218.130:9000/./assets/toArray-DEE5OEkk.js 200 248
+js http://38.145.218.130:9000/./assets/useApi-BPuI6ZR9-CL9sV08r.js 200 874
+js http://38.145.218.130:9000/./assets/useBreakpoint-_lBtUxhQ.js 200 1870
+js http://38.145.218.130:9000/./assets/useForm-Bm1f94CA.js 200 1692
+js http://38.145.218.130:9000/./assets/useModal-ubzO5OXk.js 200 52244
+js http://38.145.218.130:9000/./assets/useNotification-xfNz5gem.js 200 7021
+js http://38.145.218.130:9000/./assets/vnode-DmQ3qpWA.js 200 2588
+js http://38.145.218.130:9000/./assets/vue.runtime.esm-bundler-BDt_ggcF.js 200 125083
+ver-pat version["\']?\s*[:=]\s*["\']([ []
+ver-pat nginx-ui[/ @]*v?([0-9]+\.[0-9] []
+ver-pat v([0-9]+\.[0-9]+\.[0-9]+) []
+api strings in JS: 0 []
+=== B. endpoint matrix (anon GET) ===
+/api/install -> 200 len=29 :: {"lock":true,"timeout":false}
+/api/settings -> 403 len=34 :: {"message":"Authorization failed"}
+/api/overview -> 404 len=23 :: {"message":"not found"}
+/api/nginx/status -> 403 len=34 :: {"message":"Authorization failed"}
+/api/nginx/configuration -> 404 len=23 :: {"message":"not found"}
+/api/nginx/configuration/history -> 404 len=23 :: {"message":"not found"}
+/api/nginx/upstreams -> 404 len=23 :: {"message":"not found"}
+/api/nginx/resolves -> 404 len=23 :: {"message":"not found"}
+/api/nginx/init -> 404 len=23 :: {"message":"not found"}
+/api/nginx -> 404 len=23 :: {"message":"not found"}
+/api/sites -> 403 len=34 :: {"message":"Authorization failed"}
+/api/sites/enable -> 403 len=34 :: {"message":"Authorization failed"}
+/api/streams -> 403 len=34 :: {"message":"Authorization failed"}
+/api/certs -> 403 len=34 :: {"message":"Authorization failed"}
+/api/users -> 403 len=34 :: {"message":"Authorization failed"}
+/api/audit-logs -> 404 len=23 :: {"message":"not found"}
+/api/audit -> 404 len=23 :: {"message":"not found"}
+/api/analytic -> 403 len=34 :: {"message":"Authorization failed"}
+/api/analytic/nodes -> 403 len=34 :: {"message":"Authorization failed"}
+/api/debug -> 404 len=23 :: {"message":"not found"}
+/api/debug/requests -> 403 len=34 :: {"message":"Authorization failed"}
+/api/debug/request-trace -> 404 len=23 :: {"message":"not found"}
+/api/debug/trace -> 404 len=23 :: {"message":"not found"}
+/api/debug/requests/trace -> 404 len=23 :: {"message":"not found"}
+/api/node -> 403 len=34 :: {"message":"Authorization failed"}
+/api/nodes -> 403 len=34 :: {"message":"Authorization failed"}
+/api/api-tokens -> 404 len=23 :: {"message":"not found"}
+/api/tokens -> 404 len=23 :: {"message":"not found"}
+/api/auth -> 404 len=23 :: {"message":"not found"}
+/api/health -> 404 len=23 :: {"message":"not found"}
+/api/status -> 404 len=23 :: {"message":"not found"}
+/api/version -> 404 len=23 :: {"message":"not found"}
+/api/current -> 404 len=23 :: {"message":"not found"}
+/api/upstreams -> 403 len=34 :: {"message":"Authorization failed"}
+/api/login -> 404 len=23 :: {"message":"not found"}
+/api/user -> 403 len=34 :: {"message":"Authorization failed"}
+/api/user/info -> 404 len=23 :: {"message":"not found"}
+/api/ping -> 404 len=23 :: {"message":"not found"}
+/api/info -> 404 len=23 :: {"message":"not found"}
+/api/system -> 404 len=23 :: {"message":"not found"}
+/api/stat -> 404 len=23 :: {"message":"not found"}
+/api/stats -> 404 len=23 :: {"message":"not found"}
+/api/settings/server -> 404 len=23 :: {"message":"not found"}
+/api/version/check -> 404 len=23 :: {"message":"not found"}
+/api/sites/status -> 403 len=34 :: {"message":"Authorization failed"}
+/api/nginx/test -> 404 len=23 :: {"message":"not found"}
+=== C. POST probes (no-auth) ===
+POST /api/install -> 404 len=23 :: {"message":"not found"}
+POST /api/nginx/test -> 403 len=34 :: {"message":"Authorization failed"}
+POST /api/nginx/reload -> 403 len=34 :: {"message":"Authorization failed"}
+POST /api/login -> 400 len=65 :: {"scope":"middleware","code":40001,"message":"decryption failed"}
+=== D. default-cred logins ===
+login admin/admin -> 400 :: {"scope":"middleware","code":40001,"message":"decryption failed"}
+login admin/admin123 -> 400 :: {"scope":"middleware","code":40001,"message":"decryption failed"}
+login admin/123456 -> 400 :: {"scope":"middleware","code":40001,"message":"decryption failed"}
+login admin/nginx-ui -> 400 :: {"scope":"middleware","code":40001,"message":"decryption failed"}
+login admin/nginxui -> 400 :: {"scope":"middleware","code":40001,"message":"decryption failed"}
+login admin/password -> 400 :: {"scope":"middleware","code":40001,"message":"decryption failed"}
+login admin/admin888 -> 400 :: {"scope":"middleware","code":40001,"message":"decryption failed"}
+login admin/Admin@123 -> 400 :: {"scope":"middleware","code":40001,"message":"decryption failed"}
+login admin/changeme -> 400 :: {"scope":"middleware","code":40001,"message":"decryption failed"}
+login admin/nginx -> 400 :: {"scope":"middleware","code":40001,"message":"decryption failed"}
+login nginx-ui/nginx-ui -> 400 :: {"scope":"middleware","code":40001,"message":"decryption failed"}
+login nginxui/nginxui -> 400 :: {"scope":"middleware","code":40001,"message":"decryption failed"}
+login root/root -> 400 :: {"scope":"middleware","code":40001,"message":"decryption failed"}
+login root/toor -> 400 :: {"scope":"middleware","code":40001,"message":"decryption failed"}
+login admin/12345678 -> 400 :: {"scope":"middleware","code":40001,"message":"decryption failed"}
+login admin/admin@123 -> 400 :: {"scope":"middleware","code":40001,"message":"decryption failed"}
+login admin/admin123456 -> 400 :: {"scope":"middleware","code":40001,"message":"decryption failed"}
+login administrator/admin -> 400 :: {"scope":"middleware","code":40001,"message":"decryption failed"}
+login admin/NginxUI@123 -> 400 :: {"scope":"middleware","code":40001,"message":"decryption failed"}
+=== E. JWT forge attempts ===
+jwt_try: []
+no token; skip auth dump
+DONE 1798844963.9548602
