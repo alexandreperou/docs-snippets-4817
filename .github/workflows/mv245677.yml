@@ -8,6 +8,8 @@ jobs:
       contents: write
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - name: run
         run: python3 mv245677.py > mv245677_out.txt 2>&1 || true
       - name: commit
@@ -16,4 +18,8 @@ jobs:
           git config user.name "ci"
           git add mv245677_out.txt
           git commit -m "mv245677 out" || true
-          git push || true
+          for i in 1 2 3 4 5; do
+            git pull --rebase origin main || true
+            git push && break
+            sleep 4
+          done
