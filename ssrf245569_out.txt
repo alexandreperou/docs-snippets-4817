@@ -1,27 +1,31 @@
-JS_LEN 2319983
-TICKET_SUBMIT_CTX :: eState)(""),[eN,eI]=(0,i.useState)(null),[eT,e_]=(0,i.useState)([]),[eP,eR]=(0,i.useState)(""),[ez,eL]=(0,i.useState)([]),[eE,eM]=(0,i.useState)(!1),[eq,e$]=(0,i.useState)(""),eG=(0,i.useRef)(null),[eO,eD]=(0,i.useState)(null),[eU,eB]=(0,i.useState)(()=>(function(){try{let e=window.localStorage.getItem(R);if(!e)return[];let t=JSON.parse(e);if(!Array.isArray(t))return[];return t.filter(e=>!!(e&&"object"==typeof e&&"string"==typeof e.ticketNo&&"string"==typeof e.accessKey&&e.ticketNo.trim().length>0&&e.accessKey.trim().length>0)).slice(0,10)}catch{return[]}})()),eK=(0,i.useCallback)((e,t,n)=>{let a=e.trim(),s=t.trim();a&&s&&eB(e=>{let t=[{ticketNo:a,accessKey:s,title:(n||"").trim(),savedAt:Date.now()},...e.filter(e=>e.ticketNo!==a)].slice(0,10);return z(t),t})},[]),eF=(0,i.useCallback)(e=>{eB(t=>{let n=t.filter(t=>t.ticketNo!==e);return z(n),n})},[]),eH=(0,i.useCallback)(()=>{eB([]),z([])},[]),eW=(0,i.useCallback)(async()=>{q(!0);try{let e=await fetch("/api/tickets/public?action=challenge",{cache:"no-store"}),t=await e.json();if(!e.ok||!t.challenge)return void eu(l(t.error||"人机验证加载失败，请稍后重试"));m(t.challenge.question),x(t.challenge.token),E("")}catch{eu(l("人机验证加载失败，请稍后重试"))}finally{q(!1)}},[l]);(0,i.useEffect)(()=>{e&&(d(t),eu(""),eC(""),e$(""),"submit"===t&&eW())},[e,t,eW]),(0,i.useEffect)(()=>{!e||"submit"!==c||g||M||eW()},[e,c,g,M,eW]);let eV=async(e,t,n,a)=>{let s=Array.from(e);if(!s.length)return;let r=N.SC-t.length;if(r<=0)return void a(l("单次最多上传 {0} 张截图",[N.SC]));let i=[];for(let e of s.slice(0,r))try{let{blob:t}=await (0,T.AH)(e,1440);i.push({key:`${Date.now()}-${Math.random()}`,blob:t,previewUrl:URL.createObjectURL(t)})}catch(e){a(l(e.message))}i.length&&n(e=>[...e,...i].slice(0,N.SC))},eJ=(e,t)=>{t(t=>{let n=t.find(t=>t.key===e);return n&&URL.revokeObjectURL(n.previewUrl),t.filter(t=>t.key!==e)})},eQ=(e,t)=>{for(let t of e)URL.revokeObjectURL(t.previewUrl);t([])},eY=async(e,t,n,a)=>{let s=e.clipboardData?.items;if(!s)return;let r=[];for(let e of Array.from(s))if("file"===e.kind&&e.type.startsWith("image/")){let t=e.getAsFile();t&&r.push(t)}r.length&&(e.preventDefault(),await eV(r,t,n,a))},eX=async e=>{if(e.preventDefault(),!eo){eu(""),ec(!0);try{let e=new FormData;e.append("action","create"),e.append("website",es),e.append("challengeToken",g),e.append("challengeAnswer",_),e.append("verifyMethod","password_history"),e.append("category",H),e.append("priority",V),e.append("guestAccountRef",$.trim()),e.append("guestHistoricalPassword",O),e.append("guestAgentRef",U.trim()),e.append("guestContact",K.trim()),e.append("relatedTaskName",Q.trim()),e.append("relatedChannelRef",X.trim()),e.append("title",ee.trim()),e.append("body",en.trim());for(let t=0;t<ei.length;t++)e.append("files",ei[t].blob,`guest-${t+1}.png`);let t=await fetch("/api/tickets/public",{method:"POST",body:e}),n=await t.json();if(!t.ok||!n.ticket||!n.accessKey)throw eW(),Error(n.error||"工单提交失败");eQ(ei,el),et(""),ea(""),Z(""),D(""),em({ticketNo:n.ticket.ticketNo,accessKey:n.accessKey}),ex(n.telegramChannel??null),ev(n.ticket.ticketNo),ek(n.accessKey),eI(n.ticket),e_(n.messages??[]),x(""),eK(n.ticket.ticketNo,n.accessKey,n.ticket.title||"")}catch(e){eu(l(e.message))}finally{ec(!1)}}},eZ=async(e,t)=>{if(ew)return;let n=e.trim(),a=t.trim();if(n&&a){ev(n),ek(a),eC(""),e$(""),eS(!0);try{let e=await fetch("/api/tickets/public",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({action:"lookup",ticketNo:n,accessKey:a})}),t=await e.json();if(!e.ok||!t.tic
-CTX2 tickets/public/image :: ().tag,children:t?l("官方回复"):l("本人")})]}),(0,a.jsx)("time",{children:(0,C.Yq)(o,e.createdAt)})]}),e.body&&(0,a.jsx)("p",{className:P().msgBody,children:e.body}),e.imageIds.length>0&&(0,a.jsx)("div",{className:P().imgGrid,children:e.imageIds.map(e=>{let t=`/api/tickets/public/image?id=${encodeURIComponent(e)}&ticketNo=${encodeURIComponent(eN.ticketNo)}&key=${encodeURIComponent(ej.trim())}`;return(0,a.jsx)("button",{type:"button",className:P().imgThumbBtn,onClick:()=>eD(t),children:(0,a.jsx)("img",{src:t,alt:l("工单截图")
-CTX2 tickets/image :: "span",{children:[t("译文")," (",L(d.sourceLang)," → ",L(d.targetLocale),")"]})]}),(0,a.jsx)("p",{className:_().translationBoxBody,children:d.translatedText})]}),s.imageIds.length>0&&(0,a.jsx)("div",{className:_().imgGrid,children:s.imageIds.map(e=>{let n=`/api/tickets/image?id=${encodeURIComponent(e)}`;return(0,a.jsx)("button",{type:"button",className:_().imgThumbBtn,onClick:()=>tb(n),title:t("点击放大查看"),children:(0,a.jsx)("img",{src:n,alt:t("工单截图"),className:_().imgThumb,loading:"lazy"})},e)})})]},s.id)}),(0,a.jsx)("
-CTX2 challenge ::  अगले 6-अंकीय कोड की प्रतीक्षा करें।"],["请输入 6 位数字 2FA 验证码","Please enter a 6-digit 2FA code.","Vui l\xf2ng nhập m\xe3 2FA gồm 6 chữ số.","Veuillez saisir un code 2FA \xe0 6 chiffres.","कृपया 6-अंकीय 2FA कोड दर्ज करें।"],["2FA 登录验证已过期或尝试次数过多，请重新登录","2FA login challenge expired or too many attempts. Please sign in again.","Phi\xean x\xe1c minh 2FA đ\xe3 hết hạn hoặc thử qu\xe1 nhiều lần. Vui l\xf2ng đăng nhập lại.","La v\xe9rification 2FA a expir\xe9 ou trop de tentatives ont \xe9chou\xe9. Veuillez vous reconnecter.
-CTX2 challenge :: nhiều lần. Vui l\xf2ng đăng nhập lại.","La v\xe9rification 2FA a expir\xe9 ou trop de tentatives ont \xe9chou\xe9. Veuillez vous reconnecter.","2FA लॉगिन सत्यापन समाप्त हो गया या बहुत अधिक प्रयास हुए। कृपया फिर से लॉगिन करें।"],["2FA 登录验证已过期，请重新登录","2FA login challenge expired. Please sign in again.","Phi\xean x\xe1c minh 2FA đ\xe3 hết hạn. Vui l\xf2ng đăng nhập lại.","La v\xe9rification 2FA a expir\xe9. Veuillez vous reconnecter.","2FA लॉगिन सत्यापन समाप्त हो गया। कृपया फिर से लॉगिन करें।"],["2FA 登录验证已失效，请重新输入账号密码
-CTX2 challenge :: e d'un sous-agent ; en tant qu'agent principal, vous pouvez saisir un motif pour la rejeter directement.","यह अनुरोध आपके उप-एजेंट के अधीन है; शीर्ष एजेंट के रूप में आप कारण लिखकर इसे सीधे अस्वीकार कर सकते हैं।"],"人机验证加载失败，请稍后重试":["Failed to load verification challenge. Please try again.","Kh\xf4ng tải được x\xe1c minh. Vui l\xf2ng thử lại.","\xc9chec du chargement de la v\xe9rification. Veuillez r\xe9essayer.","सत्यापन चुनौती लोड करने में विफल। कृपया पुनः प्रयास करें।"],"单次最多上传 {0} 张截图":["Up to {0} screenshots per
-AV admin 401 0.78 Unauthorized
-AV root 401 0.78 Unauthorized
-AV test 401 0.73 Unauthorized
-AV support 401 0.74 Unauthorized
-AV kvtgemeni 401 0.77 Unauthorized
-AV_URL 401 0.73 Unauthorized
-CHAL 200 {"ok":true,"challenge":{"question":"21 + 18 = ?","token":"eyJpZCI6Ijc4YTNiYzg4LTBmYzUtNDg5Ni05ODU4LWEzYzBiYjFkOTIyNiIsImlhdCI6MTc5ODg0MTEwMjgxMywiZXhwIjoxNzk4ODQxNzAyODEzLCJhbnMiOiIzOSJ9.riFrcnCuXyt7IpG6MSn45h52_rbB3COdEG7Ml3MzgTo","expiresAt":1798841702813}}
-GH_ann 200 {"announcement":{"id":4,"title":"【重要通知】「访问令牌」功能已上线，请自动化脚本尽快切换（登录功能即将安全加固）","content":"各位供应商及合作伙伴：\n系统现已正式上线「访问令牌（vks_）」功能。近期我们将对网页登录功能进行安全加固升级，届时依赖模拟网页登录（账号密码 /
-GH_anns 401 {"error":"请先登录","login_required":true} 
-GH_ts 200 {"enabled":true,"site_key":"0x4AAAAAAHK_YMJD5It-MwD_","require_all_scopes":false,"action":"login"} 
-GH_sess 401 {"error":"请先登录","login_required":true} 
-GH_me 401 {"error":"请先登录","login_required":true} 
-GH_health 200 {"status":"ok"} 
-GH_status 401 {"error":"请先登录","login_required":true} 
-GH_dash 401 {"error":"请先登录","login_required":true} 
-K_health 404 404 page not found
-K_status 404 404 page not found
-K_ann 404 404 page not found
-K_pub 404 404 page not found
-DONE4
+RG_lp 404 0.79 <!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial
+RG_pv 404 0.74 <!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial
+RG_og 404 0.74 <!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial
+RG_ip 404 0.7 <!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial
+RG_px 404 0.72 <!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial
+RG_fe 404 0.71 <!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial
+RG_url 404 0.67 <!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial
+RG_meta 404 0.72 <!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial
+RG_tp 404 0.3 <!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial
+GH_av 401 0.23 {"error":"请先登录","login_required":true} 
+GH_pr 401 0.22 {"error":"请先登录","login_required":true} 
+GH_pc 401 0.25 {"error":"请先登录","login_required":true} 
+GH_pi 401 0.23 {"error":"请先登录","login_required":true} 
+GH_fe 401 0.22 {"error":"请先登录","login_required":true} 
+GH_pv 401 0.22 {"error":"请先登录","login_required":true} 
+GH_og 401 0.23 {"error":"请先登录","login_required":true} 
+GH_logo 401 0.22 {"error":"请先登录","login_required":true} 
+K_pv 404 0.3 404 page not found
+K_fe 404 0.19 404 page not found
+K_ip 404 0.19 404 page not found
+K_av 404 0.12 404 page not found
+K_lp 404 0.11 404 page not found
+K_img 404 0.2 404 page not found
+K_ping 404 0.11 404 page not found
+K_px 404 0.19 404 page not found
+NO_oa 404 0.29 548 <html> <head><title>404 Not Found</title></head> <body> <center><h1>404 Not Found</h1></center> <hr><center>nginx</center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly err
+NO_docs 404 0.31 548 <html> <head><title>404 Not Found</title></head> <body> <center><h1>404 Not Found</h1></center> <hr><center>nginx</center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly err
+NO_cfg 200 0.26 118 {"is_subsite":false,"site_name":"Vertex GCP Account Management Panel","site_slug":null,"announcement":"","found":true}
+CHAL 200 {"ok":true,"challenge":{"question":"20 + 3 = ?","token":"eyJpZCI6ImY5OWM1N2U5LWVlOGUtNDljZi05NDg4LTg1NDA1MWQ0NmUzZSIsImlhdCI6MTc5ODg0MTI2NzE2MSwiZXhwIjoxNzk4ODQxODY3MTYxLCJhbnMiOiIyMyJ9.nC6UkFBATZVlZY
+TICKET_ERR UnicodeDecodeError('utf-8', b'\x9c.\x94\x90P@M\x95ee\x81Z?O\x9c2+\x1d\x06\x05\xb0\x05E8\xc5x[\x98\xd4I\xe0s', 0, 1, 'invalid start byte')
+DONE5
