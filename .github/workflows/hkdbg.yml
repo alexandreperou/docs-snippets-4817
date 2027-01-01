@@ -1,0 +1,14 @@
+name: hkdbg
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  hkdbg:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: setup
+        run: python3 -m pip install --quiet selenium
+      - name: run
+        run: bash hkdbg.sh
