@@ -1,6 +1,19 @@
 DNS g.hotkey.top -> ['205.209.110.82']
-#### SECTION 1: fingerprint
-=== / -> code=200 ct=text/html; charset=utf-8 len=422 sha=0fa907f4e7f2 dt=0.22 
+#### SECTION A: core fingerprint (ordered, slow)
+=== / -> code=200 ct=text/html; charset=utf-8 len=422 sha=0fa907f4e7f2 dt=0.13 
+   H Server: nginx
+   H Date: Fri, 01 Jan 2027 22:11:42 GMT
+   H Content-Type: text/html; charset=utf-8
+   H Content-Length: 422
+   H Connection: close
+   H Accept-Ranges: bytes
+   H Cache-Control: no-cache
+   H Content-Security-Policy: default-src 'self'; script-src 'self' https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' https: data:; connect-src 'self' https://challenges.cloudflare.com; frame-src 'self' https://challenges.cloudflare.com; frame-ancestors 'none'; base-uri 'self'; form-action 'self'
+   H Last-Modified: Sat, 19 Dec 2026 15:08:30 GMT
+   H Referrer-Policy: strict-origin-when-cross-origin
+   H Strict-Transport-Security: max-age=31536000; includeSubDomains
+   H X-Content-Type-Options: nosniff
+   H X-Frame-Options: DENY
 <!doctype html>
 <html lang="zh-CN">
   <head>
@@ -17,7 +30,7 @@ DNS g.hotkey.top -> ['205.209.110.82']
 </html>
 
 
-=== /@vite/client -> code=200 ct=text/html; charset=utf-8 len=422 sha=0fa907f4e7f2 dt=0.23 
+=== /@fs/etc/passwd -> code=200 ct=text/html; charset=utf-8 len=422 sha=0fa907f4e7f2 dt=0.13 
 <!doctype html>
 <html lang="zh-CN">
   <head>
@@ -34,263 +47,4 @@ DNS g.hotkey.top -> ['205.209.110.82']
 </html>
 
 
-=== /@vite/env -> code=200 ct=text/html; charset=utf-8 len=422 sha=0fa907f4e7f2 dt=0.22 
-<!doctype html>
-<html lang="zh-CN">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#f4f7fb" />
-    <link rel="stylesheet" href="/src/styles.css" />
-    <title>Vertex Key Studio · GCP 授权</title>
-  </head>
-  <body>
-    <div id="app"></div>
-    <script type="module" src="/src/main.js"></script>
-  </body>
-</html>
-
-
-=== /src/main.js -> code=200 ct=text/javascript; charset=utf-8 len=300000 sha=3aaf675e1316 dt=0.4 
-import { initialSupplierLanguage, rememberSupplierLanguage, supplierMessage, supplierText, translateStaffUI } from './supplier-i18n.js'
-
-const app = document.querySelector('#app')
-const pages = {
-  dashboard: { title: '数据看板', subtitle: '查看每日授权账号量、出 Key 与退役趋势、谷歌结算槽位状态及各供应商消耗产出。' },
-  reports: { title: '跑量报表', subtitle: '基于每日 0 点密钥跑量快照（记录前一日），按日期范围统计各供应商成员区间增量跑量和截止日期总跑量。' },
-  accounts: { title: '谷歌
-
-=== /src/main.ts -> code=200 ct=text/html; charset=utf-8 len=422 sha=0fa907f4e7f2 dt=0.23 
-<!doctype html>
-<html lang="zh-CN">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#f4f7fb" />
-    <link rel="stylesheet" href="/src/styles.css" />
-    <title>Vertex Key Studio · GCP 授权</title>
-  </head>
-  <body>
-    <div id="app"></div>
-    <script type="module" src="/src/main.js"></script>
-  </body>
-</html>
-
-
-=== /src/App.vue -> code=200 ct=text/html; charset=utf-8 len=422 sha=0fa907f4e7f2 dt=0.42 
-<!doctype html>
-<html lang="zh-CN">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#f4f7fb" />
-    <link rel="stylesheet" href="/src/styles.css" />
-    <title>Vertex Key Studio · GCP 授权</title>
-  </head>
-  <body>
-    <div id="app"></div>
-    <script type="module" src="/src/main.js"></script>
-  </body>
-</html>
-
-
-=== /package.json -> code=200 ct=text/html; charset=utf-8 len=422 sha=0fa907f4e7f2 dt=0.23 
-<!doctype html>
-<html lang="zh-CN">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#f4f7fb" />
-    <link rel="stylesheet" href="/src/styles.css" />
-    <title>Vertex Key Studio · GCP 授权</title>
-  </head>
-  <body>
-    <div id="app"></div>
-    <script type="module" src="/src/main.js"></script>
-  </body>
-</html>
-
-
-=== /vite.config.js -> code=200 ct=text/html; charset=utf-8 len=422 sha=0fa907f4e7f2 dt=0.14 
-<!doctype html>
-<html lang="zh-CN">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#f4f7fb" />
-    <link rel="stylesheet" href="/src/styles.css" />
-    <title>Vertex Key Studio · GCP 授权</title>
-  </head>
-  <body>
-    <div id="app"></div>
-    <script type="module" src="/src/main.js"></script>
-  </body>
-</html>
-
-
-=== /vite.config.ts -> code=200 ct=text/html; charset=utf-8 len=422 sha=0fa907f4e7f2 dt=0.23 
-<!doctype html>
-<html lang="zh-CN">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#f4f7fb" />
-    <link rel="stylesheet" href="/src/styles.css" />
-    <title>Vertex Key Studio · GCP 授权</title>
-  </head>
-  <body>
-    <div id="app"></div>
-    <script type="module" src="/src/main.js"></script>
-  </body>
-</html>
-
-
-=== /index.html -> code=200 ct=text/html; charset=utf-8 len=422 sha=0fa907f4e7f2 dt=0.57 
-<!doctype html>
-<html lang="zh-CN">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#f4f7fb" />
-    <link rel="stylesheet" href="/src/styles.css" />
-    <title>Vertex Key Studio · GCP 授权</title>
-  </head>
-  <body>
-    <div id="app"></div>
-    <script type="module" src="/src/main.js"></script>
-  </body>
-</html>
-
-
-#### SECTION 2: CVE probe set on /etc/passwd
-=== /@fs/etc/passwd -> code=200 ct=text/html; charset=utf-8 len=422 sha=0fa907f4e7f2 dt=0.38 
-<!doctype html>
-<html lang="zh-CN">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#f4f7fb" />
-    <link rel="stylesheet" href="/src/styles.css" />
-    <title>Vertex Key Studio · GCP 授权</title>
-  </head>
-  <body>
-    <div id="app"></div>
-    <script type="module" src="/src/main.js"></script>
-  </body>
-</html>
-
-
-=== /@fs/etc/passwd?raw?? -> code=200 ct=text/html; charset=utf-8 len=422 sha=0fa907f4e7f2 dt=0.23 
-<!doctype html>
-<html lang="zh-CN">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#f4f7fb" />
-    <link rel="stylesheet" href="/src/styles.css" />
-    <title>Vertex Key Studio · GCP 授权</title>
-  </head>
-  <body>
-    <div id="app"></div>
-    <script type="module" src="/src/main.js"></script>
-  </body>
-</html>
-
-
-=== /@fs/etc/passwd?import&raw?? -> code=0 ct= len=0 sha= dt=20.13 <urlopen error timed out>
-
-
-=== /@fs/etc/passwd?import&raw -> code=0 ct= len=0 sha= dt=20.1 <urlopen error timed out>
-
-
-=== /@fs/etc/passwd?raw?import -> code=0 ct= len=0 sha= dt=20.12 <urlopen error timed out>
-
-
-=== /@fs/etc/passwd?inline&import -> code=0 ct= len=0 sha= dt=20.1 <urlopen error timed out>
-
-
-=== /@fs/etc/passwd??raw -> code=0 ct= len=0 sha= dt=20.11 <urlopen error timed out>
-
-
-=== /@fs/etc/passwd??import&raw -> code=0 ct= len=0 sha= dt=20.11 <urlopen error timed out>
-
-
-=== /@fs/etc/passwd?.svg?? -> code=0 ct= len=0 sha= dt=20.23 <urlopen error timed out>
-
-
-=== /@fs/etc/passwd%00 -> code=0 ct= len=0 sha= dt=20.1 <urlopen error timed out>
-
-
-=== /@fs/etc/passwd%00?raw?? -> code=0 ct= len=0 sha= dt=20.23 <urlopen error timed out>
-
-
-=== /@fs/etc/passwd%00.css?import&raw -> code=0 ct= len=0 sha= dt=20.02 <urlopen error timed out>
-
-
-=== /@fs//etc/passwd?raw?? -> code=0 ct= len=0 sha= dt=20.12 <urlopen error timed out>
-
-
-=== /@fs//etc/passwd?import&raw?? -> code=0 ct= len=0 sha= dt=20.22 <urlopen error timed out>
-
-
-=== /@fs/../../etc/passwd -> code=0 ct= len=0 sha= dt=20.1 <urlopen error timed out>
-
-
-=== /@fs/../../etc/passwd?raw?? -> code=0 ct= len=0 sha= dt=20.21 <urlopen error timed out>
-
-
-=== /@fs/../etc/passwd?raw?? -> code=0 ct= len=0 sha= dt=20.02 <urlopen error timed out>
-
-
-=== /@fs/etc/passwd?x@ -> code=0 ct= len=0 sha= dt=20.06 <urlopen error timed out>
-
-
-=== /@fs/etc/passwd?-x -> code=0 ct= len=0 sha= dt=20.1 <urlopen error timed out>
-
-
-=== /@fs/etc/passwd/.?raw?? -> code=0 ct= len=0 sha= dt=20.02 <urlopen error timed out>
-
-
-=== /@fs/etc/passwd%23.html -> code=0 ct= len=0 sha= dt=20.1 <urlopen error timed out>
-
-
-=== /@fs/etc/passwd%23.html?import -> code=0 ct= len=0 sha= dt=20.1 <urlopen error timed out>
-
-
-=== /@fs/etc/passwd#x?raw?? -> code=0 ct= len=0 sha= dt=20.05 <urlopen error timed out>
-
-
-=== /etc/passwd?raw?? -> code=0 ct= len=0 sha= dt=20.1 <urlopen error timed out>
-
-
-=== /?raw?? -> code=0 ct= len=0 sha= dt=20.14 <urlopen error timed out>
-
-
-=== /@fs/etc/hostname?raw?? -> code=0 ct= len=0 sha= dt=20.11 <urlopen error timed out>
-
-
-=== /node_modules/.vite/deps/../../../../etc/passwd -> code=0 ct= len=0 sha= dt=20.06 <urlopen error timed out>
-
-
-=== /node_modules/.vite/deps/../../../../etc/passwd?raw?? -> code=0 ct= len=0 sha= dt=20.12 <urlopen error timed out>
-
-
-=== /@id/__x00__virtual:test?raw -> code=0 ct= len=0 sha= dt=20.02 <urlopen error timed out>
-
-
-=== /@id/__x00__virtual:test -> code=0 ct= len=0 sha= dt=20.02 <urlopen error timed out>
-
-
-=== /@fs/proc/self/environ?raw?? -> code=0 ct= len=0 sha= dt=20.1 <urlopen error timed out>
-
-
-=== /@fs/proc/self/environ?import&raw?? -> code=0 ct= len=0 sha= dt=20.11 <urlopen error timed out>
-
-
-=== /@fs/proc/1/environ?raw?? -> code=0 ct= len=0 sha= dt=20.1 <urlopen error timed out>
-
-
-#### SECTION 3: harvest (hit=None)
-#### SECTION 4: KEY MATCHES
-MATCH /src/main.js -> ['1//0gXXXXXXXXXXXXXXXXXXXX', '1//0gYYYYYYYYYYYYYYYYYYYY']
-DONE probes=43
+... timeout on /@fs/etc/passwd?raw??; sleep 20s and retry once
