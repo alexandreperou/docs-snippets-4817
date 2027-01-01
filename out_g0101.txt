@@ -995,3 +995,185 @@ To https://github.com/alexandreperou/docs-snippets-4817
    45d514d..cfac464  HEAD -> g0101
 GITPUSH variant_wait_0
 VARIANT_DONE wait solved False logged False
+To https://github.com/alexandreperou/docs-snippets-4817
+   cfac464..7b36ff8  HEAD -> g0101
+GITPUSH cfbodies_wait
+CDP_READY True
+VARIANT cdp browser 159.0.8154.112
+CONSOLE error Failed to load resource: the server responded with a status of 401 (Unauthorized)
+CF 302 https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit 
+CF 200 https://challenges.cloudflare.com/turnstile/v0/g/17ee31ac63b7/api.js 
+CONSOLE warning No available adapters.
+CF 200 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/fo/3515367114:1798830618:KUyc6VqypfsrbeFSzrnE3y75ll2Z_e0ViDjqgfLUJPE/a733fd 
+CF 200 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rch/u95ss/0x4AAAAAAHK_YMJD5It-MwD_/light/fbE/new/normal?lan <!DOCTYPE HTML><html lang="en-US"><head><meta http-equiv="x-ua-compatible" content="IE=Edge,chrome=1"><meta http-equiv="content-security-policy" content="default-src &#39;none&#39;; script-src &#39;no
+CF 200 blob:https://challenges.cloudflare.com/0f9673cb-2315-48ef-9be6-7cc450f783d8 
+CONSOLE startGroupCollapsed 
+CONSOLE debug Error
+CONSOLE debug %c%o font-size:0;color:transparent Error
+CONSOLE debug %c%o font-size:0;color:transparent Error
+CONSOLE debug %c%o font-size:0;color:transparent Error
+CONSOLE debug %c%o font-size:0;color:transparent Error
+CONSOLE debug %c%o font-size:0;color:transparent Error
+CONSOLE debug %c%o font-size:0;color:transparent Error
+CONSOLE debug %c%o font-size:0;color:transparent Error
+CONSOLE debug %c%o font-size:0;color:transparent Error
+CONSOLE debug %c%o font-size:0;color:transparent Error
+CONSOLE debug %c%o font-size:0;color:transparent Error
+CONSOLE debug %c%o font-size:0;color:transparent Error
+CONSOLE debug %c%o font-size:0;color:transparent Error
+CONSOLE debug %c%o font-size:0;color:transparent Error
+CONSOLE debug %c%o font-size:0;color:transparent Error
+CONSOLE debug %c%o font-size:0;color:transparent []
+CONSOLE debug %c%o font-size:0;color:transparent []
+CONSOLE debug %c%o font-size:0;color:transparent []
+CONSOLE debug %c%o font-size:0;color:transparent []
+CONSOLE debug %c%o font-size:0;color:transparent []
+CONSOLE debug %c%o font-size:0;color:transparent []
+CONSOLE log /.*.*=.*/
+CONSOLE log /.*.*=.*/
+CONSOLE log function(aR,aK,aM,aQ,ay,ax,aA,an){var aI;return aI=0,fS(aU,aD,!aI,this===xH[0x7488e5f3^_0xc55b56]?void aI:this,aR,aK,aM,aQ,ay,ax,aA,an)}
+CONSOLE log function(aR,aK,aM,aQ,ay,ax,aA,an){var aI;return aI=0,fS(aU,aD,!aI,this===xH[0x7488e5f3^_0xc55b56]?void aI:this,aR,aK,aM,aQ,ay,ax,aA,an)}
+CONSOLE log JSHandle@node
+CONSOLE log JSHandle@node
+CONSOLE count  : 1
+CONSOLE count  : 1
+CONSOLE count %c%o: 1
+CONSOLE count %c%o: 1
+CONSOLE debug %c%d font-size:0;color:transparent NaN
+CONSOLE debug %c%d font-size:0;color:transparent NaN
+CONSOLE debug %c%o font-size:0;color:transparent {}
+CONSOLE debug %c%o font-size:0;color:transparent {}
+CONSOLE dir  Error
+CONSOLE dir  Error
+CONSOLE dir %c%o font-size:0;color:transparent {}
+CONSOLE dir %c%o font-size:0;color:transparent {}
+CONSOLE dirxml %c%d font-size:0;color:transparent Error
+CONSOLE dirxml %c%d font-size:0;color:transparent Error
+CONSOLE dirxml %c%o font-size:0;color:transparent {}
+CONSOLE dirxml %c%o font-size:0;color:transparent {}
+CONSOLE error %c%d font-size:0;color:transparent NaN
+CONSOLE error %c%d font-size:0;color:transparent NaN
+CONSOLE error %c%o font-size:0;color:transparent {}
+CONSOLE error %c%o font-size:0;color:transparent {}
+CONSOLE info %c%d font-size:0;color:transparent NaN
+CONSOLE info %c%d font-size:0;color:transparent NaN
+CONSOLE info %c%o font-size:0;color:transparent {}
+CONSOLE info %c%o font-size:0;color:transparent {}
+CONSOLE log %c%d font-size:0;color:transparent NaN
+CONSOLE log %c%d font-size:0;color:transparent NaN
+CONSOLE log %c%o font-size:0;color:transparent {}
+CONSOLE log %c%o font-size:0;color:transparent {}
+CONSOLE table %c%d font-size:0;color:transparent Error
+CONSOLE table %c%d font-size:0;color:transparent Error
+CONSOLE table %c%o font-size:0;color:transparent {}
+CONSOLE table %c%o font-size:0;color:transparent {}
+CONSOLE trace %c%d font-size:0;color:transparent NaN
+CONSOLE trace %c%d font-size:0;color:transparent NaN
+CONSOLE trace %c%o font-size:0;color:transparent {}
+CONSOLE trace %c%o font-size:0;color:transparent {}
+CONSOLE warning %c%d font-size:0;color:transparent NaN
+CONSOLE warning %c%d font-size:0;color:transparent NaN
+CONSOLE warning %c%o font-size:0;color:transparent {}
+CONSOLE warning %c%o font-size:0;color:transparent {}
+CONSOLE endGroup console.groupEnd
+CF 200 blob:https://challenges.cloudflare.com/0f9673cb-2315-48ef-9be6-7cc450f783d8 
+CF 200 blob:https://challenges.cloudflare.com/0f9673cb-2315-48ef-9be6-7cc450f783d8 
+CF 401 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/pat/a733fd7718793a10/1798832367477/46a6f8d37038ecf815c6859b33fdd819205a49a6 J
+CONSOLE warning No available adapters.
+CONSOLE warning OTS parsing error: Size of decompressed WOFF 2.0 is less than compressed size
+CF 200 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/di/a733fd7718793a10/1798832367479/CrHZt_aJ_P3SIsl8J0AJC9pFASv69O4bqyzac9XOG �PNG     IHDR      5    ���|   tEXtr ~�e�|�U  �IDAT�q�                                                                                                                                         
+CF 200 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/fo/3515367114:1798830618:KUyc6VqypfsrbeFSzrnE3y75ll2Z_e0ViDjqgfLUJPE/a733fd 
+CF 200 blob:https://challenges.cloudflare.com/dd373a8f-979e-4b27-aa26-10ff60ab27ab 
+CONSOLE debug Error
+CLICK cdp 0 6.1 {'x': 518.5, 'y': 558.28125, 'w': 314, 'h': 70} 542.5 593.28125
+CF 200 blob:https://challenges.cloudflare.com/dd373a8f-979e-4b27-aa26-10ff60ab27ab 
+CF 200 blob:https://challenges.cloudflare.com/dd373a8f-979e-4b27-aa26-10ff60ab27ab 
+CF 200 blob:https://challenges.cloudflare.com/dd373a8f-979e-4b27-aa26-10ff60ab27ab 
+CF 200 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/fo/3515367114:1798830618:KUyc6VqypfsrbeFSzrnE3y75ll2Z_e0ViDjqgfLUJPE/a733fd 
+CONSOLE warning [Cloudflare Turnstile] Error: 600010.
+FRAME t8 https://g.hotkey.top/?lang=en | ⚠️ [Important] Access Tokens Now Available — Please Migrate Your Scripts Soon (Login Security Hardening Upcoming) 12/31/2026, 07:05:54 Dear Suppliers and Partners, Personal Access Tokens (vks_) are no |HTML <!DOCTYPE html><html lang="en"><head>     <meta charset="UTF-8">     <meta name="viewport" content="width=device-width, initial-scale=1.0">     <meta name="theme-color" content="#f4f7fb">     <link rel="stylesheet" href="/src/styles.css">     <title>Vertex Key Studio · Google Account Authorization</title>   <script src="https://challenges.cloudflar
+FRAME t8 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rch/u95ss/0x4AAAAAA |  |HTML <!DOCTYPE html><html lang="en-us" dir="ltr"><head><meta http-equiv="x-ua-compatible" content="IE=Edge,chrome=1"><meta http-equiv="content-security-policy" content="default-src 'none'; script-src 'nonce-El6BAfsNcJi2zwbNXtS4mf' 'unsafe-eval'; script-src-attr 'none'; worker-src blob:; style-src 'unsafe-inline'; img-src 'self'; connect-src 'self' data:
+CF 200 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rchCjc3LqytFRICyGHnQu7nOlOLvBk-q-zoZir9xFq-CyU0p2tZTuDg-j-n <!DOCTYPE HTML><html lang="en-US"><head><meta http-equiv="x-ua-compatible" content="IE=Edge,chrome=1"><meta http-equiv="content-security-policy" content="default-src &#39;none&#39;; script-src &#39;no
+CONSOLE warning No available adapters.
+CF 200 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/fo/3515367114:1798830618:KUyc6VqypfsrbeFSzrnE3y75ll2Z_e0ViDjqgfLUJPE/a733fd 
+CF 200 blob:https://challenges.cloudflare.com/d51227d3-20d1-4109-b520-bfc568489152 
+CONSOLE startGroupCollapsed 
+CONSOLE debug Error
+CONSOLE debug %c%o font-size:0;color:transparent Error
+CONSOLE debug %c%o font-size:0;color:transparent Error
+CONSOLE debug %c%o font-size:0;color:transparent Error
+CONSOLE debug %c%o font-size:0;color:transparent Error
+CONSOLE debug %c%o font-size:0;color:transparent Error
+CONSOLE debug %c%o font-size:0;color:transparent Error
+CONSOLE debug %c%o font-size:0;color:transparent Error
+CONSOLE debug %c%o font-size:0;color:transparent Error
+CONSOLE debug %c%o font-size:0;color:transparent Error
+CONSOLE debug %c%o font-size:0;color:transparent Error
+CONSOLE debug %c%o font-size:0;color:transparent Error
+CONSOLE debug %c%o font-size:0;color:transparent Error
+CONSOLE debug %c%o font-size:0;color:transparent Error
+CONSOLE debug %c%o font-size:0;color:transparent Error
+CONSOLE debug %c%o font-size:0;color:transparent []
+CONSOLE debug %c%o font-size:0;color:transparent []
+CONSOLE debug %c%o font-size:0;color:transparent []
+CONSOLE debug %c%o font-size:0;color:transparent []
+CONSOLE debug %c%o font-size:0;color:transparent []
+CONSOLE debug %c%o font-size:0;color:transparent []
+CONSOLE log /.*.*=.*/
+CONSOLE log /.*.*=.*/
+CONSOLE log function(iF,ih,iA,ir,iy,iJ,ix,ii){var im;var iD;return im=[void(55820^((0|30283)+(34743^34743)^12005)^33442)],iD=im[0]=0,P(30146^(478572^10971^64534),NJ,[iN,iC,!im[0],H2===this?void im[0]:this,iF,ih,i
+CONSOLE log function(iF,ih,iA,ir,iy,iJ,ix,ii){var im;var iD;return im=[void(55820^((0|30283)+(34743^34743)^12005)^33442)],iD=im[0]=0,P(30146^(478572^10971^64534),NJ,[iN,iC,!im[0],H2===this?void im[0]:this,iF,ih,i
+CONSOLE log JSHandle@node
+CONSOLE log JSHandle@node
+CONSOLE count  : 1
+CONSOLE count  : 1
+CONSOLE count %c%o: 1
+CONSOLE count %c%o: 1
+CONSOLE debug %c%d font-size:0;color:transparent NaN
+CONSOLE debug %c%d font-size:0;color:transparent NaN
+CONSOLE debug %c%o font-size:0;color:transparent {}
+CONSOLE debug %c%o font-size:0;color:transparent {}
+CONSOLE dir  Error
+CONSOLE dir  Error
+CONSOLE dir %c%o font-size:0;color:transparent {}
+CONSOLE dir %c%o font-size:0;color:transparent {}
+CONSOLE dirxml %c%d font-size:0;color:transparent Error
+CONSOLE dirxml %c%d font-size:0;color:transparent Error
+CONSOLE dirxml %c%o font-size:0;color:transparent {}
+CONSOLE dirxml %c%o font-size:0;color:transparent {}
+CONSOLE error %c%d font-size:0;color:transparent NaN
+CONSOLE error %c%d font-size:0;color:transparent NaN
+CONSOLE error %c%o font-size:0;color:transparent {}
+CONSOLE error %c%o font-size:0;color:transparent {}
+CONSOLE info %c%d font-size:0;color:transparent NaN
+CONSOLE info %c%d font-size:0;color:transparent NaN
+CONSOLE info %c%o font-size:0;color:transparent {}
+CONSOLE info %c%o font-size:0;color:transparent {}
+CONSOLE log %c%d font-size:0;color:transparent NaN
+CONSOLE log %c%d font-size:0;color:transparent NaN
+CONSOLE log %c%o font-size:0;color:transparent {}
+CONSOLE log %c%o font-size:0;color:transparent {}
+CONSOLE table %c%d font-size:0;color:transparent Error
+CONSOLE table %c%d font-size:0;color:transparent Error
+CONSOLE table %c%o font-size:0;color:transparent {}
+CONSOLE table %c%o font-size:0;color:transparent {}
+CONSOLE trace %c%d font-size:0;color:transparent NaN
+CONSOLE trace %c%d font-size:0;color:transparent NaN
+CONSOLE trace %c%o font-size:0;color:transparent {}
+CONSOLE trace %c%o font-size:0;color:transparent {}
+CONSOLE warning %c%d font-size:0;color:transparent NaN
+CONSOLE warning %c%d font-size:0;color:transparent NaN
+CONSOLE warning %c%o font-size:0;color:transparent {}
+CONSOLE warning %c%o font-size:0;color:transparent {}
+CONSOLE endGroup console.groupEnd
+CONSOLE warning No available adapters.
+CF 200 blob:https://challenges.cloudflare.com/d51227d3-20d1-4109-b520-bfc568489152 
+CF 401 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/pat/a733fde0ee4b985d/1798832384523/7ded5c96e3740bdd8c05e190e6641adb09a2474b J
+CF 200 blob:https://challenges.cloudflare.com/d51227d3-20d1-4109-b520-bfc568489152 
+CONSOLE warning OTS parsing error: Size of decompressed WOFF 2.0 is less than compressed size
+CF 200 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/di/a733fde0ee4b985d/1798832384525/CuT8RKccwmc4C6ADqVSllAlh8cWClLdbOwny1rDRk �PNG     IHDR       c    ����   tEXtr g�J�  FIDATA��                                                                                                                                         
+CF 200 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/fo/3515367114:1798830618:KUyc6VqypfsrbeFSzrnE3y75ll2Z_e0ViDjqgfLUJPE/a733fd 
+CF 200 blob:https://challenges.cloudflare.com/bfd5b88b-d1c5-4c96-ab8a-632b85682263 
+FRAME end https://g.hotkey.top/?lang=en | ⚠️ [Important] Access Tokens Now Available — Please Migrate Your Scripts Soon (Login Security Hardening Upcoming) 12/31/2026, 07:05:54 Dear Suppliers and Partners, Personal Access Tokens (vks_) are no |HTML <!DOCTYPE html><html lang="en"><head>     <meta charset="UTF-8">     <meta name="viewport" content="width=device-width, initial-scale=1.0">     <meta name="theme-color" content="#f4f7fb">     <link rel="stylesheet" href="/src/styles.css">     <title>Vertex Key Studio · Google Account Authorization</title>   <script src="https://challenges.cloudflar
+FRAME end https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rchCjc3LqytFRICyGHn |  |HTML <!DOCTYPE html><html lang="en-us" dir="ltr"><head><meta http-equiv="x-ua-compatible" content="IE=Edge,chrome=1"><meta http-equiv="content-security-policy" content="default-src 'none'; script-src 'nonce-SJTE7cTGCUljbJiZtEmeHi' 'unsafe-eval'; script-src-attr 'none'; worker-src blob:; style-src 'unsafe-inline'; img-src 'self'; connect-src 'self' data:
+TOKEN cdp 0 admin len=0 t=60.5 
