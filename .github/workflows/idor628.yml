@@ -1,0 +1,23 @@
+name: idor628
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  idor628:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: run
+        run: |
+          python3 idor628.py > idor628.out 2>&1
+          git config user.email dev@example.com
+          git config user.name dev
+          for i in 1 2 3 4 5 6; do
+            git fetch origin main
+            git reset --mixed origin/main
+            git add idor628.out
+            git commit -m idor628out || true
+            if git push origin HEAD:main; then echo PUSHED; break; fi
+            sleep 6
+          done
