@@ -1,0 +1,52 @@
+==== A: RDAP IP
+205.209.110.82 200 | name WORLD-ISP-NETWORK | handle NET-205-209-96-0-1 | country None | start 205.209.96.0 | type DIRECT ALLOCATION | ents ['Host Department NJ, LLC']
+193.112.173.152 200 | name TENCENT-CN | handle 193.112.0.0 - 193.112.255.255 | country CN | start 193.112.0.0 | type ALLOCATED PORTABLE | ents ['IRT-TENCENT-CN', 'Tencent Cloud administrator', 'Tencent Cloud Computing (Beijing) Co., Ltd']
+38.145.218.130 200 | name ENZU-CGNT-NET-1 | handle NET-38-145-192-0-1 | country None | start 38.145.192.0 | type ASSIGNMENT | ents ['Enzu Inc.']
+38.145.220.252 200 | name ENZU-CGNT-NET-1 | handle NET-38-145-192-0-1 | country None | start 38.145.192.0 | type ASSIGNMENT | ents ['Enzu Inc.']
+47.88.78.218 200 | name ALIBABA CLOUD - US | handle NET-47-88-0-0-2 | country None | start 47.88.0.0 | type ASSIGNMENT | ents ['Alibaba Cloud - US']
+162.35.56.10 200 | name INTER-83 | handle NET-162-35-0-0-1 | country None | start 162.35.0.0 | type DIRECT ALLOCATION | ents ['Interserver, Inc']
+206.72.200.6 429 error code: 1015
+
+35.209.141.132 429 error code: 1015
+
+43.159.108.147 429 error code: 1015
+
+43.159.109.185 429 error code: 1015
+
+101.201.172.167 429 error code: 1015
+
+47.251.70.125 429 error code: 1015
+
+43.110.31.120 429 error code: 1015
+
+43.110.64.83 429 error code: 1015
+
+43.110.150.185 429 error code: 1015
+
+155.102.130.206 429 error code: 1015
+
+154.92.108.88 429 error code: 1015
+
+==== B: docker-registry basic guesses
+admin:admin 401 Basic realm="local-registry" | {"errors":[{"code":"UNAUTHORIZED","message":"authentication required","detail":[{"Type":"registry","Class":"","Name":"catalog","Action":"*"}]}]}
+
+registry:registry 401 Basic realm="local-registry" | {"errors":[{"code":"UNAUTHORIZED","message":"authentication required","detail":[{"Type":"registry","Class":"","Name":"catalog","Action":"*"}]}]}
+
+docker:docker 401 Basic realm="local-registry" | {"errors":[{"code":"UNAUTHORIZED","message":"authentication required","detail":[{"Type":"registry","Class":"","Name":"catalog","Action":"*"}]}]}
+
+muxla:muxla 401 Basic realm="local-registry" | {"errors":[{"code":"UNAUTHORIZED","message":"authentication required","detail":[{"Type":"registry","Class":"","Name":"catalog","Action":"*"}]}]}
+
+mux:mux 0  | ERR:URLError(TimeoutError('timed out'))
+admin:changeme 0  | ERR:URLError(TimeoutError('timed out'))
+root:root 0  | ERR:URLError(TimeoutError('timed out'))
+admin:123456 0  | ERR:URLError(TimeoutError('timed out'))
+==== C: docker-registry v2 detail + ports
+v2/ 0 {}
+port 80 closed
+port 443 closed
+port 5000 closed
+port 8080 closed
+port 8443 closed
+port 9000 closed
+port 3000 closed
+DONE
