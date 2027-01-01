@@ -6,3 +6,4 @@ LOGIN zz_nonexist_91827/wrongpw -> 400 {"detail":"账号或密码错误"}
 LOGIN lisi/123456 -> 400 {"detail":"账号或密码错误"} (t=25)
 LOGIN example/123456 -> 400 {"detail":"账号或密码错误"} (t=36)
 LOGIN zhangsan/123456 -> 400 {"detail":"账号或密码错误"} (t=46)
+LOGIN supplier1/123456 -> -1 URLError(TimeoutError('timed out')) (t=71)
