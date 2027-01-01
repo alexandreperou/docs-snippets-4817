@@ -17,3 +17,7 @@ PORT g.hotkey.top:3000/@vite/client -> ERR TimeoutError('timed out') (4.01)
 PORT g.hotkey.top:3005/@vite/client -> ERR TimeoutError('timed out') (4.03)
 PORT g.hotkey.top:4173/@vite/client -> ERR TimeoutError('timed out') (4.03)
 PORT g.hotkey.top:8080/@vite/client -> ERR TimeoutError('timed out') (4.03)
+PORT g.hotkey.top:24678/@vite/client -> ERR TimeoutError('timed out') (4.01)
+PORT g.hotkey.top:8000/@vite/client -> ERR TimeoutError('timed out') (4.23)
+PORT g.hotkey.top:443/@vite/client -> 400 ct=text/html len=650 dt=0.07 body='<html>\r\n<head><title>400 The plain HTTP request was sent to HTTPS port</title></head>\r\n<body>\r\n<center><h1>400 Bad Request</h1></center>\r\n<center>The plain HTTP'
+PORT 205.209.110.82:5173/@vite/client -> ERR TimeoutError('timed out') (4.0)
