@@ -1,1 +1,309 @@
-python3: can't open file '/home/runner/work/docs-snippets-4817/docs-snippets-4817/ngxui0101f.py': [Errno 2] No such file or directory
+repo 200
+  default_branch dev pushed 2027-01-01T15:26:50Z stars 12026
+releases 200
+  REL v3.6.1 2026-12-30T13:13:58Z v3.6.1
+  REL v3.6.0 2026-12-29T11:51:26Z v3.6.0
+  REL v3.5.0 2026-12-28T14:18:10Z v3.5.0
+  REL v3.4.0 2026-12-24T06:02:54Z v3.4.0
+  REL v3.3.0 2026-12-22T11:55:14Z v3.3.0
+  REL v3.2.0 2026-12-17T09:22:40Z v3.2.0
+  REL v3.1.0 2026-12-09T01:37:31Z v3.1.0
+  REL v3.0.9 2026-11-30T05:56:25Z v3.0.9
+advisories 200
+  ADV None low 2027-01-01T02:43:15Z | POST /api/llm/models contacts a caller-chosen address without the two-factor step-up
+       desc: ### Summary  `POST /api/llm/models` lists the models of an LLM provider. The request names the address (`base_url`) that the server contacts. For accounts with an enrolled second factor, other routes of this kind require a fresh two-factor confirmation (secure session). This route did not.  ### Details  The route was registered with authentication only (`api/llm/router.go`), while saving the model
+       vuln: github.com/0xJacky/Nginx-UI >= 2.8.0, < 3.1.0 -> None
+  ADV None medium 2027-01-01T02:44:23Z | Service tokens keep working after the account that created them is disabled or deleted
+       desc: ### Summary  A service token (`nui_pat_...`) kept working after the account that created it was disabled or deleted. Disabling an account ended its login sessions and blocked its password login, but not the service tokens it had created. This is a variant of GHSA-x234-x5vq-cc2v that its fix did not cover.  ### Details  - `VerifyServiceToken` (`internal/mcp/service_token.go`) checked the token itse
+       vuln: github.com/0xJacky/Nginx-UI >= 2.5.0, < 3.1.0 -> None
+  ADV None medium 2027-01-01T02:44:29Z | Read-only service tokens can read secret files of an SFTP-managed host through GET /api/config
+       desc: ### Summary  When Nginx UI manages Nginx on another host over SSH with SFTP file access, `GET /api/config` could return secret files of that host to a service token that has only the `api:read` scope.  Only installations with the control mode `host_via_ssh` and the host access mode `sftp` are affected. Local, container and mounted setups are not.  ### Details  Read-only service tokens may read con
+       vuln: github.com/0xJacky/Nginx-UI >= 2.9.2, < 3.1.0 -> None
+  ADV None medium 2027-01-01T02:44:36Z | SFTP host access mode checks path containment on the local disk while file access follows symlinks on the remote host
+       desc: ### Summary  When Nginx UI manages Nginx on another host over SSH with SFTP file access, it checked on its own disk whether a path stays inside the managed directories. The files were then read and written on the SSH host, where symbolic links were followed. A link on that host that leads out of a managed directory was therefore not noticed.  Only installations with the control mode `host_via_ssh`
+       vuln: github.com/0xJacky/Nginx-UI >= 2.6.0, < 3.1.0 -> None
+  ADV None low 2027-01-01T02:44:42Z | Read-only service tokens can read secret files that the Nginx configuration names through a path with variables
+       desc: ### Summary  A service token with only the `mcp:read` or `api:read` scope could read a secret file if the Nginx configuration names the file through a path that contains a variable. This is an incomplete fix of GHSA-wxp5-6x82-7qf4.  ### Details  Read-only service tokens may read configuration files, but not secret files. A file counts as secret by its extension (`.key`, `.htpasswd`), because it co
+       vuln: github.com/0xJacky/Nginx-UI >= 2.9.2, < 3.1.0 -> None
+  ADV None high 2026-12-21T05:59:47Z | Service token with mcp:write or api:write can have nginx -t load a file of its choice as root (load_module denylist matches only three module names)
+       desc: ### Summary  A service token with the `mcp:write` or `api:write` scope can make `nginx -t`, which nginx-ui usually runs as root, load a shared object the token holder supplied. The code in that file runs before nginx rejects it.  nginx-ui refuses restricted directives from callers that cannot pass the two-factor step-up, so that a configuration write does not turn into code execution. Service toke
+       vuln: github.com/0xJacky/Nginx-UI < 3.0.9 -> None
+  ADV None medium 2026-12-21T06:00:23Z | Node relay returns a child node's auto backup storage_config (plugin storage credentials) to service tokens
+       desc: ### Summary  `GET /api/auto_backup` and `GET /api/auto_backup/:id` hide the storage credentials of a backup task from every service token. When the same request is relayed to a child node with `X-Node-ID`, the controller removes the two S3 key fields from the child's answer but not `storage_config`, the configuration of a plugin storage backend. A token with only `api:read` therefore reads the chi
+       vuln: github.com/0xJacky/Nginx-UI >= 3.0.0, < 3.0.9 -> None
+  ADV None medium 2026-12-21T06:00:24Z | Read-only (api:read) service token receives plugin probe credentials (probe_config) from the site health check API
+       desc: ### Summary  A service token with only the `api:read` scope is documented in the code as a read-only role that "must never receive a stored secret" (`internal/mcp/context.go`). `GET /api/site_navigation/health_check/:id` returns the site's `probe_config` to such a token in clear text. `probe_config` holds the form values of a plugin probe kind; the model describes it as "may contain credentials, s
+       vuln: github.com/0xJacky/Nginx-UI >= 3.0.0, < 3.0.9 -> None
+  ADV None medium 2026-12-14T09:07:44Z | Proxied WebSockets to HTTPS child nodes skip TLS certificate verification
+       desc: ### Summary  When a controller proxies a WebSocket to a child node that is reached over `https://`, the TLS handshake to the child does not verify the child's certificate. The proxy library (`github.com/pretty66/websocketproxy`) defaults to `InsecureSkipVerify: true` for `wss` targets, and Nginx UI never passed it a TLS configuration (`internal/middleware/proxy_ws.go`). The HTTP node proxy was not
+       vuln: github.com/0xJacky/Nginx-UI < 3.0.7 -> None
+  ADV None high 2026-12-14T09:07:39Z | Insufficiently Protected Credentials and Exposure of Sensitive Information to an Unauthorized Actor in github.com/0xJacky/Nginx-UI
+       desc: ### Summary  When an administrator manages a child node from the controller UI, the controller forwards the request to that node. It does this for every page, because the UI sends `X-Node-ID` once a node is selected. The forwarded request carries the administrator's own credentials:  - the session JWT (`Authorization`), - the 2FA secure-session ID (`X-Secure-Session-ID` header and `secure_sessi
+       vuln: github.com/0xJacky/Nginx-UI < 3.0.7 -> None
+  ADV None high 2026-12-14T09:06:29Z | Newline injection into `app.ini` through unvalidated settings fields lets a write-scoped service token, or an administrator without 2FA, overwrite protected settings such as `TestConfigCmd` and run ar
+       desc: ### Summary  Several free-text fields in the settings API are saved to `app.ini` without rejecting CR/LF. One example is `nginx.maintenance_template`. ini.v1 writes a multi-line value as a `"""…"""` block, and on the next load a crafted value is split into new keys. With `AllowShadows` enabled, the second save promotes the injected key over the real one.  An attacker can therefore set any protec
+       vuln: github.com/0xJacky/Nginx-UI < 3.0.7 -> None
+  ADV None medium 2026-12-14T09:07:42Z | Failed logins hold a global mutex while sleeping up to 9 s, so a few unauthenticated clients can lock the admin out of login
+       desc: ### Summary  POST /api/login takes one process-wide mutex for every login attempt. On a failed password, the handler sleeps a random 0-9 seconds while still holding that mutex. All other login attempts, including the real administrator's, queue behind it. No account is needed. The per-IP ban (10 failures per 10 minutes by default) does not stop this: each IP can still queue its first 10 failures, 
+       vuln: github.com/0xJacky/Nginx-UI >= 2.0.0-beta.34, < 3.0.7 -> None
+  ADV None medium 2026-12-14T09:07:47Z | Read-only service tokens can read secret files named by nginx directives on child nodes through the cluster proxy
+       desc: ### Summary  Configuration file reads (`/api/config`) and configuration history (`/api/config_histories`) withhold secret files from read-only service tokens. On the instance itself a file counts as secret by its extension (`.key`, `.htpasswd`), by its content (PEM private keys), or because an nginx directive such as `ssl_certificate_key`, `ssl_password_file`, `ssl_session_ticket_key` or `auth_bas
+       vuln: github.com/0xJacky/Nginx-UI >= 2.9.2, < 3.0.7 -> None
+  ADV None low 2026-12-10T13:32:01Z | Nginx UI v3.0.3 api:read token exposes a quoted-# TLS session ticket key
+       desc: ### Summary  A genuine api:read service token can download an active NGINX ssl_session_ticket_key through /api/config when the quoted secret filename contains # and its extension/content are not independently classified as secret. On the official Nginx UI v3.0.3 release binary in an isolated NGINX 1.29.3 lab, the read token received the exact disposable 48-byte key, while the same token got 403/40
+       vuln: github.com/0xJacky/Nginx-UI >= 2.9.2, < 3.0.6 -> None
+  ADV None medium 2026-12-01T23:12:08Z | Cluster proxy forwards non-canonical paths, letting a caller bypass controller-side checks on legacy-authenticated child nodes behind a normalizing reverse proxy
+       desc: ### Summary  The cluster proxy authorizes a forwarded request by the route it matched, but did not make sure the child node would interpret the forwarded path as that same route. Wildcard routes on the proxied groups accept dot segments and their percent-encoded forms in the remainder of the path: the plugin HTTP passthrough (`/api/plugins/:id/http/*path`, any method, v3.0.0 and later) and, in v2.
+       vuln: github.com/0xJacky/Nginx-UI >= 2.9.0, < 3.0.2 -> None
+  ADV None medium 2026-12-01T23:12:07Z | Read-only service tokens receive stored provider credentials of cert deploy targets, blocklist sources and upstream discoveries on child nodes through the cluster proxy
+       desc: ### Summary  The list and detail endpoints for certificate deploy targets, blocklist sources and upstream discoveries (`/api/cert_deploy_targets`, `/api/blocklist_sources`, `/api/upstream_discoveries` and their `/:id` routes) withhold the stored `config`, which holds third-party provider credentials, from service-token callers. When the same request is sent through the controller with `X-Node-ID`,
+       vuln: github.com/0xJacky/Nginx-UI >= 3.0.0, < 3.0.2 -> None
+  ADV None medium 2026-12-01T23:12:09Z | Node-only relationship endpoints are reachable through the cluster proxy, letting a caller without step-up enrol a node key on a legacy-paired child
+       desc: ### Summary  The node relationship endpoints that only a controller is meant to call (`POST /api/node/pair/upgrade`, `POST /api/node/credentials/:credential_id/rotation` and `.../rotation/confirm`) carry no route-level guard. Their handlers only check that the caller is a node principal. Because they are mounted on the cluster-proxied API group, a request sent to the controller with `X-Node-ID` is
+       vuln: github.com/0xJacky/Nginx-UI >= 2.5.0, < 3.0.2 -> None
+  ADV None medium 2026-12-01T23:12:11Z | Incomplete fix for GHSA-wggv-7fr9-wr6h, the proxy authorization allowlist omits every plugin management route
+       desc: Severity I'd suggest: High, the rating the project gave `GHSA-wggv-7fr9-wr6h`, since this is a residual of that fix. Preconditions up front: a valid JWT for an account that has enrolled a second factor and has not completed the step-up, plus at least one registered node. Not unauthenticated, and dressing it up that way would be wrong. Impact is larger than the anchor advisory though, which reached
+       vuln: github.com/0xJacky/Nginx-UI >= 3.0.0, < 3.0.2 -> None
+  ADV CVE-2026-161188 high 2026-11-28T04:26:39Z | Debug request-trace endpoints leak plaintext credentials to read-only (api:read) personal access tokens
+       desc: ### Summary Nginx UI mounted the cosy debug router under `/api/debug`, which any authenticated caller could reach, including `api:read` service tokens. It served an in-memory trace store of audited requests and responses, and pprof. The audit sanitizer only redacted login and second-factor bodies. Credentials submitted elsewhere stayed in plain text in that store and in the configured audit log si
+       vuln: github.com/0xJacky/Nginx-UI >= 2.5.3, < 3.0.0 -> None
+  ADV None high 2026-11-25T11:21:19Z | Casdoor login accepts tokens from other organizations and, in the JWT-Standard format, resolves the account by display name
+       desc: ### Summary  When Casdoor login is configured, the Nginx UI callback verified only the signature of the Casdoor access token and then signed in the local account whose username equalled the token's `name` claim. It did not check which Casdoor organization the user belongs to, which application the token was issued for, or the token type. In the `JWT-Standard` token format, `name` carries the user'
+       vuln: github.com/0xJacky/Nginx-UI >= 2.0.0-beta.5, < 2.9.5 -> None
+  ADV None high 2026-11-25T11:21:18Z | OIDC login resolves the local account from unverified, end-user-controlled claims, allowing impersonation of any user including the administrator
+       desc: ### Summary When OIDC login was enabled, Nginx UI picked the local account from the ID token through the fallback chain `Identifier → email → name → sub` and matched the result against existing account names. `name` is a display name the user can edit at most identity providers, and `email` was trusted without `email_verified`. A configured `Identifier` whose claim was missing also fell through si
+       vuln: github.com/0xJacky/Nginx-UI >= 2.3.3, < 2.9.5 -> None
+  ADV None medium 2026-11-23T06:05:15Z | Nginx Include Directive Validation Bypass via `glob(3)` vs `filepath.Glob` Character Class Mismatch in `internal/config/includes.go` (`glibcGlobPattern()`)
+       desc: ### Summary  The include validator resolved `include` globs with Go's `filepath.Glob`, which doesn't understand POSIX bracket expressions. Patterns such as `[[:alpha:]]`, `[[:alnum:]]`, `[[.x.]]` and `[[=x=]]` matched no files during validation, while nginx resolves includes with glibc glob(3) and loads the matching files, so restricted directives in them (njs `load_module`, `js_*`, `user root`) w
+       vuln: github.com/0xJacky/Nginx-UI >= 2.9.0, < 2.9.4 -> None
+  ADV CVE-2026-144962 high 2026-11-20T02:48:42Z | Directive denylist bypass via mid-token '#' tokenizer differential (incomplete fix of GHSA-cf23-7qxj-xmhr)
+       desc: ### Summary  The config directive denylist's tokenizer did not split tokens like nginx's `ngx_conf_read_token`. It ended a token at a mid-token `#` and skipped the rest of the line as a comment, while nginx treats that `#` as an ordinary character. Restricted directives after `#;` (njs and perl `load_module`, `js_*`, `perl_*`, `user root`, `lua_package_*`) therefore passed every config write path,
+       vuln: github.com/0xJacky/Nginx-UI >= 2.4.1, < 2.9.2 -> None
+  ADV None low 2026-11-20T02:48:47Z | Nginx-UI certificate path validators read arbitrary absolute paths, enabling a file existence oracle and process-crash DoS
+       desc: ### Summary  The certificate path validators used by `POST /api/certs` and `POST /api/certs/:id` ran `os.Stat` and an unbounded `os.ReadFile` on any supplied path with no containment. An administrator-equivalent credential could learn whether a path outside the nginx config root exists or holds PEM data (one bit per field, no content returned), and reading a device or FIFO such as `/dev/zero` coul
+       vuln: github.com/0xJacky/Nginx-UI < 2.9.2 -> None
+  ADV None medium 2026-11-20T02:48:44Z | Read-only service tokens still receive stored secrets (incomplete fix of GHSA-pw4f-pq6v-x57r)
+       desc: ### Summary  `api:read` service tokens are meant to be read-only and must not receive stored secrets. The fix for GHSA-pw4f-pq6v-x57r redacted credentials only on the DNS credential, ACME account and S3 auto-backup endpoints. A token with `api:read` but without `api:write` still received stored secrets on other read paths:  - certificate private keys from `GET /api/certs/:id`, from `GET /api/confi
+       vuln: github.com/0xJacky/Nginx-UI < 2.9.2 -> None
+  ADV None low 2026-11-12T09:38:32Z | JwtSecret Overwrite via Settings API Causes Session Invalidation and Monopoly
+       desc: ### Summary  An administrator session or an `api:write` service token could overwrite `JwtSecret` through the app settings write. That invalidates every issued session at once, and the change persists in app.ini. Users can sign in again immediately, because sessions are issued and checked with the current secret, so this is a recoverable forced logout rather than an exclusive takeover.  ### Patche
+       vuln: github.com/0xJacky/Nginx-UI < 2.9.1 -> None
+  ADV None high 2026-10-22T06:59:09Z | Config Directive Validation Bypass via Data File Extensions Allows Injection of Blocked Directives
+       desc: ### Summary  Files with data extensions (.pem, .key, .crt, .cer, .csr, .crl, .ca-bundle, .htpasswd) skip the config directive validation entirely, allowing any blocked directive to be written and then loaded via nginx `include`. This renders the entire blocklist security control useless — all 8 extensions bypass all blocked directives.  ### Details  nginx-ui implements a directive blocklist in `in
+       vuln: github.com/0xJacky/Nginx-UI < 2.9.0 -> None
+  ADV None low 2026-11-12T09:38:30Z | OpenAI API Key Exfiltration via Unprotected BaseUrl Setting Change
+       desc: ### Summary  An administrator session or an `api:write` service token (nginx-ui has no low-privilege interactive users) could change the saved OpenAI base URL or proxy while sending the redacted token placeholder, which restored the stored API key. Subsequent LLM requests then sent the stored key to the new destination. Affects instances with an LLM provider token configured. The changed base UR
+       vuln: github.com/0xJacky/Nginx-UI < 2.9.1 -> None
+  ADV None medium 2026-10-22T06:32:15Z | Authenticated MCP request buffering lacked a body limit before v2.6.0
+       desc: ## Maintainer verified historical scope (2026-10-18)  Accepted as an already-fixed historical authenticated request-body buffering issue. The source-confirmed affected range is >= 2.4.1, < 2.6.0; the first patched release is v2.6.0 under the shipped production engine/default configuration. This assessment supersedes the original report's claim that default v2.8.4 or v2.9.0 remains unbounded.  The 
+       vuln: github.com/0xJacky/Nginx-UI >= 2.4.1, < 2.6.0 -> None
+  ADV None high 2026-10-22T06:58:59Z | PUT /api/cert_sync writes attacker-controlled content to any nginx conf-tree path, no validation, reloads without nginx -t
+       desc: ## Summary The `PUT /api/cert_sync` endpoint writes attacker-chosen content to an attacker-named path anywhere under the Nginx configuration tree and then reloads Nginx, with no validation of the file content and no `nginx -t` syntax check before the reload. Any authenticated principal reaches it — including a default password-only (non-2FA) user and a write-scoped service token — because the rout
+       vuln: github.com/0xJacky/Nginx-UI < 2.9.0 -> None
+  ADV CVE-2026-161185 high 2026-10-22T06:59:01Z | TestHealthCheck (POST /api/site_navigation/test_health_check/:id) is an auth-only SSRF primitive with a response-body substring oracle, invocable by write-scope service tokens — sibling of fixed GHSA-
+       desc: ### Summary  The health-check test endpoint accepts a complete attacker-controlled HealthCheckConfig in the request body, replaces the probed URL with the attacker's target_url with no host/IP/port allowlist or redirect restriction, issues the request server-side with attacker-chosen method/headers/body, and returns success = ExpectedStatus-match && ExpectedText-substring-match plus the raw tran
+       vuln: github.com/0xJacky/Nginx-UI < 2.9.0 -> None
+  ADV None medium 2026-10-22T06:59:10Z | Nginx log advanced-indexing toggle and destructive index rebuild lack interactive secure-session step-up
+       desc: ## Summary The nginx-log advanced-indexing controls — `POST /api/nginx_log/settings/advanced_indexing/enable|disable` and `POST /api/nginx_log/index/rebuild` — have no interactive secure-session (OTP/passkey) step-up. The enable/disable routes persist an indexing setting and start/stop background services; the rebuild route launches a destructive full re-index that first calls `DestroyAllIndexes`.
+       vuln: github.com/0xJacky/Nginx-UI < 2.9.0 -> None
+  ADV None medium 2026-11-12T09:38:28Z | Full backup exports expose reusable interactive login sessions to management credentials
+       desc: ### Summary  An `api:write` service token can export a full backup. Before 2.9.1, the application database inside that backup included still-active interactive login sessions. Replaying an exported, still-active session gives the holder an interactive administrator session, which reaches routes that service tokens are denied (user and token management, 2FA, protected settings). Accounts with an 
+       vuln: github.com/0xJacky/Nginx-UI < 2.9.1 -> None
+  ADV None medium 2026-11-12T09:38:22Z | Unauthenticated dependency inventory + version disclosure via `/api/licenses*`
+       desc: ### Summary  **Privilege required:** **none - unauthenticated.**  `GET /api/licenses`, `/api/licenses/backend`, `/api/licenses/frontend`, and `/api/licenses/stats` return the full Go-module dependency list and component/version inventory of the running nginx-ui **with no authentication**. The `/licenses` group is attached to the bare `/api` root group, which carries only `IPWhiteList()` - and that
+       vuln: github.com/0xJacky/Nginx-UI < 2.9.1 -> None
+  ADV None medium 2026-10-22T06:59:12Z | Self-check fix endpoint rewrites live nginx.conf without interactive secure-session step-up
+       desc: ## Summary `POST /api/self_check/:name/fix` triggers a self-check remediation that rewrites the live nginx.conf entry file on disk. The route carries no interactive secure-session (OTP/passkey) step-up, even though every other configuration-to-disk writer in Nginx-UI (settings, config, sites, streams) is gated by `RequireSecureSession`. A 2FA-enabled administrator session (or a leaked/stolen JWT) 
+       vuln: github.com/0xJacky/Nginx-UI < 2.9.0 -> None
+  ADV None high 2026-10-22T06:59:02Z | WebSocket short tokens still authenticate the HTTP MCP endpoint (incomplete fix of GHSA-gp79-j356-rr7m)
+       desc: **Class**: authentication bypass (CWE-287 improper authentication) — incomplete fix of GHSA-gp79-j356-rr7m  ## Details  Repository `0xJacky/nginx-ui`, file `mcp/router.go` lines 87–91 (`mcpAuthRequired`), unfixed at HEAD `d875dbd2` (v2.8.4). A second authentication middleware still accepts a 16-character WebSocket short token as an HTTP `Authorization: Bearer` credential on `POST /mcp` and `POST /
+       vuln: github.com/0xJacky/Nginx-UI < 2.9.0 -> None
+  ADV None high 2026-10-22T06:59:04Z | OTP secure-session step-up missing on system/restart, core-upgrade websocket, and upstream socket PUT (follow-up to GHSA-h246-wpgf-vmq5)
+       desc: ## Note on a duplicate report  I opened an earlier report on this same issue a short time ago under a secondary account (`apskedenap`) that I use for throwaway testing. Please disregard that one and treat this submission as the canonical one for credit purposes.  ## Summary  GHSA-h246-wpgf-vmq5 fixed a missing `middleware.RequireSecureSession()` wrapper on the `api/cluster` router and explicitly l
+       vuln: github.com/0xJacky/Nginx-UI < 2.9.0 -> None
+  ADV None high 2026-10-22T06:59:05Z | Controller node proxy bypasses secure-session step-up for cross-node administrative actions
+       desc: ### Summary  An authenticated user can add X-Node-ID to a request and make the controller proxy it to a registered peer node before the controller executes the route's RequireSecureSession middleware. The peer accepts the signed request as a trusted node principal, so a fresh OTP/passkey secure-session proof is not required. This lets an authenticated MFA-enabled user invoke sensitive peer-node mu
+       vuln: github.com/0xJacky/Nginx-UI < 2.9.0 -> None
+  ADV None high 2026-10-22T06:59:07Z | Nginx UI's restore endpoint accepts write-scoped service tokens and its interactive-admin denylist misses it, converting a service token into a persistent interactive administrator via a crafted porta
+       desc: ### Summary  **All evidence, reproduction steps, and scripts in the report were verified against a real running instance. Nothing is fabricated or synthetic; every verdict is backed by captured output from an actual deployment.**  Nginx UI's own remediation for GHSA-rg7q (commit `cb27607c`) declares the invariant that service tokens (`nui_pat_…` API tokens with `api:read`/`api:write` scopes) mus
+       vuln: github.com/0xJacky/Nginx-UI < 2.9.0 -> None
+  ADV None high 2026-09-30T00:18:32Z | WebSocket short tokens can access management APIs and renew after logout
+       desc: ### Summary Short tokens intended for WebSocket authentication are also accepted by the general AuthRequired middleware on management HTTP routes. A party who obtains a valid short token can therefore use it as an explicit Authorization credential on HTTP APIs.  Since v2.3.6, POST /api/token/short issues standalone short-token rows that are not associated with the parent JWT row. Logging out wi
+       vuln: github.com/0xJacky/Nginx-UI >= 2.1.10 -> None
+  ADV None high 2026-09-30T00:23:34Z | Write-scoped service tokens could mutate administrator accounts
+       desc: ## Summary  Nginx UI service tokens with `api:write` scope were allowed through the secure-session middleware for API automation. The user-management mutation routes relied on that middleware but did not additionally require an interactive administrator. A holder of a write-scoped service token could therefore create, modify, delete, or recover users and obtain persistent administrator access.  Re
+       vuln: github.com/0xJacky/Nginx-UI >= 2.5.3, <= 2.6.1 -> None
+  ADV None high 2026-09-30T00:24:52Z | MCP parser differential allows read-scoped tokens to invoke write tools
+       desc: ## Summary  Nginx UI used a separate JSON parse in the MCP authorization middleware to decide whether a request required `mcp:write` scope and an interactive user's secure session. Parse failures were treated as non-sensitive, while the downstream MCP server could still decode and dispatch the first valid JSON value. An authenticated caller could therefore append trailing garbage or another JSON v
+       vuln: github.com/0xJacky/Nginx-UI >= 2.4.1, <= 2.6.1 -> None
+  ADV CVE-2026-107804 medium 2026-09-29T23:59:31Z | Bundled reverse proxy can bypass IP allowlists and enable shared login lockout
+       desc: ## Summary  In Nginx UI versions 2.2.0 through 2.5.x, the official bundled reverse-proxy topology did not preserve the external client identity used by Gin. The backend treated the local proxy peer as the client because no trusted proxy was configured, while the proxy supplied the actual address in forwarding headers.  ## Impact  This has two distinct effects in bundled-proxy deployments:  * **IP 
+       vuln: github.com/0xJacky/Nginx-UI >= 2.2.0, < 2.6.0 -> None
+  ADV CVE-2026-107805 high 2026-09-30T00:06:47Z | Unauthenticated signed-request body staging can exhaust temporary storage
+       desc: ## Summary  In Nginx UI versions 2.5.0 through 2.5.x, the node-signature authentication path staged an attacker-controlled request body in a temporary file and synchronized it to disk before validating the body digest and cryptographic signature. An unauthenticated remote client that can reach the API can provide syntactically valid signature metadata and cause storage and I/O consumption before t
+       vuln: github.com/0xJacky/Nginx-UI >= 2.5.0, < 2.6.0 -> None
+  ADV None medium 2026-09-30T00:07:49Z | Demo-mode stored health checks could reach attacker-selected network targets
+       desc: ## Summary  Nginx UI's Demo-mode guard blocked the direct health-check test endpoint, but the stored health-check mutation routes remained available to authenticated Demo users. A Demo user could save an attacker-selected target and cause the server to perform health checks from the Nginx UI host. The later sync route exposed the same capability for synchronized health-check configuration.  The or
+       vuln: github.com/0xJacky/Nginx-UI >= 2.2.0, <= 2.6.1 -> None
+  ADV None medium 2026-09-30T00:09:18Z | Read-scoped service tokens could disclose stored infrastructure credentials
+       desc: ## Summary  Several read APIs returned stored credentials to any caller holding an `api:read` service token. The affected responses included DNS provider secrets, ACME External Account Binding credentials, and S3-compatible backup credentials. These values are needed by Nginx UI internally, but exposing them to non-interactive automation credentials exceeded the intended read scope.  ## Impact  An
+       vuln: github.com/0xJacky/Nginx-UI >= 2.5.3, <= 2.6.1 -> None
+  ADV None medium 2026-08-12T06:08:39Z | External notification test requests lacked interactive secure-session enforcement
+       desc: ## Summary  The external notification test endpoint accepted an authenticated request and sent a fixed-format notification POST to the caller-supplied notification endpoint. Configuring self-hosted and private notification services is an intentional administrator feature, but this test operation and notifier configuration mutations were not restricted to an interactive administrator or a verified 
+       vuln: github.com/0xJacky/Nginx-UI >= 2.1.15, <= 2.5.6 -> None
+  ADV None medium 2026-09-30T00:10:04Z | Passkey session identifiers could collide with shared cache entries
+       desc: ## Summary  Passkey completion endpoints accepted a client-supplied session identifier and used it directly as a key in Nginx UI's shared in-memory cache. Some passkey flows stored temporary WebAuthn session data under bare UUID keys, while other subsystems used predictable keys in the same cache. A crafted identifier could consume an entry owned by another subsystem and reach an unsafe type asser
+       vuln: github.com/0xJacky/Nginx-UI >= 2.5.0, <= 2.6.1 -> None
+  ADV CVE-2026-107809 high 2026-08-12T02:42:55Z | Nginx-UI AuthRequired token cookie fallback enables CSRF against management APIs
+       desc: # Nginx-UI AuthRequired token cookie fallback enables CSRF against management APIs  ## Summary Nginx-UI v2.4.3 stores the API JWT in a browser cookie named `token` and the `AuthRequired` middleware accepts that cookie as an authentication source. Because management endpoints are protected by `AuthRequired` and do not enforce a universal CSRF token or Origin/Referer check, a remote attacker can 
+       vuln: github.com/0xJacky/Nginx-UI >= 2.0.0, < 2.5.0 -> None
+  ADV CVE-2026-107813 high 2026-08-12T02:42:28Z | Incomplete fix of GHSA-5v7c-xpfp-p65m - the api/cluster router (node CRUD, cluster-wide reload/restart
+       desc: ## Summary  Incomplete fix of GHSA-5v7c-xpfp-p65m: the secure-session (OTP step-up) requirement added to the nginx, cert, dns, backup, site, and stream mutation routers was not applied to the parallel api/cluster router, so cluster node management and cluster-wide nginx reload/restart run with only a JWT and no step-up. An authenticated user whose JWT is stolen or persisted, but who does not hold 
+       vuln: github.com/0xJacky/Nginx-UI >= 2.0.0, < 2.5.0 -> None
+  ADV None low 2026-08-12T02:41:23Z | 0xJacky/nginx-ui Backup Restore ZIP Symlink Handling Can Pollute Nginx Configuration Directory
+       desc: ## Summary 0xJacky/nginx-ui v2.4.3 contains a candidate backup-restore symlink handling vulnerability affecting Nginx configuration restoration. The restore process permits ZIP symlink entries that point to absolute paths under the Nginx configuration or modules directories, creates those symlinks in the temporary restore tree, and later copies them into the real Nginx configuration directory whe
+       vuln: github.com/0xJacky/Nginx-UI >= 2.0.0, < 2.5.0 -> None
+  ADV None high 2026-07-29T09:56:37Z | Static node secret grants full unauthenticated admin (user creation + terminal RCE) — still present in 2.4.2
+       desc: > # ⚠️ CRITICAL — UPGRADING DOES NOT REMEDIATE THIS. YOU MUST ROTATE SECRETS. > > **If your nginx-ui instance EVER ran a version `<= 2.3.6`, assume its `node.secret`, > `app.jwt_secret`, and backup encryption key are ALREADY COMPROMISED — even if you have > since upgraded to 2.4.2.** > > These secrets were disclosed by prior vulnerabilities (**CVE-2026-27944**, *fully > unauthenticated*, `<
+       vuln: github.com/0xJacky/Nginx-UI >= 2.0.0, < 2.5.0 -> None
+  ADV CVE-2026-107811 high 2026-08-12T02:42:16Z | 0xJacky/nginx-ui /api/nodes Leaks Cluster Node Tokens and Allows Cross-Node Impersonation as initUser
+       desc: Summary 0xJacky/nginx-ui contains a high-severity trust-boundary failure between ordinary users and cluster node credentials. The source code shows that cluster node list and detail endpoints are reachable by ordinary authenticated users and return node objects containing the token field.  That same token is also used as the X-Node-Secret shared credential for node-to-node authentication. When 
+       vuln: github.com/0xJacky/Nginx-UI >= 2.0.0, < 2.5.0 -> None
+  ADV CVE-2026-107812 high 2026-08-12T02:43:32Z | Self-upgrade runs an unsigned binary verified only by a same-origin digest (CWE-494) → RCE via a compromised mirror or MITM
+       desc: ## Summary The self-upgrade downloads the release binary and its checksum (`*.tar.gz` and `*.tar.gz.digest`) through the SAME endpoint (`version.GetUrl()`, which is `github_proxy` or, by default, the project's `cloud.nginxui.com` mirror), and verifies the binary ONLY by comparing it to that digest: `digestFileContent == DigestSHA512(tarName)`. Both the binary and the digest come from the same
+       vuln: github.com/0xJacky/Nginx-UI >= 2.0.0, < 2.5.0 -> None
+  ADV CVE-2026-84316 high 2026-07-17T03:02:34Z | nginx config directive denylist (ValidateConfigFile) is bypassable via same-line ";" separation → authenticated directive injection (RCE on the official image)
+       desc: ## Summary `config.ValidateConfigFile` is the security control that blocks dangerous nginx directives (`js_*`, `perl_*`, `load_module` of njs/perl modules, `user root`). Its directive scanner is bypassable: it splits the config by newlines and inspects only the FIRST token of each line, but nginx separates directives with `;`, not newlines. Putting a benign directive first and the blocked dir
+       vuln: github.com/0xJacky/Nginx-UI <= 2.3.11 -> None
+  ADV CVE-2026-84317 high 2026-07-17T03:02:37Z | MCP nginx_config_add skips config directive validation → authenticated nginx directive injection (RCE on the official image)
+       desc: ## Summary `internal/config/validation.go` (`ValidateConfigFile`) is a security control that blocks dangerous nginx directives — `js_*`, `perl_*`, `load_module` of the njs/perl modules, and `user root`. It is enforced on three of the four config-write paths: `api/config/add.go`, `api/config/modify.go`, and `mcp/config/config_modify.go`. The fourth path — the MCP tool `nginx_config_add` (`mcp/
+       vuln: github.com/0xJacky/Nginx-UI <= 2.3.11 -> None
+  ADV CVE-2026-107808 high 2026-08-12T02:43:12Z | Authentication bypass: password login does not enforce a passkey-only second factor (2FA bypass)
+       desc: # ADVISORY METADATA FIELDS  - **Ecosystem:** Go - **Package name:** `github.com/0xJacky/nginx-ui` - **Affected versions:** `<= 2.3.11` (confirmed present on the production `main` branch @ `6c86e5a59454890a7ff2417540324857e966990d`, 2026-05-17). *Set the exact upper bound from the Releases page — the issue is present on `main`.* - **Patched versions:** None - **Severity:** High - **CVSS v3.1
+       vuln: github.com/0xJacky/Nginx-UI >= 2.0.0, < 2.5.0 -> None
+  ADV CVE-2026-84315 high 2026-07-17T03:02:25Z | Nginx UI OTP secure-session step-up is missing on sensitive mutation routes
+       desc: # Nginx UI OTP secure-session step-up is missing on sensitive mutation routes  Report key: `GITHUB_NGINX_UI_MISSING_SECURE_SESSION_STEP_UP_20260613`  Reporter: Jagadesh Achanta  Target: `0xJacky/nginx-ui`  Affected version / commit tested: - App version: `2.3.10` - Commit: `4948fba8744e82c3d7003f68ee164e9f49421066` - Disclosure channel: GitHub Private Vulnerability Reporting - Credential reference
+       vuln: github.com/0xJacky/Nginx-UI <= 2.3.10 -> None
+  ADV CVE-2026-107806 critical 2026-08-12T02:40:40Z | Authenticated Remote Code Execution via Backup Restore App Config Overwrite
+       desc: ## Summary  An authenticated nginx-ui administrator with an active secure session can call `POST /api/restore`, upload a forged portable or encrypted backup, restore `app.ini`, overwrite protected nginx command settings such as `TestConfigCmd`, and then trigger command execution with `POST /api/nginx/test`.  This was validated on nginx-ui `2.3.11 2(523) 6c86e5a5` in the local Docker container 
+       vuln: github.com/0xJacky/Nginx-UI >= 2.3.8, < 2.5.0 -> None
+  ADV None high 2026-08-12T02:40:55Z | Post-Authentication RCE via Backup Restore Overwriting Command Execution Settings
+       desc: ## Summary  The backup restore handler at `internal/backup/restore.go` copies attacker-controlled `app.ini` content to disk without validating or sanitizing individual settings fields. Five command execution sinks read their executables from `app.ini` settings: `TestConfigCmd`, `ReloadCmd`, `RestartCmd`, `logrotate CMD`, and `terminal StartCmd`. The `logrotate CMD` is auto-triggered on a configu
+       vuln: github.com/0xJacky/Nginx-UI >= 2.0.0, < 2.5.0 -> None
+  ADV CVE-2026-84319 high 2026-07-17T03:02:40Z | MCP configuration tools bypass restricted directive validation and allow secondary authenticated users to execute NJS in Nginx worker context
+       desc: ## Summary  The regular HTTP configuration API rejects restricted Nginx directives such as `load_module`, `js_import`, and `js_content`.  However, the MCP configuration interface allows a secondary authenticated user to write and apply equivalent restricted configuration content. In the lab, this allowed the user to load `ngx_http_js_module.so`, import attacker-controlled JavaScript, reload Ng
+       vuln: github.com/0xJacky/Nginx-UI 2.x dev branch / tested local build -> None
+  ADV CVE-2026-84318 high 2026-07-17T03:02:43Z | MCP `nginx_config_add` Bypasses Directive Validation — Authenticated RCE
+       desc: ### Summary  The MCP tool `nginx_config_add` writes nginx configuration files to disk and triggers an nginx reload without calling `config.ValidateConfigFile`. The identical flow in the REST API (`POST /api/configs`) does call that function and correctly rejects dangerous directives. An authenticated attacker can exploit this gap to write config files containing any blocked directive (`perl`, `j
+       vuln: github.com/0xJacky/nginx-ui >= v2.0.0-rc.6 -> None
+  ADV CVE-2026-84320 medium 2026-07-17T03:02:46Z | Auto backup name allows path traversal outside validated storage path
+       desc: # Nginx UI auto backup name allows path traversal outside the validated storage path  ## Summary  Nginx UI validates `backup_path` and `storage_path` against the administrator-defined `backup.GrantedAccessPath` boundary, but the final auto-backup output filename is built from the user-controlled auto-backup `name` without stripping path separators or `..` components.  An authenticated user who can
+       vuln: github.com/0xJacky/Nginx-UI <= 2.3.10 -> None
+  ADV CVE-2026-84312 high 2026-07-17T03:02:16Z | Casdoor SSO callback uses a constant `state` parameter (login CSRF)
+       desc: ## Summary  In the Casdoor SSO flow, the OAuth `state` parameter is hard-coded to `settings.CasdoorSettings.Application` — a value identical for every user and every login. The callback handler accepts whatever `state` the client sends without comparing it to anything stored in the user agent, enabling a login-CSRF: an attacker can force the victim's browser to authenticate as the *attacker*.  ## 
+       vuln: Nginx-UI <= v2.3.9 -> None
+  ADV CVE-2026-84313 high 2026-07-17T03:02:28Z | TOTP / passkey enrolment requires no re-authentication, enabling persistent account takeover
+       desc: ## Summary  Endpoints that bind a TOTP secret (`POST /api/otp_enroll`) or register a WebAuthn passkey (`POST /api/finish_passkey_register`) for the *current* user require only a valid JWT. There is no current-password re-prompt and the routes are explicitly registered **outside** the `RequireSecureSession()` group. With only a stolen JWT, an attacker can attach their own second factor to the victi
+       vuln: Nginx-UI <= v2.3.9 -> None
+  ADV None critical 2026-08-12T02:41:06Z | [Incomplete fix for CVE-2026-42238] Remote Code Execution via `/api/restore`
+       desc: ### Summary The v2.3.8 patch for CVE-2026-42238 only added authentication middleware (`AuthRequired + RequireSecureSession + EncryptedForm`) to `POST /api/restore`. The underlying primitive — `restoreNginxUIConfig` `copyFile`s the attacker-supplied `app.ini` straight over `/etc/nginx-ui/app.ini` with no validation, the planted `[nginx] ReloadCmd` is then read into `exec.Command("/bin/sh", "-c", …
+       vuln: github.com/0xJacky/Nginx-UI >= 2.0.0, < 2.5.0 -> None
+  ADV None critical 2026-08-12T02:42:04Z | Node Secret Leaked in nginx Access Logs via Query String Authentication
+       desc: ## Summary  `isTrustedNodeRequest()` in `internal/middleware/websocket_origin.go` accepts the cluster node secret via the URL query string parameter `node_secret`. Because nginx-ui is the application that manages nginx — and nginx logs all requests including query strings to its access log by default — the secret is written in plaintext to a log file that nginx-ui itself exposes via its own
+       vuln: github.com/0xJacky/Nginx-UI >= 2.0.0, < 2.5.0 -> None
+  ADV CVE-2026-84321 medium 2026-07-17T03:05:39Z | Standalone short tokens survive administrative revocation in cache and authenticate again after account re-enable
+       desc: ### Summary Standalone short tokens issued for WebSocket and explicit-token authentication can survive administrative revocation in cache. If the same account is later re-enabled before the cache entry expires, the deleted short token becomes valid again.  ### Details `GenerateShortToken()` creates an `AuthToken` row that contains only `ShortToken` and no long `Token`. `DeleteUserTokens()` rem
+       vuln: github.com/0xJacky/Nginx-UI <= 2.4.0 -> None
+  ADV CVE-2026-84360 high 2026-07-17T03:05:46Z | OTP secure-session step-up can be bypassed via MCP configuration tools
+       desc: ### Summary An OTP-enabled authenticated user who cannot use the HTTP configuration mutation endpoints without a valid secure session can still mutate Nginx configuration through `/mcp` and `/mcp_message` using only ordinary authentication.  ### Details The HTTP configuration mutation surface is explicitly grouped behind `middleware.RequireSecureSession()`. By contrast, the MCP endpoints are e
+       vuln: github.com/0xJacky/Nginx-UI <= 2.4.0 -> None
+  ADV CVE-2026-107810 high 2026-08-12T02:41:35Z | Backup restore follows crafted symlinks into the live Nginx configuration path before restore flags are applied
+       desc: ### Summary An authenticated user who can create and restore a backup can craft a valid backup archive that causes the restore staging process to write attacker-controlled files into the live Nginx configuration path even when both `restore_nginx` and `restore_nginx_ui` are set to `false`.  ### Details The restore flow always extracts the outer archive, verifies the manifest, decrypts `nginx-u
+       vuln: github.com/0xJacky/Nginx-UI >= 2.0.0, < 2.5.0 -> None
+  ADV None high 2026-08-12T02:40:11Z | Nginx-UI: Authenticated RCE via Backup Restore Leads to Root Shell
+       desc: ## Summary   A chain of five design flaws in Nginx-UI v2.3.8 allows an attacker with a valid session — including a **compromised account, phished credential, or malicious insider** — to achieve **full remote code execution as root**. No administrator interaction is required beyond the attacker's own session.   The attack works as follows: the backup manifest signature scheme is cryptographical
+       vuln: github.com/0xJacky/Nginx-UI >= 2.0.0, < 2.5.0 -> None
+  ADV CVE-2026-84314 medium 2026-07-17T03:02:21Z | Account Takeover via Missing `RequireSecureSession` on User Management Endpoint
+       desc: ### Summary `POST /api/users/:id` allowed an authenticated user whose own account has two-factor authentication (TOTP or passkey) enrolled to change any other user's password without `RequireSecureSession` (2FA verification). In contrast, the self password change endpoint `POST /api/user/password` correctly requires `RequireSecureSession` from that account. This inconsistency let anyone holding su
+       vuln: github.com/0xJacky/Nginx-UI < 2.4.1 -> None
+  ADV CVE-2026-44015 high 2026-04-22T11:15:44Z | Server-Side Request Forgery (SSRF) via Cluster Proxy Middleware Allows Access to Internal Services
+       desc: ### Summary  An authenticated user can perform Server-Side Request Forgery (SSRF) by creating a cluster node pointing to an arbitrary internal URL and then sending API requests with the `X-Node-ID` header. The Proxy middleware forwards these requests to the attacker-specified internal address, bypassing network segmentation and enabling access to services bound to localhost or internal networks.
+       vuln: github.com/0xJacky/nginx-ui <= 2.3.4 -> None
+  ADV None high 2026-08-12T02:40:24Z | Authenticated Admin → OS RCE via Backup Restore Bypassing `protected` Settings Controls in nginx-ui
+       desc: **Product:** nginx-ui **Repository:** `0xJacky/nginx-ui` (branch: `dev`) **Vulnerability Class:** Security Control Bypass → OS Command Injection (CWE-78 / CWE-284) **CVSS v3.1 Score:** 7.2 High — AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H **Affected Component:** `POST /api/restore`, `internal/backup/restore.go`, `internal/nginx/exec.go` **Status:** NOT FIXED in current dev branch (`7864e378`, 2026-0
+       vuln: github.com/0xJacky/Nginx-UI >= 2.0.0, < 2.5.0 -> None
+  ADV CVE-2026-107807 high 2026-08-12T02:41:49Z | Node Secret Credential Exposure via URL Query Parameter in nginx-ui
+       desc: **Product:** nginx-ui **Repository:** `0xJacky/nginx-ui` (branch: `dev`) **Vulnerability Class:** Sensitive Credential Exposure in URL / CWE-598 / CWE-312 **CVSS v3.1 Score:** 8.8 High — AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:N **Affected Component:** `internal/middleware/middleware.go`, `internal/middleware/websocket_origin.go`, cluster configuration  ---  ## 1. Vulnerability Summary  nginx-
+       vuln: github.com/0xJacky/Nginx-UI >= 2.0.0, < 2.5.0 -> None
+  ADV CVE-2026-42238 critical 2026-04-27T03:04:38Z | Unauthenticated Remote Code Execution via Backup Restore in nginx-ui
+       desc: **Product:** nginx-ui **Repository:** `0xJacky/nginx-ui` (branch: `dev`) **Vulnerability Class:** Authentication Bypass → Arbitrary File Write → OS Command Injection **Affected Component:** `POST /api/restore`  ---  ## 1. Vulnerability Summary  nginx-ui exposes a backup restore endpoint (`POST /api/restore`) that is **completely unauthenticated** during the first 10 minutes after process 
+       vuln:  < 2.3.8 -> None
+  ADV CVE-2026-42220 medium 2026-04-27T03:04:57Z | Authenticated settings disclosure exposes node.secret and enables trusted-node authentication abuse, backup exfiltration, and restore-based nginx-ui state rollback
+       desc: ## Summary An authenticated user can call `GET /api/settings` and retrieve sensitive configuration values, including `node.secret`. The same `node.secret` is accepted by `AuthRequired()` through the `X-Node-Secret` header (or `node_secret` query parameter), causing the request to be treated as authenticated via the trusted-node path and associated with the init user. In my local reproduction on 
+       vuln: nginx-ui <= v2.3.6 -> None
+  ADV CVE-2026-42221 high 2026-04-27T03:03:27Z | Unauthenticated First-Run Installer Allows Remote Initial Admin Claim
+       desc: ### Summary An unauthenticated network attacker can claim the initial administrator account on a fresh `nginx-ui` instance during the first-run setup window. The public `/api/install` endpoint is reachable without authentication, and the request-encryption flow only protects payload confidentiality in transit; it does not authenticate who is allowed to perform installation. A remote attacker who 
+       vuln: github.com/0xJacky/Nginx-UI >= 2.0.0, <= 2.3.5 -> None
+  ADV CVE-2026-42222 high 2026-04-27T03:05:23Z | Unauthenticated first-boot instance claim via POST /api/install allows remote bootstrap takeover
+       desc: ## Summary  An unauthenticated bootstrap takeover exists in `nginx-ui` during the initial installation window exposed by `POST /api/install`.  When the instance is still uninitialized, `POST /api/install` is reachable without authentication and accepts attacker-controlled bootstrap data. The handler sets the application's JWT secret, the node secret, the certificate email, and the initial admi
+       vuln: nginx-ui 2.3.5  -> None
+  ADV CVE-2026-33027 medium 2026-03-28T03:19:28Z | Improper Path Validation Allows Recursive Deletion of the Nginx Configuration Directory
+       desc: ## Summary The nginx-ui configuration improperly handles URL-encoded traversal sequences. When specially crafted paths are supplied, the backend resolves them to the base Nginx configuration directory and executes the operation on the base directory (/etc/nginx). In particular, this allows an authenticated user to remove the entire `/etc/nginx` directory, resulting in a partial Denial of Service.
+       vuln: /0xJacky/nginx-ui  < = 2.3.3 -> None
+  ADV CVE-2026-33026 critical 2026-03-28T03:19:56Z | nginx-ui Backup Restore Allows Tampering with Encrypted Backups
+       desc: ## Summary The `nginx-ui` backup restore mechanism allows attackers to tamper with encrypted backup archives and inject malicious configuration during restoration.  ## Details The backup format lacks a trusted integrity root. Although files are encrypted, the encryption key and IV are provided to the client and the integrity metadata (`hash_info.txt`) is encrypted using the same key. As a resu
+       vuln: /0xJacky/nginx-ui  < = 2.3.3 -> None
+  ADV CVE-2026-33028 high 2026-03-28T03:20:16Z | Race Condition Leads to Persistent Data Corruption and Service Collapse
+       desc: ### Summary The `nginx-ui` application is vulnerable to a **Race Condition**. Due to the complete absence of synchronization mechanisms (Mutex) and non-atomic file writes, concurrent requests lead to the severe corruption of the primary configuration file (`app.ini`). This vulnerability results in a persistent Denial of Service (DoS) and introduces a non-deterministic path for **Remote Code Execu
+       vuln: /0xJacky/nginx-ui  < = 2.3.3 -> None
+       vuln: github.com/uozi-tech/cosy < 1.30.0 -> None
+  ADV CVE-2026-33029 medium 2026-03-28T03:20:34Z | DoS via Negative Integer Input in Logrotate Interval
+       desc: ### Summary An input validation vulnerability in the logrotate configuration allows an authenticated user to cause a complete Denial of Service (DoS). By submitting a negative integer for the rotation interval, the backend enters an infinite loop or an invalid state, rendering the web interface unresponsive.  ### Details The vulnerability exists in the handler for the POST /api/settings endpoi
+       vuln: /0xJacky/nginx-ui  < = 2.3.3 -> None
+  ADV CVE-2026-33030 high 2026-03-28T03:20:53Z | Unencrypted Storage of DNS API Tokens and ACME Private Keys
+       desc: ## Summary  Nginx-UI contains an Insecure Direct Object Reference (IDOR) vulnerability that allows any authenticated user to access, modify, and delete resources belonging to other users. The application's base `Model` struct lacks a `user_id` field, and all resource endpoints perform queries by ID without verifying user ownership, enabling complete authorization bypass in multi-user environment
+       vuln: https://github.com/0xJacky/nginx-ui v2.3.3 -> None
+  ADV CVE-2026-33031 high 2026-04-18T12:09:40Z | Disabled users retain full API access through previously issued bearer tokens
+       desc: ### Summary  A user who was disabled by an administrator can use previously issued API tokens for up to the token lifetime. In practice, disabling a compromised account does not actually terminate that user’s access, so an attacker who already stole a JWT can continue reading and modifying protected resources after the account is marked disabled.  Since tokens can be used to create new account
+       vuln: /0xJacky/nginx-ui < 2.3.3 -> None
+  ADV CVE-2026-42223 medium 2026-04-27T03:08:37Z | Settings API Exposes Protected Secrets
+       desc: ### Summary The `GetSettings` API handler (`api/settings/settings.go:24-65`) serializes all settings structs to JSON and returns them to authenticated users. Many sensitive fields are tagged with `protected:"true"` - however, this tag is only enforced during writes (via `ProtectedFill` in `SaveSettings`) and is completely ignored during reads. This exposes 40+ protected fields including `JwtSecre
+       vuln: nginx-ui <= 2.3.7 -> None
+  ADV CVE-2026-33032 critical 2026-03-28T03:22:26Z | Unauthenticated MCP Endpoint Allows Remote Nginx Takeover
+       desc: ### Summary The nginx-ui MCP (Model Context Protocol) integration exposes two HTTP endpoints: `/mcp` and `/mcp_message`. While `/mcp` requires both IP whitelisting and authentication (`AuthRequired()` middleware), the `/mcp_message` endpoint only applies IP whitelisting - and the default IP whitelist is empty, which the middleware treats as "allow all". This means any network attacker can invoke 
+       vuln: nginx-ui all versions -> None
+  ADV CVE-2026-34403 high 2026-04-18T12:10:06Z | Cross-Site WebSocket Hijacking (CSWSH) via missing origin validation on all WebSocket endpoints
+       desc: ## Summary  All WebSocket endpoints in nginx-ui use a gorilla/websocket Upgrader with CheckOrigin unconditionally returning true, allowing Cross-Site WebSocket Hijacking (CSWSH). Combined with the fact that authentication tokens are stored in browser cookies (set via JavaScript without HttpOnly or explicit SameSite attributes), a malicious webpage can establish authenticated WebSocket connection
+       vuln: github.com/0xJacky/Nginx-UI <= 2.3.3 -> None
+  ADV CVE-2026-27944 critical 2026-03-05T13:48:56Z | Unauthenticated Backup Download with Encryption Key Disclosure
+       desc: ## Summary  The `/api/backup` endpoint is accessible without authentication and discloses the encryption keys required to decrypt the backup in the `X-Backup-Security` response header. This allows an unauthenticated attacker to download a full system backup containing sensitive data (user credentials, session tokens, SSL private keys, Nginx configurations) and decrypt it immediately.  ## Vulne
+       vuln: nginx-ui < 2.3.2 -> None
+  ADV None medium 2026-03-14T15:50:09Z | Critical Remote Code Execution (RCE) Vulnerability on Public Demo Instance
+       desc: **Affected Version(s)** Given that this is a *public demo instance*, the specific version is *unknown*, but it represents the *currently deployed public demo*.  ---  **Detailed Vulnerability Description** A *critical security vulnerability* exists on the official **Nginx UI** public demo instance: `https://demo.nginxui.com/#/profile`  The *web-based terminal/console* provided within this 
+       vuln: Nginx UI The currently deployed public demo instance. -> None
+  ADV CVE-2024-49366 medium 2024-10-21T15:36:52Z | The json field can construct a directory traversal payload, causing arbitrary files to be written
+       desc: ### Summary nginxui v2.0.0-beta.35 gets the value from the json field without verification, and can construct a vaule value in the form of ../../, thus constituting an arbitrary file write vulnerability.  ### Details Since nginxui does not check the nginx configuration file by default, the file content is controllable. We combine directory traversal to write or copy files in any path. #### on
+       vuln: internal/nginx/config_args.go#GetConfPath() <=v2.0.0-beta.35 -> None
+  ADV CVE-2024-49367 medium 2024-10-21T15:37:07Z | The log path can be controlled, leading to arbitrary file reading.
+       desc: ### Summary        The log path of nginxui is controllable. Combined with the directory traversal at /api/configs, the file name in any directory can be obtained, but so as to read the file content in a targeted manner.  ### Details       api/nginx/nginx_log.go <img width="951" alt="image" src="https://github.com/user-attachments/assets/1127ba73-05d2-4860-bc40-e1456ff8c405"> internal/nginx
+       vuln: api/config/list.go,api/nginx/nginx_log.go,internal/nginx/config_args.go. <=v2.0.0-beta.35 -> None
+  ADV CVE-2024-49368 high 2024-10-21T15:37:18Z | Unchecked logrotate settings lead to arbitrary command execution
+       desc: ### Summary     When nginxui configures logrotate, it does not verify the input and directly passes it to exec.Command, causing arbitrary command execution.  ### Details    internal/logrotate/logrotate.go <img width="1286" alt="image" src="https://github.com/user-attachments/assets/6eb7cdc1-27b8-4274-b5ac-1299c58f66fe"> Get the logrotate.cmd command from settings and pass it directly to exec
+       vuln: api/settings/settings.go,internal/logrotate/logrotate.go <=v2.0.0-beta.35 -> None
+  ADV CVE-2024-23828 high 2024-01-28T07:07:09Z | Authenticated RCE through injecting into the application config via CRLF
+       desc: ### Summary  Fix bypass to the following bugs  - https://github.com/0xJacky/nginx-ui/security/advisories/GHSA-pxmr-q2x3-9x9m - https://github.com/0xJacky/nginx-ui/security/advisories/GHSA-8r25-68wm-jw35  Allowing to inject directly in the `app.ini` via CRLF to change the value of `test_config_cmd` and `start_cmd` resulting in an Authenticated RCE  ### Impact Authenticated Remote executio
+       vuln:  < v2.0.0-beta.11 -> None
+  ADV CVE-2024-23827 high 2024-01-28T07:07:23Z | Arbitrary file write through the Import Certificate feature
+       desc: ### Summary  The Import Certificate feature allows arbitrary write into the system. The feature does not check if the provided user input is a certification/key and allows to write into arbitrary paths in the system.  https://github.com/0xJacky/nginx-ui/blob/f20d97a9fdc2a83809498b35b6abc0239ec7fdda/api/certificate/certificate.go#L72  ```go func AddCert(c *gin.Context) { 	var json struct {
+       vuln: write_file.go < v2.0.0-beta.11 -> None
+  ADV CVE-2024-22196 medium 2024-01-11T10:58:38Z | Authenticated (user role) SQL injection in `OrderAndPaginate` (GHSL-2023-270)
+       desc: ### Summary The [`OrderAndPaginate`](https://github.com/0xjacky/nginx-ui/blob/04bf8ec487f06ab17a9fb7f34a28766e5f53885e/model/model.go#L99C4) function is used to order and paginate data. It is defined as follows: ```go func OrderAndPaginate(c *gin.Context) func(db *gorm.DB) *gorm.DB { 	return func(db *gorm.DB) *gorm.DB { 		sort := c.DefaultQuery("order", "desc")  		order := fmt.Sprintf("`%s`
+       vuln: github.com/0xJacky/nginx-ui < v2.0.0.beta.8 -> None
+  ADV CVE-2024-22197 high 2024-01-11T10:59:01Z | Authenticated (user role) remote command execution by modifying `nginx` settings (GHSL-2023-269)
+       desc: ### Summary The `Home > Preference` page exposes a small list of nginx settings such as `Nginx Access Log Path` and `Nginx Error Log Path`. However, the API also exposes `test_config_cmd`, `reload_cmd` and `restart_cmd`. While the UI doesn't allow users to modify any of these settings, it is possible to do so by sending a request to the [API](https://github.com/0xJacky/nginx-ui/blob/04bf8ec487f06
+       vuln: github.com/0xJacky/nginx-ui < v2.0.0.beta.8 -> None
+  ADV CVE-2024-22198 high 2024-01-11T10:59:50Z | Authenticated (user role) arbitrary command execution by modifying `start_cmd` setting (GHSL-2023-268)
+       desc: ### Summary Nginx-UI is a web interface to manage Nginx configurations. It is vulnerable to arbitrary command execution by abusing the configuration settings.  ### Details The `Home > Preference` page exposes a list of system settings such as `Run Mode`, `Jwt Secret`, `Node Secret` and `Terminal Start Command`. The latter is used to specify the command to be executed when a user opens a termin
+       vuln: github.com/0xJacky/nginx-ui < v2.0.0.beta.8 -> None
+tree 404
+nvd 406 1283
