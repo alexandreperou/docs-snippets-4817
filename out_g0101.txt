@@ -1,0 +1,61 @@
+== g_run start 2027-01-01T19:16:13Z
+=== g_solve start 2027-01-01T19:16:13Z variants ['pw', 'patch', 'proxy'] cands 8
+VARIANT pw browser 159.0.8154.112
+RESP 200 https://g.hotkey.top/api/turnstile-config
+RESP 200 https://g.hotkey.top/api/announcement/latest
+RESP 401 https://g.hotkey.top/api/me
+RESP 302 https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit
+RESP 200 https://g.hotkey.top/api/announcement/latest
+RESP 200 https://g.hotkey.top/api/turnstile-config
+RESP 200 https://challenges.cloudflare.com/turnstile/v0/g/17ee31ac63b7/api.js
+RESP 200 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rch/lizsc/0x4AAAAAAHK_YMJD5It-MwD_/light/fbE/new/normal?lang=zh-cn
+RESP 200 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/fo/128595642:1798827013:RgFfzgoKdAbL6a1WTp_9vlrVhxtZdzYsu5PXjZsVuKY/a733db7ff94b3d9f/Cstd5gyODB
+RESP 200 blob:https://challenges.cloudflare.com/794e0fc3-5f27-41aa-9030-f3fe431f23c8
+RESP 401 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/pat/a733db7ff94b3d9f/1798830976452/c1b28d45fd11ff4f07bc01a03d486cb3ecbf5e4bd2b0ccf1a0afd24b5b80
+RESP 200 blob:https://challenges.cloudflare.com/794e0fc3-5f27-41aa-9030-f3fe431f23c8
+RESP 200 blob:https://challenges.cloudflare.com/794e0fc3-5f27-41aa-9030-f3fe431f23c8
+RESP 200 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/di/a733db7ff94b3d9f/1798830976461/CqlijO6CJOsSucMsHHUPaz1KDAEAb3BRIcX8L63fImz-fzMCfG3ddu1jwa89D
+RESP 200 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/fo/128595642:1798827013:RgFfzgoKdAbL6a1WTp_9vlrVhxtZdzYsu5PXjZsVuKY/a733db7ff94b3d9f/Cstd5gyODB
+RESP 200 blob:https://challenges.cloudflare.com/6a157954-00fd-46f9-83f5-f687c4dda4b5
+CLICK 0 6.1 {'x': 518.5, 'y': 650.96875, 'w': 314, 'h': 70}
+RESP 200 blob:https://challenges.cloudflare.com/6a157954-00fd-46f9-83f5-f687c4dda4b5
+RESP 200 blob:https://challenges.cloudflare.com/6a157954-00fd-46f9-83f5-f687c4dda4b5
+RESP 200 blob:https://challenges.cloudflare.com/6a157954-00fd-46f9-83f5-f687c4dda4b5
+RESP 200 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/fo/128595642:1798827013:RgFfzgoKdAbL6a1WTp_9vlrVhxtZdzYsu5PXjZsVuKY/a733db7ff94b3d9f/Cstd5gyODB
+CLICK 0 16.5 {'x': 518.5, 'y': 650.96875, 'w': 314, 'h': 70}
+RESP 200 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rchCkED6i-AXo3zswItoX5GG3RiulNSPyXUb1R_593Un7TXdluOzMdiH998HaYlGTnndgfIAz3OFVCA
+RESP 200 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/fo/128595642:1798827013:RgFfzgoKdAbL6a1WTp_9vlrVhxtZdzYsu5PXjZsVuKY/a733dbea19193d9f/Cl24c2Co7K
+RESP 200 blob:https://challenges.cloudflare.com/2b2e1e29-5596-4c4a-95aa-a1f35a153f59
+RESP 401 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/pat/a733dbea19193d9f/1798830993291/7d65bf18f775efa5c6f1f32c129f55e8ec5eff4e5c75a2f31bb6a1a5118b
+RESP 200 blob:https://challenges.cloudflare.com/2b2e1e29-5596-4c4a-95aa-a1f35a153f59
+RESP 200 blob:https://challenges.cloudflare.com/2b2e1e29-5596-4c4a-95aa-a1f35a153f59
+RESP 200 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/di/a733dbea19193d9f/1798830993295/CpGjSYSrGUg_a9A9l5ZMQvvDIsOXXGlS5-BREkhAW6CdFwIS1m5prE8wS6MTS
+RESP 200 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/fo/128595642:1798827013:RgFfzgoKdAbL6a1WTp_9vlrVhxtZdzYsu5PXjZsVuKY/a733dbea19193d9f/Cl24c2Co7K
+RESP 200 blob:https://challenges.cloudflare.com/a1cf2a23-7495-4036-9883-6cf20071c9b2
+CLICK 0 26.9 {'x': 518.5, 'y': 650.96875, 'w': 314, 'h': 70}
+RESP 200 blob:https://challenges.cloudflare.com/a1cf2a23-7495-4036-9883-6cf20071c9b2
+RESP 200 blob:https://challenges.cloudflare.com/a1cf2a23-7495-4036-9883-6cf20071c9b2
+RESP 200 blob:https://challenges.cloudflare.com/a1cf2a23-7495-4036-9883-6cf20071c9b2
+RESP 200 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/fo/128595642:1798827013:RgFfzgoKdAbL6a1WTp_9vlrVhxtZdzYsu5PXjZsVuKY/a733dbea19193d9f/Cl24c2Co7K
+CLICK 0 37.2 {'x': 518.5, 'y': 650.96875, 'w': 314, 'h': 70}
+RESP 200 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rchCtipozP0kUkyKc9b10kkSHAcJrfVxFpnKdR_1OYmcEsa8KvpJ_DQ62I7qSLi_O3l9RqRKmQRA5rO
+RESP 200 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/fo/128595642:1798827013:RgFfzgoKdAbL6a1WTp_9vlrVhxtZdzYsu5PXjZsVuKY/a733dc6bb8f23d9f/Cn9D5wg6-A
+RESP 200 blob:https://challenges.cloudflare.com/d0b781f8-03be-4b10-9b67-db8db24f046f
+RESP 401 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/pat/a733dc6bb8f23d9f/1798831014032/36e65ee96f8916ff241deb794b7bbbb4c8dc3fc6cee9db9403201723884e
+RESP 200 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/di/a733dc6bb8f23d9f/1798831014033/CtrulSYuem6FnwiZ46lVFNldJhp8mGIP2Md4G-e7sk2OuaAZeX-7GrJSyVpeg
+RESP 200 blob:https://challenges.cloudflare.com/d0b781f8-03be-4b10-9b67-db8db24f046f
+RESP 200 blob:https://challenges.cloudflare.com/d0b781f8-03be-4b10-9b67-db8db24f046f
+RESP 200 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/fo/128595642:1798827013:RgFfzgoKdAbL6a1WTp_9vlrVhxtZdzYsu5PXjZsVuKY/a733dc6bb8f23d9f/Cn9D5wg6-A
+RESP 200 blob:https://challenges.cloudflare.com/f9efd6f8-e8cf-41d9-9be1-c3215371004c
+CLICK 0 47.6 {'x': 518.5, 'y': 650.96875, 'w': 314, 'h': 70}
+RESP 200 blob:https://challenges.cloudflare.com/f9efd6f8-e8cf-41d9-9be1-c3215371004c
+RESP 200 blob:https://challenges.cloudflare.com/f9efd6f8-e8cf-41d9-9be1-c3215371004c
+RESP 200 blob:https://challenges.cloudflare.com/f9efd6f8-e8cf-41d9-9be1-c3215371004c
+RESP 200 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/fo/128595642:1798827013:RgFfzgoKdAbL6a1WTp_9vlrVhxtZdzYsu5PXjZsVuKY/a733dc6bb8f23d9f/Cn9D5wg6-A
+CLICK 0 57.9 {'x': 518.5, 'y': 650.96875, 'w': 314, 'h': 70}
+RESP 200 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rchCqUAPAc9yD0ddL3Q19-3tsGEntpsR7nogzexooHsIxTo23ZmC_YN_7nvFXF4kVJjg7kH449t3a7T
+RESP 200 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/fo/128595642:1798827013:RgFfzgoKdAbL6a1WTp_9vlrVhxtZdzYsu5PXjZsVuKY/a733dced4d0a3d9f/CrJBd6FpwZ
+RESP 200 blob:https://challenges.cloudflare.com/fbac2960-1d06-4e79-b725-1dde4d161400
+RESP 401 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/pat/a733dced4d0a3d9f/1798831034946/604c21152be17a753b3a9cd816664bc3bbaab0b9944745d758c7f9ad3bd8
+TOKEN pw 0 admin len=0 t=60.2 
+WIDGET_HTML <div id="login-turnstile-widget" style="min-height:66px;display:flex;align-items:center"><div><div></div><input type="hidden" name="cf-turnstile-response" id="cf-chl-widget-lizsc_response" value=""></div></div>
