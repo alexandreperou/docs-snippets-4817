@@ -4,3 +4,4 @@ LOGIN 'administrator'/'admin123' -> 400 {"detail":"账号或密码错误"} (shar
 LOGIN 'principal'/'principal123' -> 400 {"detail":"账号或密码错误"} (shard=2 elapsed=8)
 LOGIN 'employee'/'employee123' -> 400 {"detail":"账号或密码错误"} (shard=2 elapsed=12)
 LOGIN 'keyhub'/'keyhub' -> 400 {"detail":"账号或密码错误"} (shard=2 elapsed=15)
+== ts 2027-01-01T18:36:39Z done
