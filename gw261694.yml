@@ -1,0 +1,21 @@
+name: gw261694
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'gw261694_trigger.txt'
+permissions:
+  contents: write
+jobs:
+  gw261694:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: run
+        run: |
+          python3 gw261694.py > gw261694_out.txt 2>&1
+          git config user.email gw@example.com
+          git config user.name gw
+          git add gw261694_out.txt
+          git commit -m gw261694_out || true
+          git push || true
