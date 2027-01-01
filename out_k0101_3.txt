@@ -1,0 +1,4 @@
+V4 SHARD=3/6 creds=7 ts=2027-01-01T18:36:11Z
+LOGIN 'admin'/'123456' -> 429 {"detail":"登录失败次数过多，请 287 秒后再试"} (shard=3 elapsed=0)
+LOGIN 'administrator'/'administrator' -> 400 {"detail":"账号或密码错误"} (shard=3 elapsed=4)
+LOGIN 'principal'/'principal' -> 400 {"detail":"账号或密码错误"} (shard=3 elapsed=8)
