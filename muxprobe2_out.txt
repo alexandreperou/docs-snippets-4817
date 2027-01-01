@@ -1,0 +1,42 @@
+=== A. 47.88.78.218 hosts: http + https (unverified) + cert ===
+HTTP  claude.mux.la -> -1 server= loc= len=67 | RemoteDisconnected('Remote end closed connection without response')
+HTTPS claude.mux.la -> -1 server= len=93 | URLError(SSLError(1, '[SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1081)'))
+HTTP  c.mux.la -> -1 server= loc= len=67 | RemoteDisconnected('Remote end closed connection without response')
+HTTPS c.mux.la -> -1 server= len=93 | URLError(SSLError(1, '[SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1081)'))
+HTTP  vision.mux.la -> -1 server= loc= len=67 | RemoteDisconnected('Remote end closed connection without response')
+HTTPS vision.mux.la -> -1 server= len=93 | URLError(SSLError(1, '[SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1081)'))
+HTTP  use1.mux.la -> -1 server= loc= len=67 | RemoteDisconnected('Remote end closed connection without response')
+HTTPS use1.mux.la -> -1 server= len=93 | URLError(SSLError(1, '[SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1081)'))
+HTTP  key.mux.la -> 200 server=nginx loc= len=1765 | <!doctype html> <html lang="en">   <head>     <meta charset="UTF-8" />     <link rel="icon" type="image/png" href="/logo.png" />     <meta name="viewport" content="width=device-width, initial-scale=1.
+HTTPS key.mux.la -> 200 server=nginx len=1765 | <!doctype html> <html lang="en">   <head>     <meta charset="UTF-8" />     <link rel="icon" type="image/png" href="/logo.png" />     <meta name="viewport" content="width=device-width, initial-scale=1.
+  CERT key.mux.la: subject=CN=key.mux.la issuer=C=US, O=Let's Encrypt, CN=YE1 X509v3 Subject Alternative Name: DNS:key.mux.la
+HTTP  docs.mux.la -> 200 server=nginx/1.30.9 loc= len=8000 | <!DOCTYPE html> <html lang="zh-CN" dir="ltr">   <head>     <meta charset="utf-8">     <meta name="viewport" content="width=device-width,initial-scale=1">     <title>Muxla 文档</title>     <meta name="de
+HTTPS docs.mux.la -> 200 server=nginx/1.30.9 len=8000 | <!DOCTYPE html> <html lang="zh-CN" dir="ltr">   <head>     <meta charset="utf-8">     <meta name="viewport" content="width=device-width,initial-scale=1">     <title>Muxla 文档</title>     <meta name="de
+  CERT docs.mux.la: subject=CN=docs.mux.la issuer=C=US, O=Let's Encrypt, CN=YE1 X509v3 Subject Alternative Name: DNS:docs.mux.la
+=== B. anti.hotkey.top AGY pool (gateway) anon probes ===
+GET /agy/pool/v1beta/models -> 401 ct=text/plain; charset=utf-8 len=75 | {"error":{"code":401,"message":"unauthorized","status":"UNAUTHENTICATED"}} 
+GET /agy/pool -> 401 ct=text/plain; charset=utf-8 len=75 | {"error":{"code":401,"message":"unauthorized","status":"UNAUTHENTICATED"}} 
+GET /agy/pool/ -> 401 ct=text/plain; charset=utf-8 len=75 | {"error":{"code":401,"message":"unauthorized","status":"UNAUTHENTICATED"}} 
+GET /agy/pool/v1beta/models/gemini-4-neon -> 401 ct=text/plain; charset=utf-8 len=75 | {"error":{"code":401,"message":"unauthorized","status":"UNAUTHENTICATED"}} 
+GET /api/hub/endpoints -> 401 ct=application/json len=36 | {"error":"authentication required"} 
+GET /api/keys -> 401 ct=application/json len=36 | {"error":"authentication required"} 
+POST pool gen anon -> 401 | {"error":{"code":401,"message":"unauthorized","status":"UNAUTHENTICATED"}} 
+POST pool gen x-goog test -> 401 | {"error":{"code":401,"message":"unauthorized","status":"UNAUTHENTICATED"}} 
+POST pool gen ?key=test -> 401 | {"error":{"code":401,"message":"unauthorized","status":"UNAUTHENTICATED"}} 
+POST pool gen Bearer test -> 401 | {"error":{"code":401,"message":"unauthorized","status":"UNAUTHENTICATED"}} 
+=== C. mux.la query-key + anthropic path probes ===
+POST/GET mux ?key=sk-test gemini -> 401 | {"error":{"code":"","message":"Invalid token (request id: 202701011941073170114398268d9d6prngUzO8)","type":"new_api_error"}}
+POST/GET gemini ?key=sk-test gemini -> 401 | {"error":{"code":"","message":"Invalid token (request id: 202701011941080313382198268d9d60imPa3Sz)","type":"new_api_error"}}
+POST/GET mux anthropic /v1/messages x-api-key sk-test -> 401 | {"error":{"code":"","message":"Invalid token (request id: 202701011941086614132478268d9d6zdHMq0RG)","type":"new_api_error"}}
+POST/GET mux anthropic /v1/messages anon -> 401 | {"error":{"code":"","message":"Invalid token (request id: 202701011941092900739548268d9d6CZtz6frU)","type":"new_api_error"}}
+POST/GET mux /agy/pool models -> 200 | <!doctype html> <html lang="en">   <head>     <meta charset="UTF-8" />     <link rel="icon" type="image/png" href="/logo.png" />     <meta name="viewport" content="width=device-width, initial-scale=1.0" />     <meta name="google" content="notranslate" />      
+=== D. key.mux.la status/login ===
+key.mux.la status: {'system_name': 'KeyMuxla', 'version': '20261231-140338', 'register_enabled': True, 'password_login_enabled': True, 'turnstile_check': False, 'github_oauth': False, 'server_address': 'http://localhost:3000', 'passkey_rp_id': 'localhost', 'setup': True, 'start_time': 1798698577}
+key.mux.la /api/setup -> 200 | {"data":{"status":true,"root_init":false,"database_type":""},"success":true}
+key.mux.la /api/verification -> 200 | {"message":"Email verification for registration is disabled","message_key":"Email verification for registration is disabled","success":false}
+key.mux.la pricing models=3 sample=['grok-4.6', 'grok-4.5', 'grok-4.7'] groups=['grok']
+key.mux.la login root/123456 -> 200 | {"message":"Username or password is incorrect, or user has been banned","message_key":"Username or password is incorrect, or user has been banned","success":false}
+=== E. mux.la pricing summary ===
+mux.la pricing err 'utf-8' codec can't decode bytes in position 7998-7999: unexpected end of data {"auto_groups":["default"],"data":[{"model_name":"claude-opus-5-5","vendor_id":1,"quota_type":0,"model_ratio":37.5,"model_price":0,"owner_by":"","completion_ratio":1,"enable_groups":["Claude-AWS-Bedro
+gemini.mux.la pricing err Unterminated string starting at: line 1 column 7974 (char 7973) {"auto_groups":["default"],"data":[{"model_name":"gemini-3.1-flash-live-preview","vendor_id":1,"quota_type":0,"model_ratio":37.5,"model_price":0,"owner_by":"","completion_ratio":4,"enable_groups":["vt
+DONE 2027-01-01T19:41:15Z
