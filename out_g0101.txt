@@ -1181,3 +1181,190 @@ To https://github.com/alexandreperou/docs-snippets-4817
    7b36ff8..372d113  HEAD -> g0101
 GITPUSH variant_cdp_0
 VARIANT_DONE cdp solved False logged False
+To https://github.com/alexandreperou/docs-snippets-4817
+   372d113..2db1e86  HEAD -> g0101
+GITPUSH cfbodies_cdp
+VARIANT pw browser 159.0.8154.112
+CONSOLE error Failed to load resource: the server responded with a status of 401 (Unauthorized)
+CF 302 https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit 
+CF 200 https://challenges.cloudflare.com/turnstile/v0/g/17ee31ac63b7/api.js 
+CONSOLE warning No available adapters.
+CF 200 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rch/kssrb/0x4AAAAAAHK_YMJD5It-MwD_/light/fbE/new/normal?lan <!DOCTYPE HTML><html lang="en-US"><head><meta http-equiv="x-ua-compatible" content="IE=Edge,chrome=1"><meta http-equiv="content-security-policy" content="default-src &#39;none&#39;; script-src &#39;no
+CF 200 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/fo/3515367114:1798830618:KUyc6VqypfsrbeFSzrnE3y75ll2Z_e0ViDjqgfLUJPE/a733ff 
+CF 200 blob:https://challenges.cloudflare.com/c9f2613b-796c-44d0-b0a9-762d4aaf5283 
+CF 200 blob:https://challenges.cloudflare.com/c9f2613b-796c-44d0-b0a9-762d4aaf5283 
+CF 401 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/pat/a733ff051f8fa60c/1798832431376/98e796d021efb897dbfa803743bced13141e2a1e J
+CONSOLE warning WebGL: INVALID_VALUE: getVertexAttrib: index out of range
+CONSOLE startGroupCollapsed 
+CONSOLE debug Error
+CONSOLE debug %c%o font-size:0;color:transparent Error
+CONSOLE debug %c%o font-size:0;color:transparent Error
+CONSOLE debug %c%o font-size:0;color:transparent Error
+CONSOLE debug %c%o font-size:0;color:transparent Error
+CONSOLE debug %c%o font-size:0;color:transparent Error
+CONSOLE debug %c%o font-size:0;color:transparent Error
+CONSOLE debug %c%o font-size:0;color:transparent Error
+CONSOLE debug %c%o font-size:0;color:transparent Error
+CONSOLE debug %c%o font-size:0;color:transparent Error
+CONSOLE debug %c%o font-size:0;color:transparent Error
+CONSOLE debug %c%o font-size:0;color:transparent Error
+CONSOLE debug %c%o font-size:0;color:transparent Error
+CONSOLE debug %c%o font-size:0;color:transparent Error
+CONSOLE debug %c%o font-size:0;color:transparent Error
+CONSOLE debug %c%o font-size:0;color:transparent []
+CONSOLE debug %c%o font-size:0;color:transparent []
+CONSOLE debug %c%o font-size:0;color:transparent []
+CONSOLE debug %c%o font-size:0;color:transparent []
+CONSOLE debug %c%o font-size:0;color:transparent []
+CONSOLE debug %c%o font-size:0;color:transparent []
+CONSOLE log /.*.*=.*/
+CONSOLE log /.*.*=.*/
+CONSOLE log function(A9,AQ,AS,Ax,AJ,Aj,AT,Aw){var A8;return A8=0,T(449067,qw,[A5,A6,!A8,this===ES[5111^(36516^(9129^48719))]?void A8:this,A9,AQ,AS,Ax,AJ,Aj,AT,Aw])}
+CONSOLE log function(A9,AQ,AS,Ax,AJ,Aj,AT,Aw){var A8;return A8=0,T(449067,qw,[A5,A6,!A8,this===ES[5111^(36516^(9129^48719))]?void A8:this,A9,AQ,AS,Ax,AJ,Aj,AT,Aw])}
+CONSOLE log JSHandle@node
+CONSOLE log JSHandle@node
+CONSOLE count  : 1
+CONSOLE count  : 1
+CONSOLE count %c%o: 1
+CONSOLE count %c%o: 1
+CONSOLE debug %c%d font-size:0;color:transparent NaN
+CONSOLE debug %c%d font-size:0;color:transparent NaN
+CONSOLE debug %c%o font-size:0;color:transparent {}
+CONSOLE debug %c%o font-size:0;color:transparent {}
+CONSOLE dir  Error
+CONSOLE dir  Error
+CONSOLE dir %c%o font-size:0;color:transparent {}
+CONSOLE dir %c%o font-size:0;color:transparent {}
+CONSOLE dirxml %c%d font-size:0;color:transparent Error
+CONSOLE dirxml %c%d font-size:0;color:transparent Error
+CONSOLE dirxml %c%o font-size:0;color:transparent {}
+CONSOLE dirxml %c%o font-size:0;color:transparent {}
+CONSOLE error %c%d font-size:0;color:transparent NaN
+CONSOLE error %c%d font-size:0;color:transparent NaN
+CONSOLE error %c%o font-size:0;color:transparent {}
+CONSOLE error %c%o font-size:0;color:transparent {}
+CONSOLE info %c%d font-size:0;color:transparent NaN
+CONSOLE info %c%d font-size:0;color:transparent NaN
+CONSOLE info %c%o font-size:0;color:transparent {}
+CONSOLE info %c%o font-size:0;color:transparent {}
+CONSOLE log %c%d font-size:0;color:transparent NaN
+CONSOLE log %c%d font-size:0;color:transparent NaN
+CONSOLE log %c%o font-size:0;color:transparent {}
+CONSOLE log %c%o font-size:0;color:transparent {}
+CONSOLE table %c%d font-size:0;color:transparent Error
+CONSOLE table %c%d font-size:0;color:transparent Error
+CONSOLE table %c%o font-size:0;color:transparent {}
+CONSOLE table %c%o font-size:0;color:transparent {}
+CONSOLE trace %c%d font-size:0;color:transparent NaN
+CONSOLE trace %c%d font-size:0;color:transparent NaN
+CONSOLE trace %c%o font-size:0;color:transparent {}
+CONSOLE trace %c%o font-size:0;color:transparent {}
+CONSOLE warning %c%d font-size:0;color:transparent NaN
+CONSOLE warning %c%d font-size:0;color:transparent NaN
+CONSOLE warning %c%o font-size:0;color:transparent {}
+CONSOLE warning %c%o font-size:0;color:transparent {}
+CONSOLE endGroup console.groupEnd
+CONSOLE warning [.WebGL-0x22401cb3a00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+CONSOLE warning [.WebGL-0x22401cb3a00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+CONSOLE warning No available adapters.
+CF 200 blob:https://challenges.cloudflare.com/c9f2613b-796c-44d0-b0a9-762d4aaf5283 
+CONSOLE warning OTS parsing error: Size of decompressed WOFF 2.0 is less than compressed size
+CF 200 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/di/a733ff051f8fa60c/1798832431377/CvHCO80XRy5pOwMASri7MS7kpRjEONlS0-etq8GIu �PNG     IHDR          �a��   tEXtr �����   �IDAT� x�                                                                                                                                       .	
+CF 200 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/fo/3515367114:1798830618:KUyc6VqypfsrbeFSzrnE3y75ll2Z_e0ViDjqgfLUJPE/a733ff 
+CF 200 blob:https://challenges.cloudflare.com/71baa9e8-441c-4196-965e-feb46221fcd2 
+CONSOLE debug Error
+CLICK pw 0 6.0 {'x': 518.5, 'y': 650.96875, 'w': 314, 'h': 70} 542.5 685.96875
+CF 200 blob:https://challenges.cloudflare.com/71baa9e8-441c-4196-965e-feb46221fcd2 
+CF 200 blob:https://challenges.cloudflare.com/71baa9e8-441c-4196-965e-feb46221fcd2 
+CF 200 blob:https://challenges.cloudflare.com/71baa9e8-441c-4196-965e-feb46221fcd2 
+CF 200 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/fo/3515367114:1798830618:KUyc6VqypfsrbeFSzrnE3y75ll2Z_e0ViDjqgfLUJPE/a733ff 
+CONSOLE warning [Cloudflare Turnstile] Error: 600010.
+FRAME t8 https://g.hotkey.top/?lang=zh | ⚠️ 【重要通知】「访问令牌」功能已上线，请自动化脚本尽快切换（登录功能即将安全加固） 2026/12/31 15:05:54 各位供应商及合作伙伴： 系统现已正式上线「访问令牌（vks_）」功能。近期我们将对网页登录功能进行安全加固升级，届时依赖模拟网页登录（账号密码 / Cookie）的自动化脚本和外部工具可能会被拦截或失效。 为避免影响您的批量导号、状态查询与跑量统计，请尽快完成切换： 创建 |HTML <!DOCTYPE html><html lang="zh-CN"><head>     <meta charset="UTF-8">     <meta name="viewport" content="width=device-width, initial-scale=1.0">     <meta name="theme-color" content="#f4f7fb">     <link rel="stylesheet" href="/src/styles.css">     <title>Vertex Key Studio · GCP 授权</title>   <script src="https://challenges.cloudflare.com/turnstile/v0/
+FRAME t8 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rch/kssrb/0x4AAAAAA |  |HTML <!DOCTYPE html><html lang="zh-cn" dir="ltr"><head><meta http-equiv="x-ua-compatible" content="IE=Edge,chrome=1"><meta http-equiv="content-security-policy" content="default-src 'none'; script-src 'nonce-pAAHIvt3W9KCKBrOAIQiXD' 'unsafe-eval'; script-src-attr 'none'; worker-src blob:; style-src 'unsafe-inline'; img-src 'self'; connect-src 'self' data:
+CONSOLE warning No available adapters.
+CF 200 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rchCjQAAmIaPrJuRjHeus26puxJWEtj6lFgPTUYOVo3SmVhzM9dfTFxwycE <!DOCTYPE HTML><html lang="en-US"><head><meta http-equiv="x-ua-compatible" content="IE=Edge,chrome=1"><meta http-equiv="content-security-policy" content="default-src &#39;none&#39;; script-src &#39;no
+CF 200 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/fo/3515367114:1798830618:KUyc6VqypfsrbeFSzrnE3y75ll2Z_e0ViDjqgfLUJPE/a733ff 
+CF 200 blob:https://challenges.cloudflare.com/b6c9c549-4ac8-4699-99c4-64a741dfceff 
+CF 401 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/pat/a733ff6e8d20a60c/1798832448253/70fb997c6a3caf35587ee601679868cc318d2aea J
+CF 200 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/di/a733ff6e8d20a60c/1798832448254/Coru3vk6_GUlcN_nhG-GwE7tASRIdXfiDQLfXK4Pe �PNG     IHDR   )       �~	O   tEXtr �-}��ahu  �IDAT�_�                                                                                                                                        
+CONSOLE startGroupCollapsed 
+CONSOLE debug Error
+CONSOLE debug %c%o font-size:0;color:transparent Error
+CONSOLE debug %c%o font-size:0;color:transparent Error
+CONSOLE debug %c%o font-size:0;color:transparent Error
+CONSOLE debug %c%o font-size:0;color:transparent Error
+CONSOLE debug %c%o font-size:0;color:transparent Error
+CONSOLE debug %c%o font-size:0;color:transparent Error
+CONSOLE debug %c%o font-size:0;color:transparent Error
+CONSOLE debug %c%o font-size:0;color:transparent Error
+CONSOLE debug %c%o font-size:0;color:transparent Error
+CONSOLE debug %c%o font-size:0;color:transparent Error
+CONSOLE debug %c%o font-size:0;color:transparent Error
+CONSOLE debug %c%o font-size:0;color:transparent Error
+CONSOLE debug %c%o font-size:0;color:transparent Error
+CONSOLE debug %c%o font-size:0;color:transparent Error
+CONSOLE debug %c%o font-size:0;color:transparent []
+CONSOLE debug %c%o font-size:0;color:transparent []
+CONSOLE debug %c%o font-size:0;color:transparent []
+CONSOLE debug %c%o font-size:0;color:transparent []
+CONSOLE debug %c%o font-size:0;color:transparent []
+CONSOLE debug %c%o font-size:0;color:transparent []
+CONSOLE log /.*.*=.*/
+CONSOLE log /.*.*=.*/
+CONSOLE log function(Zw,ZK,ZF,ZY,ZT,ZG,Zk,Zp){var ZB;return ZB=0,c(~-789648^5871^60492^49107,KS,[Zo,Zq,!ZB,EA===this?void ZB:this,Zw,ZK,ZF,ZY,ZT,ZG,Zk,Zp])}
+CONSOLE log function(Zw,ZK,ZF,ZY,ZT,ZG,Zk,Zp){var ZB;return ZB=0,c(~-789648^5871^60492^49107,KS,[Zo,Zq,!ZB,EA===this?void ZB:this,Zw,ZK,ZF,ZY,ZT,ZG,Zk,Zp])}
+CONSOLE log JSHandle@node
+CONSOLE log JSHandle@node
+CONSOLE count  : 1
+CONSOLE count  : 1
+CONSOLE count %c%o: 1
+CONSOLE count %c%o: 1
+CONSOLE debug %c%d font-size:0;color:transparent NaN
+CONSOLE debug %c%d font-size:0;color:transparent NaN
+CONSOLE debug %c%o font-size:0;color:transparent {}
+CONSOLE debug %c%o font-size:0;color:transparent {}
+CONSOLE dir  Error
+CONSOLE dir  Error
+CONSOLE dir %c%o font-size:0;color:transparent {}
+CONSOLE dir %c%o font-size:0;color:transparent {}
+CONSOLE dirxml %c%d font-size:0;color:transparent Error
+CONSOLE dirxml %c%d font-size:0;color:transparent Error
+CONSOLE dirxml %c%o font-size:0;color:transparent {}
+CONSOLE dirxml %c%o font-size:0;color:transparent {}
+CONSOLE error %c%d font-size:0;color:transparent NaN
+CONSOLE error %c%d font-size:0;color:transparent NaN
+CONSOLE error %c%o font-size:0;color:transparent {}
+CONSOLE error %c%o font-size:0;color:transparent {}
+CONSOLE info %c%d font-size:0;color:transparent NaN
+CONSOLE info %c%d font-size:0;color:transparent NaN
+CONSOLE info %c%o font-size:0;color:transparent {}
+CONSOLE info %c%o font-size:0;color:transparent {}
+CONSOLE log %c%d font-size:0;color:transparent NaN
+CONSOLE log %c%d font-size:0;color:transparent NaN
+CONSOLE log %c%o font-size:0;color:transparent {}
+CONSOLE log %c%o font-size:0;color:transparent {}
+CONSOLE table %c%d font-size:0;color:transparent Error
+CONSOLE table %c%d font-size:0;color:transparent Error
+CONSOLE table %c%o font-size:0;color:transparent {}
+CONSOLE table %c%o font-size:0;color:transparent {}
+CONSOLE trace %c%d font-size:0;color:transparent NaN
+CONSOLE trace %c%d font-size:0;color:transparent NaN
+CONSOLE trace %c%o font-size:0;color:transparent {}
+CONSOLE trace %c%o font-size:0;color:transparent {}
+CONSOLE warning %c%d font-size:0;color:transparent NaN
+CONSOLE warning %c%d font-size:0;color:transparent NaN
+CONSOLE warning %c%o font-size:0;color:transparent {}
+CONSOLE warning %c%o font-size:0;color:transparent {}
+CONSOLE endGroup console.groupEnd
+CF 200 blob:https://challenges.cloudflare.com/b6c9c549-4ac8-4699-99c4-64a741dfceff 
+CONSOLE warning OTS parsing error: Size of decompressed WOFF 2.0 is less than compressed size
+CF 200 blob:https://challenges.cloudflare.com/b6c9c549-4ac8-4699-99c4-64a741dfceff 
+CONSOLE warning WebGL: INVALID_VALUE: getVertexAttrib: index out of range
+CONSOLE warning [.WebGL-0x22404908e00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+CONSOLE warning [.WebGL-0x22404908e00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)
+CONSOLE warning No available adapters.
+CF 200 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/fo/3515367114:1798830618:KUyc6VqypfsrbeFSzrnE3y75ll2Z_e0ViDjqgfLUJPE/a733ff 
+CF 200 blob:https://challenges.cloudflare.com/facd137b-d4a6-48df-b35e-36d090cdde18 
+FRAME end https://g.hotkey.top/?lang=zh | ⚠️ 【重要通知】「访问令牌」功能已上线，请自动化脚本尽快切换（登录功能即将安全加固） 2026/12/31 15:05:54 各位供应商及合作伙伴： 系统现已正式上线「访问令牌（vks_）」功能。近期我们将对网页登录功能进行安全加固升级，届时依赖模拟网页登录（账号密码 / Cookie）的自动化脚本和外部工具可能会被拦截或失效。 为避免影响您的批量导号、状态查询与跑量统计，请尽快完成切换： 创建 |HTML <!DOCTYPE html><html lang="zh-CN"><head>     <meta charset="UTF-8">     <meta name="viewport" content="width=device-width, initial-scale=1.0">     <meta name="theme-color" content="#f4f7fb">     <link rel="stylesheet" href="/src/styles.css">     <title>Vertex Key Studio · GCP 授权</title>   <script src="https://challenges.cloudflare.com/turnstile/v0/
+FRAME end https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rchCjQAAmIaPrJuRjHe |  |HTML <!DOCTYPE html><html lang="zh-cn" dir="ltr"><head><meta http-equiv="x-ua-compatible" content="IE=Edge,chrome=1"><meta http-equiv="content-security-policy" content="default-src 'none'; script-src 'nonce-qWkoQkPUaoW9g6QfPALqZi' 'unsafe-eval'; script-src-attr 'none'; worker-src blob:; style-src 'unsafe-inline'; img-src 'self'; connect-src 'self' data:
+TOKEN pw 0 admin len=0 t=60.3 
