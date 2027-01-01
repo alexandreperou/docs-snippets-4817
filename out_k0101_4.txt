@@ -1,0 +1,4 @@
+V4 SHARD=4/6 creds=6 ts=2027-01-01T18:35:54Z
+LOGIN 'root'/'123456' -> 400 {"detail":"账号或密码错误"} (shard=4 elapsed=0)
+LOGIN 'administrator'/'admin' -> 400 {"detail":"账号或密码错误"} (shard=4 elapsed=4)
+LOGIN 'principal'/'123456' -> 400 {"detail":"账号或密码错误"} (shard=4 elapsed=8)
