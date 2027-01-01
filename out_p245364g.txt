@@ -1,0 +1,50 @@
+== start 2027-01-01T22:16:32Z
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■| 100% of 131.6 MiB
+Chrome Headless Shell 161.0.8219.4 (playwright chromium-headless-shell v1260) downloaded to /home/runner/.cache/ms-playwright/chromium_headless_shell-1260
+[   0s] dns challenges.cloudflare.com [('AF_INET', '104.18.95.41'), ('AF_INET', '104.18.94.41'), ('AF_INET6', '2606:4700::6812:5e29'), ('AF_INET6', '2606:4700::6812:5f29')]
+[   0s] dns brunhild.challenges.cloudflare.com [('AF_INET6', '2606:4700::6812:1192'), ('AF_INET6', '2606:4700::6812:1092')]
+[   0s] brunhild ipv4 probe b'HTTP/1.1 404 Not Found\r\nDate: Fri, 01 Jan 2027 22:16:49 GMT\r\nContent-Length: 0\r\n'
+[   2s] launched headless=False
+[   3s] title Vertex Key Studio · GCP 授权 url https://g.hotkey.top/?lang=en
+[   3s] RESP 302 https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit
+[   3s] RESP 200 https://challenges.cloudflare.com/turnstile/v0/g/17ee31ac63b7/api.js
+[   3s] RESP 200 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rch/wqvvf/0x4AAAAAAHK_YMJD5It
+[   6s] RESP 200 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/fo/1702455256:1798837816:iHnGFgdsNDZMFhsJetj7
+[   6s] RESP 204 https://brunhild.challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/i/a734e411abee679a/CnCuPyCjN1TilLQbE
+[   6s] RESP 401 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/pat/a734e411abee679a/1798841815006/1ad44a9a69
+[   7s] RESP 200 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/di/a734e411abee679a/1798841815007/CjpvE2D_OtP
+[   9s] frames [["https://g.hotkey.top/?lang=en", "\u26a0\ufe0f [Important] Access Tokens Now Available \u2014 Please Migrate Your Scripts Soon (Login Security Hardening Upcoming) 12/31/2026, 07:05:54 Dear Suppliers and Partne"], ["https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rch/wqvvf/0x4AAAAAAHK_YMJD5It", ""]]
+[   9s] RESP 200 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/fo/1702455256:1798837816:iHnGFgdsNDZMFhsJetj7
+[  15s] no token after 6 s; st {"ts": "", "inp": "", "n": 1, "has": true, "w": "<div><div></div><input type=\"hidden\" name=\"cf-turnstile-response\" id=\"cf-chl-widget-wqvvf_response\"></div>"} ; clicking widget
+[  16s] ts frame bbox {"x": 518.5, "y": 701.28125, "width": 300, "height": 65}
+[  17s] RESP 200 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/fo/1702455256:1798837816:iHnGFgdsNDZMFhsJetj7
+[  17s] click 668 733 toklen 0 {"ts": "", "inp": "", "n": 1, "has": true, "w": "<div><div></div><input type=\"hidden\" name=\"cf-turnstile-response\" id=\"cf-chl-widget-wqvvf_response\" value=\"\"></div>"}
+[  19s] click 548 733 toklen 0 {"ts": "", "inp": "", "n": 1, "has": true, "w": "<div><div></div><input type=\"hidden\" name=\"cf-turnstile-response\" id=\"cf-chl-widget-wqvvf_response\" value=\"\"></div>"}
+[  21s] click 546 729 toklen 0 {"ts": "", "inp": "", "n": 1, "has": true, "w": "<div><div></div><input type=\"hidden\" name=\"cf-turnstile-response\" id=\"cf-chl-widget-wqvvf_response\" value=\"\"></div>"}
+[  21s] RESP 200 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/fr/wqvvf/en-us/light/failure
+[  23s] click 623 740 toklen 0 {"ts": "", "inp": "", "n": 1, "has": true, "w": "<div><div></div><input type=\"hidden\" name=\"cf-turnstile-response\" id=\"cf-chl-widget-wqvvf_response\" value=\"\"></div><div style=\"position: fixed
+[  50s] no token after wait; reset and retry once {"ts": "", "inp": "", "n": 1, "has": true, "w": "<div><div></div><input type=\"hidden\" name=\"cf-turnstile-response\" id=\"cf-chl-widget-wqvvf_response\" value=\"\"></div><div style=\"position: fixed
+[  50s] REQFAIL blob:https://challenges.cloudflare.com/f2b5127b-3938-4e55-a6a1-74252f645f41 net::ERR_ABORTED
+[  50s] RESP 200 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rchCplZfDT64XvKBbcIWeVVtdY4GB
+[  50s] RESP 200 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/fo/1702455256:1798837816:iHnGFgdsNDZMFhsJetj7
+[  51s] RESP 204 https://brunhild.challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/i/a734e5336a1c679a/Cn8NGuTgwEDuPLVB9
+[  51s] RESP 401 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/pat/a734e5336a1c679a/1798841859708/8e4cae9662
+[  51s] RESP 200 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/di/a734e5336a1c679a/1798841859708/ClMEeFHCmJq
+[  53s] RESP 200 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/fo/1702455256:1798837816:iHnGFgdsNDZMFhsJetj7
+[  57s] no token after 6 s; st {"ts": "", "inp": "", "n": 1, "has": true, "w": "<div><div></div><input type=\"hidden\" name=\"cf-turnstile-response\" id=\"cf-chl-widget-wqvvf_response\" value=\"\"></div><div style=\"position: fixed; z-index: 2147483"} ; clicking widget
+[  58s] ts frame bbox {"x": 433, "y": 110, "width": 500, "height": 680}
+[  60s] click 683 450 toklen 0 {"ts": "", "inp": "", "n": 1, "has": true, "w": "<div><div></div><input type=\"hidden\" name=\"cf-turnstile-response\" id=\"cf-chl-widget-wqvvf_response\" value=\"\"></div><div style=\"position: fixed
+[  61s] click 463 450 toklen 0 {"ts": "", "inp": "", "n": 1, "has": true, "w": "<div><div></div><input type=\"hidden\" name=\"cf-turnstile-response\" id=\"cf-chl-widget-wqvvf_response\" value=\"\"></div><div style=\"position: fixed
+[  63s] click 461 138 toklen 0 {"ts": "", "inp": "", "n": 1, "has": true, "w": "<div><div></div><input type=\"hidden\" name=\"cf-turnstile-response\" id=\"cf-chl-widget-wqvvf_response\" value=\"\"></div><div style=\"position: fixed
+[  65s] click 608 518 toklen 0 {"ts": "", "inp": "", "n": 1, "has": true, "w": "<div><div></div><input type=\"hidden\" name=\"cf-turnstile-response\" id=\"cf-chl-widget-wqvvf_response\" value=\"\"></div><div style=\"position: fixed
+[  69s] frame click body toklen 0 {"ts": "", "inp": "", "n": 1, "has": true, "w": "<div><div></div><input type=\"hidden\" name=\"cf-turnstile-response\" id=\"cf-chl-widget-wqvvf_response\" value=\"\"></div><div style=\"position: fixed
+[  69s] ts frame bbox {"x": 518.5, "y": 701.28125, "width": 300, "height": 65}
+[  71s] click 668 733 toklen 0 {"ts": "", "inp": "", "n": 1, "has": true, "w": "<div><div></div><input type=\"hidden\" name=\"cf-turnstile-response\" id=\"cf-chl-widget-wqvvf_response\" value=\"\"></div><div style=\"position: fixed
+[  73s] click 548 733 toklen 0 {"ts": "", "inp": "", "n": 1, "has": true, "w": "<div><div></div><input type=\"hidden\" name=\"cf-turnstile-response\" id=\"cf-chl-widget-wqvvf_response\" value=\"\"></div><div style=\"position: fixed
+[  75s] click 546 729 toklen 0 {"ts": "", "inp": "", "n": 1, "has": true, "w": "<div><div></div><input type=\"hidden\" name=\"cf-turnstile-response\" id=\"cf-chl-widget-wqvvf_response\" value=\"\"></div><div style=\"position: fixed
+[  77s] click 623 740 toklen 0 {"ts": "", "inp": "", "n": 1, "has": true, "w": "<div><div></div><input type=\"hidden\" name=\"cf-turnstile-response\" id=\"cf-chl-widget-wqvvf_response\" value=\"\"></div><div style=\"position: fixed
+[  82s] pw admin123 toklen 0 {"ts": "", "inp": "", "n": 1, "has": true, "w": "<div><div></div><input type=\"hidden\" name=\"cf-turnstile-response\" id=\"cf-chl-widget-wqvvf_response\" value=\"\"></div><div style=\"position: fixed; z-index: 2147483"}
+[  82s] giving up token; frames [["https://g.hotkey.top/?lang=en", "\u26a0\ufe0f [Important] Access Tokens Now Available \u2014 Please Migrate Your Scripts Soon (Login Security Hardening Upcoming) 12/31/2026, 07:05:54 Dear Suppliers and Partne"], ["https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/fr/wqvvf/en-us/light/failure#host-origin=http", "Troubleshoot This verification can fail for various reasons, not solely due to bot activity. For more information and troubleshooting, visit Cloudflare\u2019s troub"], [
+[  82s] login ok= False
+[  82s] done
+== ts 2027-01-01T22:18:11Z done
