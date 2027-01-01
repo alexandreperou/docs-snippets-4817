@@ -1,4 +1,3 @@
-ATTEMPT E admin/admin 429 {"error":"提交速度过快，请确认信息后再提交"} Q=28 + 6 = ?
-ATTEMPT F test/test 429 {"error":"提交速度过快，请确认信息后再提交"} Q=5 + 10 = ?
-ATTEMPT G nosuchuser/nosuchpass 429 {"error":"提交速度过快，请确认信息后再提交"} Q=22 + 11 = ?
+ATTEMPT H admin/admin 429 {"error":"提交速度过快，请确认信息后再提交"} Q=13 - 8 = ?
+ATTEMPT I admin/123456 429 {"error":"提交速度过快，请确认信息后再提交"} Q=17 - 8 = ?
 DONE
