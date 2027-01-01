@@ -61,15 +61,15 @@ def create(fields, fname='../../probe543.png'):
     return st, b[:800].decode('utf-8', 'replace'), q
 
 import time
+time.sleep(200)
 attempts = [
-    ('E admin/admin', {'guestContact': 'probe@example.com', 'guestAccountRef': 'admin', 'guestHistoricalPassword': 'admin'}),
-    ('F test/test', {'guestContact': 'probe@example.com', 'guestAccountRef': 'test', 'guestHistoricalPassword': 'test'}),
-    ('G nosuchuser/nosuchpass', {'guestContact': 'probe@example.com', 'guestAccountRef': 'zzz_probe_user_543', 'guestHistoricalPassword': 'zzzpass123'}),
+    ('H admin/admin', {'guestContact': 'probe@example.com', 'guestAccountRef': 'admin', 'guestHistoricalPassword': 'admin'}),
+    ('I admin/123456', {'guestContact': 'probe@example.com', 'guestAccountRef': 'admin', 'guestHistoricalPassword': '123456'}),
 ]
 for name, f in attempts:
     r = create(f)
     log('ATTEMPT', name, r[0], r[1] if len(r) > 1 else '', 'Q=' + str(r[2]) if len(r) > 2 else '')
-    time.sleep(65)
+    time.sleep(70)
 
 log('DONE')
 open('wl5430101_out.txt', 'w').write('\n'.join(out))
