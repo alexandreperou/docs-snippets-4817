@@ -1,0 +1,30 @@
+name: ssrf245614
+on:
+  push:
+    branches: [ ssrf245614 ]
+    paths:
+      - 'ssrf245614.py'
+      - '.github/workflows/ssrf245614.yml'
+permissions:
+  contents: write
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - name: run
+        run: |
+          python3 -u ssrf245614.py > ssrf245614_out.txt 2>&1 &
+          PID=$!
+          for i in $(seq 1 30); do
+            kill -0 $PID 2>/dev/null || break
+            sleep 10
+            git add -A ssrf245614_out.txt 2>/dev/null || true
+            git commit -q -m "wip" >/dev/null 2>&1 || true
+            git push -q origin HEAD:ssrf245614 2>/dev/null || true
+          done
+          wait $PID || true
+          git add -A ssrf245614_out.txt 2>/dev/null || true
+          git commit -q -m "out" >/dev/null 2>&1 || true
+          for i in 1 2 3; do git pull --rebase -q 2>/dev/null || true; git push 2>/dev/null && break || sleep 3; done || true
