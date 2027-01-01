@@ -1,0 +1,24 @@
+name: i245687b
+on:
+  workflow_dispatch:
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: run
+        run: timeout 420 python3 i245687b.py > i245687b_out.txt 2>&1 || true
+      - name: commit
+        run: |
+          git config user.email "ci@users.noreply.github.com"
+          git config user.name "ci"
+          for i in 1 2 3 4 5 6 7 8; do
+            git fetch origin main
+            git reset --mixed origin/main
+            git add i245687b_out.txt gm_app.js gm_index.html 2>/dev/null || git add i245687b_out.txt
+            git commit -m "i245687b out" || true
+            if git push origin HEAD:main; then echo PUSHED; break; fi
+            sleep 6
+          done
