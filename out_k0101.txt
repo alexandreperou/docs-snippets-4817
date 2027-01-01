@@ -24,3 +24,5 @@ LOGIN 'admin'/'' -> -1 URLError(TimeoutError('timed out')) (elapsed=125)
 LOGIN 'test'/'test' -> -1 URLError(TimeoutError('timed out')) (elapsed=134)
 AUTH STATE: None token present: False elapsed=134
 ANON READS
+ANON auth-me /api/auth/me -> -1 URLError(TimeoutError('timed out'))
+ANON settings-api-keys /api/settings/api-keys -> -1 URLError(TimeoutError('timed out'))
