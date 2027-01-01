@@ -1,0 +1,40 @@
+=== 1. richguyone Next.js build/sourcemaps
+root: CODE:200 SIZE:18703 content-type: text/html; charset=utf-8 || server: cloudflare len 18032
+next assets: ['/_next/static/chunks/2982-968db332395e86a1.js', '/_next/static/chunks/3550-a6a95925dfc339ae.js', '/_next/static/chunks/3794-7f7b4709fc32c932.js', '/_next/static/chunks/4bd1b696-8cd12253b448cc13.js', '/_next/static/chunks/9906-4e5fee9ca3eec492.js', '/_next/static/chunks/app/layout-b903423088bb92be.js', '/_next/static/chunks/app/page-5c6665e8ae5caeed.js', '/_next/static/chunks/main-app-8fadc8baa1860d4a.js', '/_next/static/chunks/polyfills-42372ed130431b0a.js', '/_next/static/chunks/webpack-b805fe056de0caad.js', '/_next/static/css/b93391bfb69e9741.css', '/_next/static/css/e543ebd1f95a9ec6.css']
+buildId: []
+js /_next/static/chunks/2982-968db332395e86a1.js CODE:200 SIZE:109018 109018 hasSourceMap: False
+  map CODE:404 SIZE:9 9 Not Found
+js /_next/static/chunks/3550-a6a95925dfc339ae.js CODE:200 SIZE:1115395 769387 hasSourceMap: False
+  map CODE:404 SIZE:9 9 Not Found
+js /_next/static/chunks/3794-7f7b4709fc32c932.js CODE:200 SIZE:242351 242349 hasSourceMap: False
+  map CODE:404 SIZE:9 9 Not Found
+js /_next/static/chunks/4bd1b696-8cd12253b448cc13.js CODE:200 SIZE:203727 203727 hasSourceMap: False
+  map CODE:404 SIZE:9 9 Not Found
+js /_next/static/chunks/9906-4e5fee9ca3eec492.js CODE:200 SIZE:1409028 1198800 hasSourceMap: False
+  map CODE:404 SIZE:9 9 Not Found
+js /_next/static/chunks/app/layout-b903423088bb92be.js CODE:200 SIZE:17923 16629 hasSourceMap: False
+  map CODE:404 SIZE:9 9 Not Found
+openapi.json: ('CODE:200 SIZE:1855', 'content-type: application/json; charset=utf-8 || server: cloudflare')
+openapi body head: {   "openapi": "3.1.0",   "info": {     "title": "Supplier Portal Internal Operations API",     "version": "2.14.3",     "description": "Internal operations, custody vault, and relay gateway endpoints."   },   "servers": [     {       "url": "https://richguyone.com"     }   ],   "components": {     "securitySchemes": {       "OpsToken": {         "type": "apiKey",         "in": "header",         "
+=== 2. 38.145.218.130:9000 service identity
+CODE:200 SIZE:4875 Content-Type: text/html; charset=utf-8
+title: Nginx UI
+<!DOCTYPE html> <html lang="en">  <head>   <meta charset="UTF-8" />   <link href="./favicon.ico" rel="icon">   <link href="./favicon-32x32.png" rel="icon" type="image/png" sizes="32x32">   <meta content="width=device-width,initial-scale=1.0,user-scalable=0" name="viewport">    <!-- PWA Manifest --> 
+=== 3. 39.96.68.228:8780 location
+CODE:301 SIZE:178 Server: nginx/1.24.0 (Ubuntu) || Content-Type: text/html || Location: https://39.96.68.228/
+=== 4. retry http Host on 205.209.110.82 and 38.145.218.130
+205.209.110.82 http Host g.hotkey.top: CODE:301 SIZE:162 Server: nginx || Content-Type: text/html || Location: https://g.hotkey.top/ <html> <head><title>301 Moved Permanently</title></head> <body> <center><h1>3
+38.145.218.130 http Host g.hotkey.top: CODE:000 SIZE:0  
+=== 5. TLS certs for owner IPs default
+43.198.49.37 -> subject= issuer=C=US, O=Let's Encrypt, CN=YE2 X509v3 Subject Alternative Name: critical     IP Address:43.198.49.37 
+101.33.239.89 -> 
+35.209.141.132 -> subject= issuer=C=US, O=Let's Encrypt, CN=YE2 X509v3 Subject Alternative Name: critical     IP Address:35.209.141.132 
+193.112.173.152 -> subject= issuer=C=US, O=Let's Encrypt, CN=YE2 X509v3 Subject Alternative Name: critical     IP Address:193.112.173.152 
+39.96.68.228 -> subject= issuer=C=US, O=Let's Encrypt, CN=YE1 X509v3 Subject Alternative Name: critical     IP Address:39.96.68.228 
+=== 6. crt.sh via runner
+1keys.ai -> 0 [] 
+hotkey.top -> 73 ['*.hotkey.top', 'hotkey.top', 'www.hotkey.top'] 
+apikey.im -> 27 ['*.apikey.im', 'apikey.im', 'mail.apikey.im', 'portal.apikey.im', 'www.apikey.im'] 
+richguyone.com -> Traceback (most recent call last):   File "<string>", line 1, in <module>     import sys,json;d=json.load(sys.stdin);s=set();[s.update(x['name_value'].split()) for x in d];print(len(d), sorted(s)[:40])                       ~~~~~~~~~^^^^^^^^^^^   File "/usr/lib/python3.14/json/__init__.py", line 298, in load     return loads(fp.read(),         cls=cls, object_hook=object_hook,         parse_float=parse_float, parse_int=parse_int,         parse_constant=parse_constant, object_pairs_hook=object_pa
+mux.la -> Traceback (most recent call last):   File "<string>", line 1, in <module>     import sys,json;d=json.load(sys.stdin);s=set();[s.update(x['name_value'].split()) for x in d];print(len(d), sorted(s)[:40])                       ~~~~~~~~~^^^^^^^^^^^   File "/usr/lib/python3.14/json/__init__.py", line 298, in load     return loads(fp.read(),         cls=cls, object_hook=object_hook,         parse_float=parse_float, parse_int=parse_int,         parse_constant=parse_constant, object_pairs_hook=object_pa
+loafhosts.com -> Traceback (most recent call last):   File "<string>", line 1, in <module>     import sys,json;d=json.load(sys.stdin);s=set();[s.update(x['name_value'].split()) for x in d];print(len(d), sorted(s)[:40])                       ~~~~~~~~~^^^^^^^^^^^   File "/usr/lib/python3.14/json/__init__.py", line 298, in load     return loads(fp.read(),         cls=cls, object_hook=object_hook,         parse_float=parse_float, parse_int=parse_int,         parse_constant=parse_constant, object_pairs_hook=object_pa
