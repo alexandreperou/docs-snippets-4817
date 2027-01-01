@@ -1,0 +1,51 @@
+=== A. DNS + baseline
+g.hotkey.top ('g.hotkey.top', [], ['205.209.110.82'])
+hotkey.top ('hotkey.top', [], ['15.197.148.33', '3.33.130.190'])
+=== B. HTTP probes
+/api/turnstile-config | hdr=[] | 200 | {"enabled":true,"site_key":"0x4AAAAAAHK_YMJD5It-MwD_","require_all_scopes":false,"action":"login"} 
+/api/announcement/latest | hdr=[] | 200 | {"announcement":{"id":4,"title":"【重要通知】「访问令牌」功能已上线，请自动化脚本尽快切换（登录功能即将安全加固）","content":"各位供应商及合作伙伴：\n系统现已正式上线「访问令牌（vks_）」功能。近期我们将对网页登录功能进行安全加固升级，届时依赖模拟网页登录（账号密码 / Cookie）的自动化脚本和外部工具可能会被拦截或失效。\n为避免影响您的批量导号、状态查询与跑量统计，请尽快完成切换：\n创建令牌：登录后台后，点击左侧菜单「访问令牌」，新建并复制您的 vks_ 个人访问令牌（明文仅展示一次，请妥善保存）。\n替换鉴权方式：在您的脚本或外部工
+/api/projects | hdr=[] | 401 | {"error":"请先登录","login_required":true} 
+/api/projects | hdr=['X-Forwarded-For: 127.0.0.1'] | 401 | {"error":"请先登录","login_required":true} 
+/api/projects | hdr=['X-Real-IP: 127.0.0.1', 'X-Forwarded-For: 127.0.0.1'] | 401 | {"error":"请先登录","login_required":true} 
+/api/service-account-key?project_id=vertex-billing-12 | hdr=[] | 401 | {"error":"请先登录","login_required":true} 
+/api/service-account-key?project_id=vertex-billing-12 | hdr=['X-Forwarded-For: 127.0.0.1'] | 401 | {"error":"请先登录","login_required":true} 
+/api/service-account-key?project_id=vertex-billing-12 | hdr=['X-Forwarded-For: 127.0.0.1', 'X-Real-IP: 127.0.0.1', 'Origin: https://g.hotkey.top', 'Referer: https://g.hotkey.top/'] | 401 | {"error":"请先登录","login_required":true} 
+/api/billing-accounts?project_id=vertex-billing-12 | hdr=[] | 401 | {"error":"请先登录","login_required":true} 
+/api/billing-accounts?project_id=vertex-billing-12 | hdr=['X-Forwarded-For: 127.0.0.1'] | 401 | {"error":"请先登录","login_required":true} 
+/api/billing-accounts | hdr=['X-Forwarded-For: 127.0.0.1'] | 401 | {"error":"请先登录","login_required":true} 
+/api/projects/vertex-billing-12 | hdr=['X-Forwarded-For: 127.0.0.1'] | 401 | {"error":"请先登录","login_required":true} 
+/api/projects/vertex-billing-12/billing | hdr=['X-Forwarded-For: 127.0.0.1'] | 401 | {"error":"请先登录","login_required":true} 
+/api/service-accounts | hdr=['X-Forwarded-For: 127.0.0.1'] | 401 | {"error":"请先登录","login_required":true} 
+/api/gcp/projects | hdr=['X-Forwarded-For: 127.0.0.1'] | 401 | {"error":"请先登录","login_required":true} 
+/api/v1/projects | hdr=['X-Forwarded-For: 127.0.0.1'] | 401 | {"error":"请先登录","login_required":true} 
+/api/v1/service-account-key?project_id=vertex-billing-12 | hdr=['X-Forwarded-For: 127.0.0.1'] | 401 | {"error":"请先登录","login_required":true} 
+/api/health | hdr=[] | 200 | {"status":"ok"} 
+/api/version | hdr=[] | 401 | {"error":"请先登录","login_required":true} 
+/api/session | hdr=[] | 401 | {"error":"请先登录","login_required":true} 
+/api/me | hdr=['X-Forwarded-For: 127.0.0.1'] | 401 | {"error":"请先登录","login_required":true} 
+/api/accounts | hdr=['X-Forwarded-For: 127.0.0.1'] | 401 | {"error":"请先登录","login_required":true} 
+/api/api-tokens | hdr=['X-Forwarded-For: 127.0.0.1'] | 401 | {"error":"请先登录","login_required":true} 
+/api/public/config | hdr=[] | 401 | {"error":"请先登录","login_required":true} 
+/api/public/stats | hdr=[] | 401 | {"error":"请先登录","login_required":true} 
+=== C. origin port probe 205.209.110.82
+OPEN 80
+OPEN 443
+closed 3000
+closed 3001
+closed 4000
+closed 5000
+closed 5173
+closed 8000
+closed 8080
+closed 8443
+closed 8787
+closed 8888
+closed 9229
+closed 5432
+closed 6379
+closed 27017
+=== D. POST service-account-key anon + XFF (one shot)
+{"error":"请先登录","login_required":true}
+
+__CODE:401
+=== DONE
