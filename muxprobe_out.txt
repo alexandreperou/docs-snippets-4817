@@ -1,0 +1,182 @@
+=== 1. DNS ===
+DNS mux.la ['38.145.218.130']
+DNS www.mux.la ['38.145.218.130']
+DNS gemini.mux.la ['162.35.56.10']
+DNS claude.mux.la ['47.88.78.218']
+DNS c.mux.la ['47.88.78.218']
+DNS vision.mux.la ['47.88.78.218']
+DNS use1.mux.la ['47.88.78.218']
+DNS docs.mux.la ['47.88.78.218']
+DNS api.mux.la ['47.88.78.218']
+DNS admin.mux.la ['47.88.78.218']
+DNS gw.mux.la ['47.88.78.218']
+DNS agy.mux.la ['47.88.78.218']
+DNS hub.mux.la ['47.88.78.218']
+DNS console.mux.la ['47.88.78.218']
+DNS key.mux.la ['162.35.56.10']
+DNS keys.mux.la ['47.88.78.218']
+DNS app.mux.la ['47.88.78.218']
+DNS portal.mux.la ['47.88.78.218']
+DNS status.mux.la ['47.88.78.218']
+DNS auth.mux.la ['47.88.78.218']
+DNS capi.mux.la ['47.88.78.218']
+DNS compat.mux.la ['47.88.78.218']
+DNS api1.mux.la ['47.88.78.218']
+=== 2. HOST ROOT + /api/status ===
+ROOT mux.la -> 200 ct=text/html; charset=utf-8 server=nginx/1.30.5 newapi_ver=20261231-173223 title='New API' len=1765
+  STATUS mux.la -> 200 {"data":{"HeaderNavModules":"{\"home\":true,\"console\":true,\"pricing\":{\"enabled\":true,\"requireAuth\":false},\"rankings\":{\"enabled\":false,\"requireAuth\":false},\"docs\":true,\"about\":true}","SidebarModulesAdmin":"{\"chat\":{\"enabled\":false,\"playground\":true,\"chat\":true},\"console\":{
+ROOT www.mux.la -> -1 ct= server= newapi_ver= title='' len=176
+  STATUS www.mux.la -> -1 URLError(SSLCertVerificationError(1, "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.mux.la'. (_ssl.c:1081)"))
+ROOT gemini.mux.la -> 200 ct=text/html; charset=utf-8 server=nginx newapi_ver=20261231-140338 title='New API' len=1765
+  STATUS gemini.mux.la -> 200 {"data":{"HeaderNavModules":"{\"home\":true,\"console\":true,\"pricing\":{\"enabled\":true,\"requireAuth\":false},\"rankings\":{\"enabled\":false,\"requireAuth\":false},\"docs\":true,\"about\":true}","SidebarModulesAdmin":"{\"chat\":{\"enabled\":false,\"playground\":true,\"chat\":true},\"console\":{
+ROOT claude.mux.la -> -1 ct= server= newapi_ver= title='' len=93
+  STATUS claude.mux.la -> -1 URLError(SSLError(1, '[SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1081)'))
+ROOT c.mux.la -> -1 ct= server= newapi_ver= title='' len=93
+  STATUS c.mux.la -> -1 URLError(SSLError(1, '[SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1081)'))
+ROOT vision.mux.la -> -1 ct= server= newapi_ver= title='' len=93
+  STATUS vision.mux.la -> -1 URLError(SSLError(1, '[SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1081)'))
+ROOT use1.mux.la -> -1 ct= server= newapi_ver= title='' len=93
+  STATUS use1.mux.la -> -1 URLError(SSLError(1, '[SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1081)'))
+ROOT docs.mux.la -> 200 ct=text/html server=nginx/1.30.9 newapi_ver= title='Muxla 文档' len=6000
+  STATUS docs.mux.la -> 200 <!DOCTYPE html> <html lang="zh-CN" dir="ltr">   <head>     <meta charset="utf-8">     <meta name="viewport" content="width=device-width,initial-scale=1">     <title>Muxla 文档</title>     <meta name="description" content="Muxla AI API 中转服务使用指南、工具配置和 API 文档">     <meta name="generator" content="VitePre
+ROOT api.mux.la -> -1 ct= server= newapi_ver= title='' len=93
+  STATUS api.mux.la -> -1 URLError(SSLError(1, '[SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1081)'))
+ROOT admin.mux.la -> -1 ct= server= newapi_ver= title='' len=93
+  STATUS admin.mux.la -> -1 URLError(SSLError(1, '[SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1081)'))
+ROOT gw.mux.la -> -1 ct= server= newapi_ver= title='' len=93
+  STATUS gw.mux.la -> -1 URLError(SSLError(1, '[SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1081)'))
+ROOT agy.mux.la -> -1 ct= server= newapi_ver= title='' len=93
+  STATUS agy.mux.la -> -1 URLError(SSLError(1, '[SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1081)'))
+ROOT hub.mux.la -> -1 ct= server= newapi_ver= title='' len=93
+  STATUS hub.mux.la -> -1 URLError(SSLError(1, '[SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1081)'))
+ROOT console.mux.la -> -1 ct= server= newapi_ver= title='' len=93
+  STATUS console.mux.la -> -1 URLError(SSLError(1, '[SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1081)'))
+ROOT key.mux.la -> 200 ct=text/html; charset=utf-8 server=nginx newapi_ver=20261231-140338 title='New API' len=1765
+  STATUS key.mux.la -> 200 {"data":{"HeaderNavModules":"","SidebarModulesAdmin":"","announcements":[],"announcements_enabled":true,"api_info":[],"api_info_enabled":true,"chats":[{"Cherry Studio":"cherrystudio://providers/api-keys?v=1\u0026data={cherryConfig}"},{"AionUI":"aionui://provider/add?v=1\u0026data={aionuiConfig}"},{"
+ROOT keys.mux.la -> -1 ct= server= newapi_ver= title='' len=93
+  STATUS keys.mux.la -> -1 URLError(SSLError(1, '[SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1081)'))
+ROOT app.mux.la -> -1 ct= server= newapi_ver= title='' len=93
+  STATUS app.mux.la -> -1 URLError(SSLError(1, '[SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1081)'))
+ROOT portal.mux.la -> -1 ct= server= newapi_ver= title='' len=93
+  STATUS portal.mux.la -> -1 URLError(SSLError(1, '[SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1081)'))
+ROOT status.mux.la -> -1 ct= server= newapi_ver= title='' len=93
+  STATUS status.mux.la -> -1 URLError(SSLError(1, '[SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1081)'))
+ROOT auth.mux.la -> -1 ct= server= newapi_ver= title='' len=93
+  STATUS auth.mux.la -> -1 URLError(SSLError(1, '[SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1081)'))
+ROOT capi.mux.la -> -1 ct= server= newapi_ver= title='' len=93
+  STATUS capi.mux.la -> -1 URLError(SSLError(1, '[SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1081)'))
+ROOT compat.mux.la -> -1 ct= server= newapi_ver= title='' len=93
+  STATUS compat.mux.la -> -1 URLError(SSLError(1, '[SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1081)'))
+ROOT api1.mux.la -> -1 ct= server= newapi_ver= title='' len=93
+  STATUS api1.mux.la -> -1 URLError(SSLError(1, '[SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1081)'))
+=== 3. API PATH MATRIX (apex + gemini) ===
+P mux.la/api/setup -> 200 len=76 | {"data":{"status":true,"root_init":false,"database_type":""},"success":true}
+P mux.la/api/notice -> 200 len=39 | {"success":true,"message":"","data":""}
+P mux.la/api/home_page_content -> 200 len=39 | {"success":true,"message":"","data":""}
+P mux.la/api/about -> 200 len=6000 | {"success":true,"message":"","data":"      \n\u003cstyle\u003e\n  body:has(\u003e #ftcp-profile:only-child) {\n    margin: 0;\n  }\n\n  #ftcp-profile {\n    all: initial;\n    display: block;\n    width: 100%;\n    overflow: hidden;\n    isolation: isolate;\n 
+P mux.la/api/pricing -> 200 len=6000 | {"auto_groups":["default"],"data":[{"model_name":"claude-fable-5-2","vendor_id":1,"quota_type":0,"model_ratio":37.5,"model_price":0,"owner_by":"","completion_ratio":1,"enable_groups":["Claude CCMax【0注coding】","default","Claude-CCMAX【微注coding】","Claude-AWS-Bedr
+P mux.la/api/models -> 401 len=142 | {"code":"AUTH_UNAUTHORIZED","message":"Unauthorized, invalid access token","message_key":"Unauthorized, invalid access token","success":false}
+P mux.la/api/group -> 401 len=142 | {"code":"AUTH_UNAUTHORIZED","message":"Unauthorized, invalid access token","message_key":"Unauthorized, invalid access token","success":false}
+P mux.la/api/option/ -> 401 len=142 | {"code":"AUTH_UNAUTHORIZED","message":"Unauthorized, invalid access token","message_key":"Unauthorized, invalid access token","success":false}
+P mux.la/api/channel/ -> 401 len=142 | {"code":"AUTH_UNAUTHORIZED","message":"Unauthorized, invalid access token","message_key":"Unauthorized, invalid access token","success":false}
+P mux.la/api/user/self -> 401 len=142 | {"code":"AUTH_UNAUTHORIZED","message":"Unauthorized, invalid access token","message_key":"Unauthorized, invalid access token","success":false}
+P mux.la/api/user/ -> 401 len=142 | {"code":"AUTH_UNAUTHORIZED","message":"Unauthorized, invalid access token","message_key":"Unauthorized, invalid access token","success":false}
+P mux.la/api/token/ -> 401 len=142 | {"code":"AUTH_UNAUTHORIZED","message":"Unauthorized, invalid access token","message_key":"Unauthorized, invalid access token","success":false}
+P mux.la/api/log/ -> 401 len=142 | {"code":"AUTH_UNAUTHORIZED","message":"Unauthorized, invalid access token","message_key":"Unauthorized, invalid access token","success":false}
+P mux.la/api/redemption/ -> 401 len=142 | {"code":"AUTH_UNAUTHORIZED","message":"Unauthorized, invalid access token","message_key":"Unauthorized, invalid access token","success":false}
+P mux.la/api/verification -> 200 len=159 | {"message":"New user registration has been disabled by administrator","message_key":"New user registration has been disabled by administrator","success":false}
+P mux.la/api/oauth/github -> 403 len=123 | {"message":"State parameter is empty or mismatched","message_key":"State parameter is empty or mismatched","success":false}
+P mux.la/api/oauth/telegram/login -> 410 len=143 | {"code":"TELEGRAM_LEGACY_AUTH_REMOVED","message":"Telegram login has changed. Reload the page and start Telegram OAuth again.","success":false}
+P mux.la/api/user/register -> 401 len=142 | {"code":"AUTH_UNAUTHORIZED","message":"Unauthorized, invalid access token","message_key":"Unauthorized, invalid access token","success":false}
+P mux.la/api/user/login -> 401 len=142 | {"code":"AUTH_UNAUTHORIZED","message":"Unauthorized, invalid access token","message_key":"Unauthorized, invalid access token","success":false}
+P mux.la/api/keys -> 404 len=103 | {"error":{"message":"Invalid URL (GET /api/keys)","type":"invalid_request_error","param":"","code":""}}
+P mux.la/api/hub/endpoints -> 404 len=112 | {"error":{"message":"Invalid URL (GET /api/hub/endpoints)","type":"invalid_request_error","param":"","code":""}}
+P mux.la/api/hub -> 404 len=102 | {"error":{"message":"Invalid URL (GET /api/hub)","type":"invalid_request_error","param":"","code":""}}
+P mux.la/api/admin/api-token -> 404 len=114 | {"error":{"message":"Invalid URL (GET /api/admin/api-token)","type":"invalid_request_error","param":"","code":""}}
+P mux.la/api/admin/suppliers -> 404 len=114 | {"error":{"message":"Invalid URL (GET /api/admin/suppliers)","type":"invalid_request_error","param":"","code":""}}
+P mux.la/api/admin/runtime-health -> 404 len=119 | {"error":{"message":"Invalid URL (GET /api/admin/runtime-health)","type":"invalid_request_error","param":"","code":""}}
+P mux.la/api/overview -> 404 len=107 | {"error":{"message":"Invalid URL (GET /api/overview)","type":"invalid_request_error","param":"","code":""}}
+P mux.la/api/settings -> 404 len=107 | {"error":{"message":"Invalid URL (GET /api/settings)","type":"invalid_request_error","param":"","code":""}}
+P mux.la/api/templates -> 404 len=108 | {"error":{"message":"Invalid URL (GET /api/templates)","type":"invalid_request_error","param":"","code":""}}
+P mux.la/api/portal/accounts -> 404 len=114 | {"error":{"message":"Invalid URL (GET /api/portal/accounts)","type":"invalid_request_error","param":"","code":""}}
+P mux.la/api/portal/proxies -> 404 len=113 | {"error":{"message":"Invalid URL (GET /api/portal/proxies)","type":"invalid_request_error","param":"","code":""}}
+P mux.la/api/portal/subaccounts -> 404 len=117 | {"error":{"message":"Invalid URL (GET /api/portal/subaccounts)","type":"invalid_request_error","param":"","code":""}}
+P mux.la/api/vms -> 404 len=102 | {"error":{"message":"Invalid URL (GET /api/vms)","type":"invalid_request_error","param":"","code":""}}
+P mux.la/api/auth/me -> 404 len=106 | {"error":{"message":"Invalid URL (GET /api/auth/me)","type":"invalid_request_error","param":"","code":""}}
+P mux.la/api/docs -> 404 len=103 | {"error":{"message":"Invalid URL (GET /api/docs)","type":"invalid_request_error","param":"","code":""}}
+P mux.la/api/swagger -> 404 len=106 | {"error":{"message":"Invalid URL (GET /api/swagger)","type":"invalid_request_error","param":"","code":""}}
+P mux.la/api/swagger/index.html -> 404 len=117 | {"error":{"message":"Invalid URL (GET /api/swagger/index.html)","type":"invalid_request_error","param":"","code":""}}
+P mux.la/openapi.json -> 200 len=1765 | <!doctype html> <html lang="en">   <head>     <meta charset="UTF-8" />     <link rel="icon" type="image/png" href="/logo.png" />     <meta name="viewport" content="width=device-width, initial-scale=1.0" />     <meta name="google" content="notranslate" />      
+P mux.la/v1/models -> 401 len=124 | {"error":{"code":"","message":"Invalid token (request id: 202701011937432952824238268d9d6qV44CGJv)","type":"new_api_error"}}
+P mux.la/v1beta/models -> 401 len=124 | {"error":{"code":"","message":"Invalid token (request id: 202701011937436502523898268d9d6zeaZoCJ8)","type":"new_api_error"}}
+P mux.la/v1beta/models/gemini-4-neon -> 405 len=0 | 
+P mux.la/robots.txt -> 200 len=1765 | <!doctype html> <html lang="en">   <head>     <meta charset="UTF-8" />     <link rel="icon" type="image/png" href="/logo.png" />     <meta name="viewport" content="width=device-width, initial-scale=1.0" />     <meta name="google" content="notranslate" />      
+P mux.la/sitemap.xml -> 200 len=1765 | <!doctype html> <html lang="en">   <head>     <meta charset="UTF-8" />     <link rel="icon" type="image/png" href="/logo.png" />     <meta name="viewport" content="width=device-width, initial-scale=1.0" />     <meta name="google" content="notranslate" />      
+P mux.la/.well-known/openid-configuration -> 200 len=1765 | <!doctype html> <html lang="en">   <head>     <meta charset="UTF-8" />     <link rel="icon" type="image/png" href="/logo.png" />     <meta name="viewport" content="width=device-width, initial-scale=1.0" />     <meta name="google" content="notranslate" />      
+P gemini.mux.la/api/setup -> 200 len=76 | {"data":{"status":true,"root_init":false,"database_type":""},"success":true}
+P gemini.mux.la/api/notice -> 200 len=39 | {"success":true,"message":"","data":""}
+P gemini.mux.la/api/home_page_content -> 200 len=39 | {"success":true,"message":"","data":""}
+P gemini.mux.la/api/about -> 200 len=39 | {"success":true,"message":"","data":""}
+P gemini.mux.la/api/pricing -> 200 len=6000 | {"auto_groups":["default"],"data":[{"model_name":"gemini-nano-banana-2.1","vendor_id":1,"quota_type":0,"model_ratio":37.5,"model_price":0,"owner_by":"","completion_ratio":4,"enable_groups":["vt"],"supported_endpoint_types":["gemini","openai"],"billing_mode":"t
+P gemini.mux.la/api/models -> 401 len=142 | {"code":"AUTH_UNAUTHORIZED","message":"Unauthorized, invalid access token","message_key":"Unauthorized, invalid access token","success":false}
+P gemini.mux.la/api/group -> 401 len=142 | {"code":"AUTH_UNAUTHORIZED","message":"Unauthorized, invalid access token","message_key":"Unauthorized, invalid access token","success":false}
+P gemini.mux.la/api/option/ -> 401 len=142 | {"code":"AUTH_UNAUTHORIZED","message":"Unauthorized, invalid access token","message_key":"Unauthorized, invalid access token","success":false}
+P gemini.mux.la/api/channel/ -> 401 len=142 | {"code":"AUTH_UNAUTHORIZED","message":"Unauthorized, invalid access token","message_key":"Unauthorized, invalid access token","success":false}
+P gemini.mux.la/api/user/self -> 401 len=142 | {"code":"AUTH_UNAUTHORIZED","message":"Unauthorized, invalid access token","message_key":"Unauthorized, invalid access token","success":false}
+P gemini.mux.la/api/user/ -> 401 len=142 | {"code":"AUTH_UNAUTHORIZED","message":"Unauthorized, invalid access token","message_key":"Unauthorized, invalid access token","success":false}
+P gemini.mux.la/api/token/ -> 401 len=142 | {"code":"AUTH_UNAUTHORIZED","message":"Unauthorized, invalid access token","message_key":"Unauthorized, invalid access token","success":false}
+P gemini.mux.la/api/log/ -> 401 len=142 | {"code":"AUTH_UNAUTHORIZED","message":"Unauthorized, invalid access token","message_key":"Unauthorized, invalid access token","success":false}
+P gemini.mux.la/api/redemption/ -> 401 len=142 | {"code":"AUTH_UNAUTHORIZED","message":"Unauthorized, invalid access token","message_key":"Unauthorized, invalid access token","success":false}
+P gemini.mux.la/api/verification -> 200 len=159 | {"message":"New user registration has been disabled by administrator","message_key":"New user registration has been disabled by administrator","success":false}
+P gemini.mux.la/api/oauth/github -> 403 len=123 | {"message":"State parameter is empty or mismatched","message_key":"State parameter is empty or mismatched","success":false}
+P gemini.mux.la/api/oauth/telegram/login -> 410 len=143 | {"code":"TELEGRAM_LEGACY_AUTH_REMOVED","message":"Telegram login has changed. Reload the page and start Telegram OAuth again.","success":false}
+P gemini.mux.la/api/user/register -> 401 len=142 | {"code":"AUTH_UNAUTHORIZED","message":"Unauthorized, invalid access token","message_key":"Unauthorized, invalid access token","success":false}
+P gemini.mux.la/api/user/login -> 401 len=142 | {"code":"AUTH_UNAUTHORIZED","message":"Unauthorized, invalid access token","message_key":"Unauthorized, invalid access token","success":false}
+P gemini.mux.la/api/keys -> 404 len=103 | {"error":{"message":"Invalid URL (GET /api/keys)","type":"invalid_request_error","param":"","code":""}}
+P gemini.mux.la/api/hub/endpoints -> 404 len=112 | {"error":{"message":"Invalid URL (GET /api/hub/endpoints)","type":"invalid_request_error","param":"","code":""}}
+P gemini.mux.la/api/hub -> 404 len=102 | {"error":{"message":"Invalid URL (GET /api/hub)","type":"invalid_request_error","param":"","code":""}}
+P gemini.mux.la/api/admin/api-token -> 404 len=114 | {"error":{"message":"Invalid URL (GET /api/admin/api-token)","type":"invalid_request_error","param":"","code":""}}
+P gemini.mux.la/api/admin/suppliers -> 404 len=114 | {"error":{"message":"Invalid URL (GET /api/admin/suppliers)","type":"invalid_request_error","param":"","code":""}}
+P gemini.mux.la/api/admin/runtime-health -> 404 len=119 | {"error":{"message":"Invalid URL (GET /api/admin/runtime-health)","type":"invalid_request_error","param":"","code":""}}
+P gemini.mux.la/api/overview -> 404 len=107 | {"error":{"message":"Invalid URL (GET /api/overview)","type":"invalid_request_error","param":"","code":""}}
+P gemini.mux.la/api/settings -> 404 len=107 | {"error":{"message":"Invalid URL (GET /api/settings)","type":"invalid_request_error","param":"","code":""}}
+P gemini.mux.la/api/templates -> 404 len=108 | {"error":{"message":"Invalid URL (GET /api/templates)","type":"invalid_request_error","param":"","code":""}}
+P gemini.mux.la/api/portal/accounts -> 404 len=114 | {"error":{"message":"Invalid URL (GET /api/portal/accounts)","type":"invalid_request_error","param":"","code":""}}
+P gemini.mux.la/api/portal/proxies -> 404 len=113 | {"error":{"message":"Invalid URL (GET /api/portal/proxies)","type":"invalid_request_error","param":"","code":""}}
+P gemini.mux.la/api/portal/subaccounts -> 404 len=117 | {"error":{"message":"Invalid URL (GET /api/portal/subaccounts)","type":"invalid_request_error","param":"","code":""}}
+P gemini.mux.la/api/vms -> 404 len=102 | {"error":{"message":"Invalid URL (GET /api/vms)","type":"invalid_request_error","param":"","code":""}}
+P gemini.mux.la/api/auth/me -> 404 len=106 | {"error":{"message":"Invalid URL (GET /api/auth/me)","type":"invalid_request_error","param":"","code":""}}
+P gemini.mux.la/api/docs -> 404 len=103 | {"error":{"message":"Invalid URL (GET /api/docs)","type":"invalid_request_error","param":"","code":""}}
+P gemini.mux.la/api/swagger -> 404 len=106 | {"error":{"message":"Invalid URL (GET /api/swagger)","type":"invalid_request_error","param":"","code":""}}
+P gemini.mux.la/api/swagger/index.html -> 404 len=117 | {"error":{"message":"Invalid URL (GET /api/swagger/index.html)","type":"invalid_request_error","param":"","code":""}}
+P gemini.mux.la/openapi.json -> 200 len=1765 | <!doctype html> <html lang="en">   <head>     <meta charset="UTF-8" />     <link rel="icon" type="image/png" href="/logo.png" />     <meta name="viewport" content="width=device-width, initial-scale=1.0" />     <meta name="google" content="notranslate" />      
+P gemini.mux.la/v1/models -> 401 len=124 | {"error":{"code":"","message":"Invalid token (request id: 202701011938006861441058268d9d6w3CXXv4A)","type":"new_api_error"}}
+P gemini.mux.la/v1beta/models -> 401 len=124 | {"error":{"code":"","message":"Invalid token (request id: 202701011938010529858138268d9d67cm1McNc)","type":"new_api_error"}}
+P gemini.mux.la/v1beta/models/gemini-4-neon -> 405 len=0 | 
+P gemini.mux.la/robots.txt -> 200 len=1765 | <!doctype html> <html lang="en">   <head>     <meta charset="UTF-8" />     <link rel="icon" type="image/png" href="/logo.png" />     <meta name="viewport" content="width=device-width, initial-scale=1.0" />     <meta name="google" content="notranslate" />      
+P gemini.mux.la/sitemap.xml -> 200 len=1765 | <!doctype html> <html lang="en">   <head>     <meta charset="UTF-8" />     <link rel="icon" type="image/png" href="/logo.png" />     <meta name="viewport" content="width=device-width, initial-scale=1.0" />     <meta name="google" content="notranslate" />      
+P gemini.mux.la/.well-known/openid-configuration -> 200 len=1765 | <!doctype html> <html lang="en">   <head>     <meta charset="UTF-8" />     <link rel="icon" type="image/png" href="/logo.png" />     <meta name="viewport" content="width=device-width, initial-scale=1.0" />     <meta name="google" content="notranslate" />      
+=== 4. ANON POST TESTS ===
+POST gemini-native anon -> 401 | {"error":{"code":"","message":"Invalid token (request id: 202701011938029277617008268d9d6JSDAbRPb)","type":"new_api_error"}}
+POST gemini-native x-goog-api-key sk-test -> 401 | {"error":{"code":"","message":"Invalid token (request id: 202701011938034354037968268d9d6mlQ7PBJZ)","type":"new_api_error"}}
+POST gemini-native Bearer sk-test -> 401 | {"error":{"code":"","message":"Invalid token (request id: 202701011938039750655168268d9d6GScHAvLd)","type":"new_api_error"}}
+POST openai anon -> 401 | {"error":{"code":"","message":"Invalid token (request id: 202701011938045014291508268d9d65gUso9J2)","type":"new_api_error"}}
+POST openai Bearer sk-test -> 401 | {"error":{"code":"","message":"Invalid token (request id: 202701011938050136919548268d9d6DIvJtgG5)","type":"new_api_error"}}
+POST gemini.mux.la openai anon -> 401 | {"error":{"code":"","message":"Invalid token (request id: 202701011938055613996388268d9d6ds67UYwV)","type":"new_api_error"}}
+POST gemini.mux.la native anon -> 401 | {"error":{"code":"","message":"Invalid token (request id: 202701011938060738717198268d9d6wU5gHJIO)","type":"new_api_error"}}
+POST gemini.mux.la native Bearer sk-test -> 401 | {"error":{"code":"","message":"Invalid token (request id: 202701011938066568525948268d9d6PwGUbWTs)","type":"new_api_error"}}
+=== 5. LOGIN DEFAULT CREDS (new-api) ===
+LOGIN gemini.mux.la root/123456 -> 200 | {"message":"Username or password is incorrect, or user has been banned","message_key":"Username or password is incorrect, or user has been banned","success":false}
+LOGIN gemini.mux.la root/root -> 200 | {"message":"Username or password is incorrect, or user has been banned","message_key":"Username or password is incorrect, or user has been banned","success":false}
+LOGIN gemini.mux.la admin/admin -> 200 | {"message":"Username or password is incorrect, or user has been banned","message_key":"Username or password is incorrect, or user has been banned","success":false}
+LOGIN gemini.mux.la admin/123456 -> 429 | <html> <head><title>429 Too Many Requests</title></head> <body> <center><h1>429 Too Many Requests</h1></center> <hr><center>nginx</center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable MSIE and Chrome friendly error page --> <!--
+LOGIN gemini.mux.la admin/admin123456 -> 429 | <html> <head><title>429 Too Many Requests</title></head> <body> <center><h1>429 Too Many Requests</h1></center> <hr><center>nginx</center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable MSIE and Chrome friendly error page --> <!--
+LOGIN gemini.mux.la root/password -> 429 | <html> <head><title>429 Too Many Requests</title></head> <body> <center><h1>429 Too Many Requests</h1></center> <hr><center>nginx</center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable MSIE and Chrome friendly error page --> <!--
+LOGIN mux.la root/123456 -> 200 | {"message":"Username or password is incorrect, or user has been banned","message_key":"Username or password is incorrect, or user has been banned","success":false}
+LOGIN mux.la root/root -> 200 | {"message":"Username or password is incorrect, or user has been banned","message_key":"Username or password is incorrect, or user has been banned","success":false}
+LOGIN mux.la admin/admin -> 200 | {"message":"Username or password is incorrect, or user has been banned","message_key":"Username or password is incorrect, or user has been banned","success":false}
+LOGIN mux.la admin/123456 -> 200 | {"message":"Username or password is incorrect, or user has been banned","message_key":"Username or password is incorrect, or user has been banned","success":false}
+LOGIN mux.la admin/admin123456 -> 200 | {"message":"Username or password is incorrect, or user has been banned","message_key":"Username or password is incorrect, or user has been banned","success":false}
+LOGIN mux.la root/password -> 429 | <html> <head><title>429 Too Many Requests</title></head> <body> <center><h1>429 Too Many Requests</h1></center> <hr><center>nginx/1.30.5</center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable MSIE and Chrome friendly error page --
+=== 6. TOKEN SELF-TEST ===
+DONE 2027-01-01T19:38:13Z
