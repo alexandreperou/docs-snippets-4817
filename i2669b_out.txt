@@ -1,0 +1,58 @@
+==== A: mux.la subdomains
+docker-registry.mux.la ['47.88.78.218'] 200 srv=nginx/1.30.9 ct= len 0 | 
+ops.mux.la ['47.88.78.218'] 200 srv=nginx/1.30.9 ct=text/html; charset=utf-8 len 532 | <!doctype html> <html lang="zh-CN">   <head>     <meta charset="UTF-8" />     <meta name="viewport" 
+bak.mux.la ['38.145.218.130'] 200 srv=nginx/1.30.5 ct=text/html; charset=utf-8 len 1765 | <!doctype html> <html lang="en">   <head>     <meta charset="UTF-8" />     <link rel="icon" type="im
+ark-api.mux.la ['47.88.78.218'] 0 srv= ct= len 97 | ERR:URLError(SSLError(1, '[SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1081)'))
+docs.mux.la ['47.88.78.218'] 200 srv=nginx/1.30.9 ct=text/html len 17475 | <!DOCTYPE html> <html lang="zh-CN" dir="ltr">   <head>     <meta charset="utf-8">     <meta name="vi
+uptime.mux.la ['47.88.78.218'] 0 srv= ct= len 97 | ERR:URLError(SSLError(1, '[SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1081)'))
+aws.mux.la ['47.88.78.218'] 0 srv= ct= len 97 | ERR:URLError(SSLError(1, '[SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1081)'))
+azure.mux.la ['47.88.78.218'] 0 srv= ct= len 97 | ERR:URLError(SSLError(1, '[SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1081)'))
+claude.mux.la ['47.88.78.218'] 0 srv= ct= len 97 | ERR:URLError(SSLError(1, '[SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1081)'))
+openai.mux.la ['162.35.56.10'] 200 srv=nginx ct=text/html; charset=utf-8 len 1765 | <!doctype html> <html lang="en">   <head>     <meta charset="UTF-8" />     <link rel="icon" type="im
+gemini.mux.la ['162.35.56.10'] 200 srv=nginx ct=text/html; charset=utf-8 len 1765 | <!doctype html> <html lang="en">   <head>     <meta charset="UTF-8" />     <link rel="icon" type="im
+xai.mux.la ['47.88.78.218'] 0 srv= ct= len 97 | ERR:URLError(SSLError(1, '[SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1081)'))
+gemini512.mux.la ['162.35.56.10'] 200 srv=nginx ct=text/html; charset=utf-8 len 1765 | <!doctype html> <html lang="en">   <head>     <meta charset="UTF-8" />     <link rel="icon" type="im
+key.mux.la ['162.35.56.10'] 200 srv=nginx ct=text/html; charset=utf-8 len 1765 | <!doctype html> <html lang="en">   <head>     <meta charset="UTF-8" />     <link rel="icon" type="im
+anti.mux.la ['38.145.220.252'] 0 srv= ct= len 97 | ERR:URLError(SSLError(1, '[SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1081)'))
+vision.mux.la ['47.88.78.218'] 0 srv= ct= len 97 | ERR:URLError(SSLError(1, '[SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1081)'))
+muse.mux.la ['47.88.78.218'] 0 srv= ct= len 97 | ERR:URLError(SSLError(1, '[SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1081)'))
+canvas.mux.la ['47.88.78.218'] 0 srv= ct= len 97 | ERR:URLError(SSLError(1, '[SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1081)'))
+use1.mux.la ['47.88.78.218'] 0 srv= ct= len 97 | ERR:URLError(SSLError(1, '[SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1081)'))
+use2.mux.la ['162.35.56.10'] 200 srv=nginx ct=text/html; charset=utf-8 len 1765 | <!doctype html> <html lang="en">   <head>     <meta charset="UTF-8" />     <link rel="icon" type="im
+sg.mux.la ['47.88.78.218'] 0 srv= ct= len 97 | ERR:URLError(SSLError(1, '[SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1081)'))
+home.mux.la ['47.88.78.218'] 0 srv= ct= len 97 | ERR:URLError(SSLError(1, '[SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1081)'))
+v.mux.la ['162.35.56.10'] 200 srv=nginx ct=text/html; charset=utf-8 len 1765 | <!doctype html> <html lang="en">   <head>     <meta charset="UTF-8" />     <link rel="icon" type="im
+c.mux.la ['47.88.78.218'] 0 srv= ct= len 97 | ERR:URLError(SSLError(1, '[SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1081)'))
+mo.mux.la ['206.72.200.6'] 200 srv=nginx ct=text/html; charset=utf-8 len 740 | <!doctype html> <html lang="zh-CN">   <head>     <meta charset="UTF-8" />     <meta name="viewport" 
+or.mux.la ['47.88.78.218'] 0 srv= ct= len 97 | ERR:URLError(SSLError(1, '[SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1081)'))
+mux.la ['38.145.218.130'] 200 srv=nginx/1.30.5 ct=text/html; charset=utf-8 len 1765 | <!doctype html> <html lang="en">   <head>     <meta charset="UTF-8" />     <link rel="icon" type="im
+www.mux.la ['38.145.218.130'] 200 srv=nginx/1.30.5 ct=text/html; charset=utf-8 len 1765 | <!doctype html> <html lang="en">   <head>     <meta charset="UTF-8" />     <link rel="icon" type="im
+==== B: docker-registry api
+https://docker-registry.mux.la/v2/ 401 auth=Basic realm="local-registry" api=registry/2.0 | {"errors":[{"code":"UNAUTHORIZED","message":"authentication required","detail":null}]}
+
+https://docker-registry.mux.la/v2/_catalog?n=200 401 auth=Basic realm="local-registry" api=registry/2.0 | {"errors":[{"code":"UNAUTHORIZED","message":"authentication required","detail":[{"Type":"registry","Class":"","Name":"catalog","Action":"*"}]}]}
+
+https://docker-registry.mux.la/v2/_catalog 401 auth=Basic realm="local-registry" api=registry/2.0 | {"errors":[{"code":"UNAUTHORIZED","message":"authentication required","detail":[{"Type":"registry","Class":"","Name":"catalog","Action":"*"}]}]}
+
+http://docker-registry.mux.la/v2/ 401 auth=Basic realm="local-registry" api=registry/2.0 | {"errors":[{"code":"UNAUTHORIZED","message":"authentication required","detail":null}]}
+
+http://docker-registry.mux.la/v2/_catalog?n=200 401 auth=Basic realm="local-registry" api=registry/2.0 | {"errors":[{"code":"UNAUTHORIZED","message":"authentication required","detail":[{"Type":"registry","Class":"","Name":"catalog","Action":"*"}]}]}
+
+==== C: 101aix/harmonysteep/xkk hosts
+platform-admin.101aix.com ['104.21.43.168', '172.67.182.134', '2606:4700:3032::ac43:b686', '2606:4700:3035::6815:2ba8'] 200 srv=cloudflare len 19998 | <!DOCTYPE html><html><head><meta charset="utf-8"/><meta name="viewport" content="initial-scale=1, maximum-scale=1, user-
+platform.101aix.com ['101.201.172.167', '123.56.151.124', '60.205.242.53'] 200 srv= len 18860 | <!DOCTYPE html><html lang="zh" style="--font-inter:&#x27;inter&#x27;, &#x27;inter Fallback&#x27;;--font-geist-mono:&#x27
+router.101aix.com ['101.201.172.167', '123.56.151.124', '60.205.242.53'] 404 srv= len 153 | <html> <head><title>404 Not Found</title></head> <body> <center><h1>404 Not Found</h1></center> <hr><center>nginx/1.
+sub2kling.101aix.com ['43.110.31.120', '47.251.70.125'] 200 srv= len 3590 | <!doctype html> <html lang="zh-CN">   <head>     <meta charset="UTF-8" />     <link rel="icon" type="image/svg+xml" href
+seaart.101aix.com ['43.110.31.120', '47.251.70.125'] 200 srv= len 1388 | <!doctype html> <html lang="en">   <head>     <meta charset="UTF-8" />     <link rel="icon" type="image/png" href="/logo
+static.101aix.com ['155.102.130.206'] 403 srv=ESA len 1021 | <!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8"><title>403 Forbidden</title><style>body,html{height:100%;d
+api.101aix.com ['43.110.31.120', '47.251.70.125'] 200 srv= len 1388 | <!doctype html> <html lang="en">   <head>     <meta charset="UTF-8" />     <link rel="icon" type="image/png" href="/logo
+ccpool.101aix.com ['43.110.64.83'] 200 srv= len 4792 | <!DOCTYPE html> <html lang="zh-CN"> <head>   <meta charSet="utf-8"/>   <script type="importmap" data-ptx-provider-id-fix
+maxpool.101aix.com ['43.110.150.185'] 200 srv= len 1210 | <!doctype html> <html lang="zh-CN" data-skin="base"> <head>   <meta charset="utf-8"><meta name="viewport" content="width
+ccup.harmonysteep.com ['104.26.10.128', '104.26.11.128', '172.67.69.169', '2606:4700:20::681a:a80', '2606:4700:20::681a:b80', '2606:4700:20::ac43:45a9'] 403 srv=cloudflare len 25 | Your request was blocked.
+gm.harmonysteep.com ['104.26.10.128', '104.26.11.128', '172.67.69.169', '2606:4700:20::681a:a80', '2606:4700:20::681a:b80', '2606:4700:20::ac43:45a9'] 403 srv=cloudflare len 2000 | <!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content-Type" content="text/htm
+mail.harmonysteep.com ['104.26.10.128', '104.26.11.128', '172.67.69.169', '2606:4700:20::681a:a80', '2606:4700:20::681a:b80', '2606:4700:20::ac43:45a9'] 403 srv=cloudflare len 25 | Your request was blocked.
+www.harmonysteep.com ['104.26.10.128', '104.26.11.128', '172.67.69.169', '2606:4700:20::681a:a80', '2606:4700:20::681a:b80', '2606:4700:20::ac43:45a9'] 403 srv=cloudflare len 25 | Your request was blocked.
+keyman.xkk.io ['43.159.108.147', '43.159.109.185'] 200 srv=TencentEdgeOne len 2560 | <!doctype html><html lang="zh"><head><script src="/_app-config-5.7.0-5f4bc1d9.js"></script><meta charset="UTF-8"><meta h
+kapi.xkk.io ['43.159.108.147', '43.159.109.185'] 200 srv=TencentEdgeOne len 38 | {"code":401,"msg":"账号未登录","data":null}
+mail.xkk.io ['154.92.108.88'] 0 srv= len 39 | ERR:URLError(TimeoutError('timed out'))
+DONE
