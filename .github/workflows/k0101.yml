@@ -2,15 +2,24 @@ name: k0101
 on:
   push:
     paths-ignore:
-      - 'out_k0101.txt'
+      - 'out_k0101*.txt'
+      - '.done_*'
 permissions:
   contents: write
 jobs:
   k:
+    strategy:
+      fail-fast: false
+      max-parallel: 6
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5]
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
         with:
           persist-credentials: true
-      - run: bash k0101_run.sh
+      - name: probe shard
+        env:
+          SHARD: ${{ matrix.shard }}
+        run: bash k0101_run.sh
