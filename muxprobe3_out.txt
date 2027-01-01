@@ -1,0 +1,18 @@
+REGISTER mike_wilson -> 200 | {"message":"","success":true}
+USER = mike_wilson
+LOGIN -> 200 | {"data":{"access_expires_at":1798833533,"access_token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl91c2UiOiJhY2Nlc3MiLCJzaWQiOiIwNzY2MzJhMy0xOWQ1LTRkZWItYWFmNC0xYmU1Njg2NDFkZmEiLCJ1diI6MSwic3YiOjEsImlzcyI6Im5ldy1hcGkiLCJzdWIiOiIyODQiLCJhdWQiOlsibmV3LWFwaS1kYXNoYm9hcmQiXSwiZXhwIjoxNzk4ODMzNTMzLCJuYmYiOjE3OTg4MzI2MjgsImlhdCI6MTc5ODgzMjYzMywianRpIjoiNWZjMTM0ODAtNTkyZC00YjFhLThlNTMtZDAwMTQzM2Q2MTU
+uid=None at_len=392
+SELF -> 200 | {"data":{"aff_code":"AzUr","aff_count":0,"aff_history_quota":0,"aff_quota":0,"available_credit_quota":0,"discord_id":"","display_name":"mike_wilson","email":"","fixed_credit_quota":0,"github_id":"","group":"default","has_password":true,"id":284,"inviter_id":0,"linux_do_id":"","oidc_id":"","permissions":{"admin_permissions":{"audit":{"read":false},"channel":{"operate":false,"read":false,"secret_vie
+SELFGROUPS -> 200 | {"data":{"awsb":{"desc":"","ratio":1},"awsb-lettle":{"desc":"","ratio":1},"azure":{"desc":"","ratio":1},"default":{"desc":"Default group","ratio":1},"doai":{"desc":"","ratio":1},"grok":{"desc":"","ratio":1},"muse":{"desc":"","ratio":1}},"message":"","success":true}
+TOKEN CREATE -> 200 | {"message":"","success":true}
+TOKEN LIST -> 200 | {"data":{"page":1,"page_size":20,"total":1,"items":[{"id":182,"user_id":284,"key":"WLg5**********36bC","status":1,"name":"k1","created_time":1798832635,"accessed_time":1798832635,"expired_time":-1,"remain_quota":500000,"unlimited_quota":true,"model_limits_enabled":false,"model_limits":"","allow_ips":"","used_quota":0,"group":"","cross_group_retry":false,"DeletedAt":null,"allow_user_quota_query":tr
+KEYS= ['sk-WLg5**********36bC']
+MODELS with key sk-WLg5******* -> 401 | {"error":{"code":"","message":"Invalid token (request id: 202701011943566272732528268d9d6t1sONib5)","type":"new_api_error"}}
+PONG grok-4.7 with sk-WLg5******* -> 401 | {"error":{"code":"","message":"Invalid token (request id: 202701011943572552076838268d9d6gw1b974z)","type":"new_api_error"}}
+PONG grok-4.6 with sk-WLg5******* -> 401 | {"error":{"code":"","message":"Invalid token (request id: 202701011943578931298258268d9d6GXA7fnDY)","type":"new_api_error"}}
+PONG grok-4.5 with sk-WLg5******* -> 401 | {"error":{"code":"","message":"Invalid token (request id: 202701011943585353158148268d9d6EmS1PU5G)","type":"new_api_error"}}
+CROSS gemini.mux.la /v1/models -> 401 | {"error":{"code":"","message":"Invalid token (request id: 202701011943591748400088268d9d6rpX42vml)","type":"new_api_error"}}
+CROSS mux.la /v1/models -> 401 | {"error":{"code":"","message":"Invalid token (request id: 202701011943596909448308268d9d6osJf4ORd)","type":"new_api_error"}}
+CROSSLOGIN gemini.mux.la -> 200 | {"message":"Username or password is incorrect, or user has been banned","message_key":"Username or password is incorrect, or user has been banned","success":false}
+CROSSLOGIN mux.la -> 200 | {"message":"Username or password is incorrect, or user has been banned","message_key":"Username or password is incorrect, or user has been banned","success":false}
+DONE 2027-01-01T19:44:01Z
