@@ -9,3 +9,12 @@ import{n as $,x as I,z as q,aP as S,o as E,c as R,a as g,a9 as w,aa as b,a4 as V
 @@ auth-me-anon :: GET /api/auth/me -> 401 (elapsed=9)
 {"detail":"未登录"}
 @@ END auth-me-anon
+@@ announcements-latest :: GET /api/announcements/latest -> 401 (elapsed=13)
+{"detail":"未登录"}
+@@ END announcements-latest
+@@ stations-capabilities :: GET /api/stations/capabilities -> 401 (elapsed=17)
+{"detail":"未登录"}
+@@ END stations-capabilities
+@@ login-admin-empty-token :: POST /api/auth/login -> 400 (elapsed=21)
+{"detail":"该账号已开启真人验证，请完成真人验证后登录"}
+@@ END login-admin-empty-token
