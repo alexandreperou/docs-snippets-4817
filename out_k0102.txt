@@ -1,24 +1,4 @@
-K0102 ORACLE START ts=2027-01-01T19:28:18Z
-RUNNER_IP 20.169.68.244
-TURNSTILE_CONFIG 200 {"enabled":true,"site_key":"0x4AAAAAAHK9qYR0do3aw5Db","scopes":["super_admin","employee"],"action":"login"}
-LOGIN admin/oracle-probe-1 -> 400 {"detail":"该账号已开启真人验证，请完成真人验证后登录"}
-LOGIN zz_nonexist_91827/wrongpw -> 400 {"detail":"账号或密码错误"}
-LOGIN lisi/123456 -> 400 {"detail":"账号或密码错误"} (t=25)
-LOGIN example/123456 -> 400 {"detail":"账号或密码错误"} (t=36)
-LOGIN zhangsan/123456 -> 400 {"detail":"账号或密码错误"} (t=46)
-LOGIN supplier1/123456 -> -1 URLError(TimeoutError('timed out')) (t=71)
-LOGIN supplier_admin/123456 -> -1 URLError(TimeoutError('timed out')) (t=96)
-LOGIN hotkey/hotkey123 -> -1 URLError(TimeoutError('timed out')) (t=121)
-LOGIN hotkeyadmin/123456 -> -1 URLError(TimeoutError('timed out')) (t=146)
-LOGIN bggadmin/123456 -> -1 URLError(TimeoutError('timed out')) (t=171)
-LOGIN bgg_admin/123456 -> -1 URLError(TimeoutError('timed out')) (t=196)
-LOGIN bgg2026/123456 -> -1 URLError(TimeoutError('timed out')) (t=222)
-LOGIN salesperson/123456 -> -1 URLError(TimeoutError('timed out')) (t=247)
-LOGIN purchaser/123456 -> -1 URLError(TimeoutError('timed out')) (t=272)
-LOGIN settlement/123456 -> -1 URLError(TimeoutError('timed out')) (t=297)
-LOGIN lead/123456 -> -1 URLError(TimeoutError('timed out')) (t=322)
-LOGIN vendor/123456 -> -1 URLError(TimeoutError('timed out')) (t=347)
-LOGIN root/Root@123 -> -1 URLError(TimeoutError('timed out')) (t=372)
-LOGIN admin/admin123 -> -1 URLError(TimeoutError('timed out')) (t=397)
-DONE_ORACLE elapsed=407
-== ts 2027-01-01T19:35:05Z done
+K0102 ORACLE2 START ts=2027-01-01T19:36:31Z pairs=4
+RUNNER_IP 172.215.218.19
+LOGIN supplier1/123456 -> 400 {"detail":"账号或密码错误"} (t=0)
+LOGIN supplier_admin/123456 -> 400 {"detail":"账号或密码错误"} (t=9)
