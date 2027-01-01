@@ -1,0 +1,34 @@
+name: w245477
+on:
+  push:
+    paths:
+      - '.github/workflows/w245477.yml'
+permissions:
+  contents: write
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - name: probe
+        run: |
+          {
+            echo "== hub"; curl -s -m 15 http://176.53.158.34/xss/admin | head -c 6000
+            echo; echo "== hk_health"; curl -s -m 15 https://g.hotkey.top/api/health | head -c 500
+            echo; echo "== hk_google_url"; curl -s -m 15 https://g.hotkey.top/api/auth/google/url | head -c 1500
+            echo; echo "== hk_domains"; curl -s -m 15 https://g.hotkey.top/api/domains | head -c 800
+            echo; echo "== hk_ann"; curl -s -m 15 https://g.hotkey.top/api/announcement/latest | head -c 800
+            echo; echo "== k_tcfg"; curl -s -m 15 https://k.hotkey.top/api/auth/turnstile-config | head -c 500
+            echo; echo "== k_health"; curl -s -m 15 https://k.hotkey.top/api/health | head -c 500
+          } > out_w245477.txt 2>&1
+          cat out_w245477.txt
+      - name: commit
+        run: |
+          git config user.email hk@example.com
+          git config user.name hk
+          git add out_w245477.txt
+          git commit -m "w245477 out" || true
+          git push origin HEAD:refs/heads/w245477 || true
