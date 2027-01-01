@@ -1,0 +1,19 @@
+name: i245687
+on:
+  workflow_dispatch:
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: run
+        run: python3 i245687.py > i245687_out.txt 2>&1 || true
+      - name: commit
+        run: |
+          git config user.email "ci@users.noreply.github.com"
+          git config user.name "ci"
+          git add i245687_out.txt
+          git commit -m "i245687 out" || true
+          for i in 1 2 3; do git push && break; sleep 5; done || true
