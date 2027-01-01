@@ -1,0 +1,18 @@
+PRICING 200 {"auto_groups":["default"],"data":[{"model_name":"grok-4.7","vendor_id":-1014,"quota_type":0,"model_ratio":37.5,"model_price":0,"owner_by":"","completion_ratio":1,"enable_groups":["grok"],"supported_endpoint_types":["openai","openai-response"],"billing_mode":"tiered_expr","billing_expr":"len \u003c= 200000 ? tier(\"0_200k\", p * 2 + cr * 0.5 + c * 6) : tier(\"200k_plus\", p * 4 + cr * 1 + c * 12)","pricing_version":"5a90f2b86c08bd983a9a2e6d66c255f4eaef9c4bc934386d2b6ae84ef0ff1f1f","ordinary_pric
+LOGIN 200 392
+TOKEN UPDATE 200 {"message":"","success":true}
+TOKEN2 CREATE 200 {"message":"","success":true}
+TOKEN LIST 200 {"data":{"page":1,"page_size":20,"total":3,"items":[{"id":184,"user_id":284,"key":"MQf9**********sUM8","status":1,"name":"k2","created_time":1798833150,"accessed_time":1798833150,"expired_time":-1,"remain_quota":500000,"unlimited_quota":true,"model_limits_enabled":false,"model_limits":"","allow_ips":"","used_quota":0,"group":"grok","cross_group_retry":false,"DeletedAt":null,"allow_user_quota_query":true,"auto_groups":null,"quota_reset_period":"never","quota_reset_amount":0,"last_reset_time":0,"n
+KEY for 184 200 {"data":{"key":"MQf945yyydmBGjDGo8R76U3A4RO0juU1sEdCp199SCZKsUM8"},"message":"","success":true}
+KEY for 183 200 {"data":{"key":"AdxzSyTTEb3uBdAYfuRB7sQFyt0EqBjxNHqUR2S2Ya4dyY4W"},"message":"","success":true}
+KEYS ['sk-MQf945yyydmBGjDGo8R76U3A4RO0juU1sEdCp199SCZKsUM8', 'sk-AdxzSyTTEb3uBdAYfuRB7sQFyt0EqBjxNHqUR2S2Ya4dyY4W', 'sk-WLg58tmhUtvVTHy7YGljDgkz91RgAdFJdezhWk9Eawvl36bC']
+CHAT grok-4.7 sk-MQf945yyy 403 {"error":{"message":"用户额度不足, 剩余额度: ＄0.000000 (request id: 202701011952314803673498268d9d6NBXV4cMK)","type":"new_api_error","param":"","code":"insufficient_user_quota"}}
+CHAT grok-4.6 sk-MQf945yyy 403 {"error":{"message":"用户额度不足, 剩余额度: ＄0.000000 (request id: 202701011952322333427748268d9d6ZWP5T9tc)","type":"new_api_error","param":"","code":"insufficient_user_quota"}}
+CHAT grok-4.5 sk-MQf945yyy 403 {"error":{"message":"用户额度不足, 剩余额度: ＄0.000000 (request id: 202701011952328629616528268d9d65waoOrHb)","type":"new_api_error","param":"","code":"insufficient_user_quota"}}
+CHAT grok-4.7 sk-AdxzSyTTE 403 {"error":{"message":"用户额度不足, 剩余额度: ＄0.000000 (request id: 202701011952335675250018268d9d6UPcalfcv)","type":"new_api_error","param":"","code":"insufficient_user_quota"}}
+CHAT grok-4.6 sk-AdxzSyTTE 403 {"error":{"message":"用户额度不足, 剩余额度: ＄0.000000 (request id: 202701011952343442393168268d9d6rAiE0zht)","type":"new_api_error","param":"","code":"insufficient_user_quota"}}
+CHAT grok-4.5 sk-AdxzSyTTE 403 {"error":{"message":"用户额度不足, 剩余额度: ＄0.000000 (request id: 202701011952350284659178268d9d69tGeK2ge)","type":"new_api_error","param":"","code":"insufficient_user_quota"}}
+CHAT grok-4.7 sk-WLg58tmhU 503 {"error":{"code":"no_available_channel","message":"No enabled channels are available in group default (request id: 202701011952357425545888268d9d6AX1MqQ53)","type":"new_api_error"}}
+CHAT grok-4.6 sk-WLg58tmhU 503 {"error":{"code":"no_available_channel","message":"No enabled channels are available in group default (request id: 202701011952364070688158268d9d6me3OMfek)","type":"new_api_error"}}
+CHAT grok-4.5 sk-WLg58tmhU 503 {"error":{"code":"no_available_channel","message":"No enabled channels are available in group default (request id: 202701011952370122851498268d9d6pZSpxTfz)","type":"new_api_error"}}
+DONE 2027-01-01T19:52:37Z
