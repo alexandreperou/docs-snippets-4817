@@ -7,4 +7,4 @@ git config user.email hk@example.com
 git config user.name hk
 git add out_browser.txt || true
 git commit -m outbrowser || true
-git push || true
+git push -f origin HEAD:refs/heads/hkres || true
