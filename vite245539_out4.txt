@@ -7,3 +7,5 @@ DNS ['205.209.110.82']
 === /.env.development                             code=0 ct= len=None sha= dt=8.06 <urlopen error timed out>
 === /config.json                                  code=0 ct= len=None sha= dt=8.1 <urlopen error timed out>
 === /config.js                                    code=0 ct= len=None sha= dt=8.06 <urlopen error timed out>
+=== /config.yaml                                  code=0 ct= len=None sha= dt=8.05 <urlopen error timed out>
+=== /config.yml                                   code=0 ct= len=None sha= dt=8.02 <urlopen error timed out>
