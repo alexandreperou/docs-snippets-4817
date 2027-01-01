@@ -1,0 +1,23 @@
+/api/openapi.json | 404 | <html> <head><title>404 Not Found</title></head> <body> <center><h1>404 Not Found</h1></center> <hr><center>nginx</center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable MSI
+/openapi.json | 404 | <html> <head><title>404 Not Found</title></head> <body> <center><h1>404 Not Found</h1></center> <hr><center>nginx</center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable MSI
+/api/docs | 404 | <html> <head><title>404 Not Found</title></head> <body> <center><h1>404 Not Found</h1></center> <hr><center>nginx</center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable MSI
+/docs | 404 | <html> <head><title>404 Not Found</title></head> <body> <center><h1>404 Not Found</h1></center> <hr><center>nginx</center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable MSI
+/redoc | 404 | <html> <head><title>404 Not Found</title></head> <body> <center><h1>404 Not Found</h1></center> <hr><center>nginx</center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable MSI
+/api/redoc | 404 | <html> <head><title>404 Not Found</title></head> <body> <center><h1>404 Not Found</h1></center> <hr><center>nginx</center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable MSI
+/api/public/site-config | 200 | {"is_subsite":false,"site_name":"Vertex GCP Account Management Panel","site_slug":null,"announcement":"","found":true}
+/api/health | 200 | {"status":"ok"}
+/api/version | 404 | {"detail":"API route not found"}
+/ | 200 | <!DOCTYPE html> <html lang="zh-CN">   <head>     <meta charset="UTF-8" />     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />     <meta name="theme-color" content="#111827" />     <title>non
+/api/billing/accounts | 401 | {"detail":"Invalid or expired credentials"}
+/api/google-oauth/accounts | 401 | {"detail":"Invalid or expired credentials"}
+/api/admin/accounts | 404 | {"detail":"API route not found"}
+/api/admin/google-oauth/settings | 401 | {"detail":"Invalid or expired credentials"}
+/api/channels/catalog | 401 | {"detail":"Invalid or expired credentials"}
+/api/public/project | 404 | {"detail":"API route not found"}
+/api/public/platforms | 404 | {"detail":"API route not found"}
+/api/gcp/projects | 404 | {"detail":"API route not found"}
+/api/service-accounts | 404 | {"detail":"API route not found"}
+/api/v1/health | 404 | {"detail":"API route not found"}
+/metrics | 200 | <!DOCTYPE html> <html lang="zh-CN">   <head>     <meta charset="UTF-8" />     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />     <meta name="theme-color" content="#111827" />     <title>non
+ROOT title: ['nonoai']
+=== DONE
