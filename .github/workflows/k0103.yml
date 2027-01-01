@@ -1,0 +1,19 @@
+name: k0103
+on:
+  push:
+    branches: [k0103]
+    paths-ignore:
+      - 'out_k0103*'
+      - '.done_*'
+permissions:
+  contents: write
+jobs:
+  k:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - name: solve
+        run: bash k0103_run.sh
