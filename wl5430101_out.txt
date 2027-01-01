@@ -1,0 +1,5 @@
+STATUS 200 {"success":true,"message":"","data":{"system_name":"Richguy Relay Core","version":"v0.8.4","email_verification":false,"turnstile_check":false,"password_login_enabled":true,"quota_per_unit":500000}}
+CHALLENGE 0 200 {"ok":true,"challenge":{"question":"17 - 2 = ?","token":"eyJpZCI6ImRiODc3ZTcwLTA0ODYtNDhhMS05ZTE4LTg3YTIyNTg2NTliNCIsImlhdCI6MTc5ODg0MTI1ODQyMSwiZXhwIjoxNzk4ODQxODU4NDIxLCJhbnMiOiIxNSJ9.9vtKcHasYU7Unm365CzWp-2ioT87n8y0TS0MjxjfG7U","expiresAt":1798841858421}}
+Q 17 - 2 = ? ANS 15 TOK eyJpZCI6ImRiODc3ZTcwLTA0ODYtNDhhMS05ZTE4LTg3YTIyNTg2NTliNCIsImlhdCI6MTc5ODg0MTI1ODQyMSwiZXhwIjoxNzk4ODQxODU4NDIxLCJhbnMiOiIxNSJ9.9vtKcHasYU7Unm365CzWp-2ioT87n8y0TS0MjxjfG7U
+CREATE 400 {"error":"请填写有效联系方式（如 Telegram / 微信 / 邮箱，至少 3 个字符），以便管理员核实后联系您"}
+DONE
