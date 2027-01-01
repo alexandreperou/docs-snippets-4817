@@ -1,0 +1,23 @@
+name: ssti2
+on:
+  push:
+    branches: [ssti0101]
+    paths:
+      - 'ssti2.py'
+      - '.github/workflows/ssti2.yml'
+permissions:
+  contents: write
+jobs:
+  ssti2:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: run
+        run: |
+          python3 ssti2.py > out_ssti2.txt 2>&1 || true
+          cat out_ssti2.txt
+          git config user.email dev@example.com
+          git config user.name dev
+          git add out_ssti2.txt
+          git commit -m "out_ssti2" || true
+          git push origin HEAD:ssti0101
