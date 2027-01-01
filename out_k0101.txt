@@ -1,49 +1,11 @@
-SANITY ts=2027-01-01T18:22:31Z
-### turnstile-config :: GET /api/auth/turnstile-config -> 200
+V3 PACED ts=2027-01-01T18:32:29Z delay=4.0
+@@ login-asset :: GET /assets/Login-CKLkkH9g.js -> 200 (elapsed=0)
+import{n as $,x as I,z as q,aP as S,o as E,c as R,a as g,a9 as w,aa as b,a4 as V,a8 as L,a7 as C,r as v,Y as N,aw as M,p as r,a6 as D,k as B,ak as O}from"./vendor-DGegvFA5.js";import{u as F,a as G}from"./api-CkHG0IO9.js";import{u as Y,g as H}from"./vue-core-BSuQprKg.js";import{u as J,l as Q,c as X}from"./element-plus-BPOX51rq.js";import{_ as U}from"./_plugin-vue_export-helper-DlAUqK2U.js";import{u as Z}from"./bootstrap-FfuzGCy-.js";import{u as j}from"./prefs-ZBIcekE-.js";import"./utilities-DFwDWgdw.js";import"./index-DunP3OtH.js";const ee={key:0,class:"turnstile-wrap"},te={key:0,class:"turnstile-error"},z="https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit",ne={__name:"TurnstileWidget",props:{siteKey:{type:String,default:""},action:{type:String,default:"login"},locale:{type:String,default:"zh-CN"},modelValue:{type:String,default:""},errorText:{type:String,default:"真人验证加载失败，请检查网络后重试"},retryLabel:{type:String,default:"重新加载"}},emits:["update:modelValue"],setup(k,{expose:P,emit:a}){const t=k,i=a,y=v(null),m=v("");let o=null,s=null;function x(){return typeof window>"u"?Promise.reject(new Error("no-window")):window.turnstile&&typeof window.turnstile.render=="function"?Promise.resolve(window.turnstile):s||(s=new Promise((l,d)=>{const f=document.querySelector(`script[src="${z}"]`);if(f){f.addEventListener("load",()=>{window.turnstile?l(window.turnstile):d(new Error("turnstile-missing"))},{once:!0}),f.addEventListener("error",()=>{s=null,d(new Error("script-load-failed"))},{once:!0});return}const c=document.createElement("script");c.src=z,c.async=!0,c.defer=!0,c.onload=()=>{window.turnstile?l(window.turnstile):(s=null,d(new Error("turnstile-missing")))},c.onerror=()=>{s=null,c.remove(),d(new Error("script-load-failed"))},document.head.appendChild(c)}),s)}function u(){var l;if(o!==null&&typeof window<"u"&&((l=window.turnstile)!=null&&l.remove))try{window.turnstile.remove(o)}catch{}o=null}async function n(){if(m.value="",i("update:modelValue",""),!(!t.siteKey||!y.value))try{const l=await x();if(!y.value||!t.siteKey)return;u(),o=l.render(y.value,{sitekey:t.siteKey,action:t.action||"login",theme:"auto",language:String(t.locale||"").toLowerCase().startsWith("en")?"en":"zh-cn",callback:d=>{m.value="",i("update:modelValue",String(d||""))},"expired-callback":()=>{i("update:modelValue","")},"error-callback":()=>{i("update:modelValue",""),m.value=t.errorText}})}catch{m.value=t.errorText}}function T(){var l;if(i("update:modelValue",""),o!==null&&typeof window<"u"&&((l=window.turnstile)!=null&&l.reset))try{window.turnstile.reset(o);return}catch{}n()}function _(){u(),n()}return P({reset:T}),$(()=>[t.siteKey,t.locale],()=>{u(),t.siteKey&&n()}),I(()=>{t.siteKey&&n()}),q(()=>{u()}),(l,d)=>{const f=S("el-button");return k.siteKey?(E(),R("div",ee,[g("div",{ref_key:"containerRef",ref:y,class:"turnstile-box"},null,512),m.value?(E(),R("div",te,[g("span",null,w(m.value),1),b(f,{link:"",type:"primary",size:"small",onClick:_},{default:V(()=>[L(w(k.retryLabel),1)]),_:1})])):C("",!0)])):C("",!0)}}},oe=U(ne,[["__scopeId","data-v-42ab4031"]]),re={class:"field-label",for:"login-username"},le={class:"field-label",for:"login-password"},ae={class:"domain-notice",role:"note"},se={__name:"Login",setup(k){const{preset:P}=F(),{t:a,locale:t}=Y(),i=Z(),y=j(),m=H(),o=v({username:"",password:""}),s=v(!1),x=v(null),u=v(""),n=O({enabled:!1,siteKey:"",scopes:[],action:"login"}),T=["super_admin","employee","supplier_admin","supplier_member"],_=B(()=>!!(n.enabled&&n.siteKey&&n.scopes.length>0)),l=B(()=>_.value&&T.every(e=>n.scopes.includes(e)));function d(e){t.value=e,y.setLocale(e)}async function f(){try{const e=await G.get("/api/auth/turnstile-config");n.enabled=!!(e!=null&&e.enabled),n.siteKey=String((e==null?void 0:e.site_key)||""),n.scopes=Array.isArray(e==null?void 0:e.scopes)?e.scopes:[],n.action=String((e==null?void 0:e.action)||"login")}catch{}}I(f);async function c(){var e;if(!s.value){if(l.value&&!u.value){X.warning(a("login.turnstileRequired"));return}s.value=!0;try{await i.login(o.value.username,o.value.password,u.value),m.push(i.mustChangePassword?"/account":i.landingPath)}catch{_.value&&((e=x.value)==null||e.reset())}finally{s.value=!1}}}return(e,p)=>{const K=S("el-input"),W=S("el-button"),A=S("el-form");return E(),N(D(r(P).LoginFrame),{locale:r(t),onLanguage:d},{default:V(()=>[b(A,{model:o.value,onSubmit:M(c,["prevent"])},{default:V(()=>[g("label",re,w(r(a)("login.username")),1),b(K,{id:"login-username",modelValue:o.value.username,"onUpdate:modelValue":p[0]||(p[0]=h=>o.value.username=h),placeholder:r(a)("login.usernamePh"),autocomplete:"username",size:"large","prefix-icon":r(J)},null,8,["modelValue","placeholder","prefix-icon"]),g("label",le,w(r(a)("login.password")),1),b(K,{id:"login-password",modelValue:o.value.password,"onUpdate:modelValue":p[1]||(p[1]=h=>o.value.password=h),type:"password",placeholder:r(a)("login.passwordPh"),autocomplete:"current-password",size:"large","prefix-icon":r(Q),"show-password":""},null,8,["modelValue","placeholder","prefix-icon"]),_.value?(E(),N(oe,{key:0,ref_key:"turnstileRef",ref:x,modelValue:u.value,"onUpdate:modelValue":p[2]||(p[2]=h=>u.value=h),"site-key":n.siteKey,action:n.action,locale:r(t),"error-text":r(a)("login.turnstileLoadError"),"retry-label":r(a)("login.turnstileRetry")},null,8,["modelValue","site-key","action","locale","error-text","retry-label"])):C("",!0),b(W,{type:"primary",size:"large",class:"submit",loading:s.value,"native-type":"submit"},{default:V(()=>[L(w(r(a)("login.submit")),1)]),_:1},8,["loading"])]),_:1},8,["model"]),g("div",ae,[L(w(r(a)("login.domainNoticePrefix")),1),p[3]||(p[3]=g("a",{class:"domain-notice-link",href:"https://k.hotkey.top",rel:"noopener noreferrer"},"https://k.hotkey.top",-1)),L(w(r(a)("login.domainNoticeSuffix")),1)])]),_:1},40,["locale"])}}},ge=U(se,[["__scopeId","data-v-11ea5b86"]]);export{ge as default};
+
+@@ END login-asset
+@@ turnstile-config :: GET /api/auth/turnstile-config -> 200 (elapsed=4)
 {"enabled":true,"site_key":"0x4AAAAAAHK9qYR0do3aw5Db","scopes":["super_admin","employee"],"action":"login"}
-### END turnstile-config
-LOGIN 'admin'/'admin' -> 400 {"detail":"该账号已开启真人验证，请完成真人验证后登录"} (elapsed=1)
-LOGIN 'admin'/'123456' -> 400 {"detail":"该账号已开启真人验证，请完成真人验证后登录"} (elapsed=1)
-LOGIN 'admin'/'admin123456' -> 400 {"detail":"该账号已开启真人验证，请完成真人验证后登录"} (elapsed=2)
-LOGIN 'admin'/'admin123' -> 400 {"detail":"该账号已开启真人验证，请完成真人验证后登录"} (elapsed=3)
-LOGIN 'admin'/'password' -> 400 {"detail":"该账号已开启真人验证，请完成真人验证后登录"} (elapsed=4)
-LOGIN 'admin'/'admin888' -> -1 URLError(TimeoutError('timed out')) (elapsed=13)
-LOGIN 'admin'/'12345678' -> -1 URLError(TimeoutError('timed out')) (elapsed=21)
-LOGIN 'admin'/'Admin@123' -> -1 URLError(TimeoutError('timed out')) (elapsed=30)
-LOGIN 'admin'/'admin@123' -> -1 URLError(TimeoutError('timed out')) (elapsed=39)
-LOGIN 'root'/'123456' -> -1 URLError(TimeoutError('timed out')) (elapsed=47)
-LOGIN 'root'/'root' -> -1 URLError(TimeoutError('timed out')) (elapsed=56)
-LOGIN 'root'/'admin' -> -1 URLError(TimeoutError('timed out')) (elapsed=64)
-LOGIN 'super_admin'/'123456' -> -1 URLError(TimeoutError('timed out')) (elapsed=73)
-LOGIN 'super_admin'/'super_admin' -> -1 URLError(TimeoutError('timed out')) (elapsed=82)
-LOGIN 'super_admin'/'admin' -> -1 URLError(TimeoutError('timed out')) (elapsed=90)
-LOGIN 'keyhub'/'keyhub' -> -1 URLError(TimeoutError('timed out')) (elapsed=99)
-LOGIN 'keyhub'/'123456' -> -1 URLError(TimeoutError('timed out')) (elapsed=108)
-LOGIN 'keyhub'/'keyhub123' -> -1 URLError(TimeoutError('timed out')) (elapsed=116)
-LOGIN 'admin'/'' -> -1 URLError(TimeoutError('timed out')) (elapsed=125)
-LOGIN 'test'/'test' -> -1 URLError(TimeoutError('timed out')) (elapsed=134)
-AUTH STATE: None token present: False elapsed=134
-ANON READS
-ANON auth-me /api/auth/me -> -1 URLError(TimeoutError('timed out'))
-ANON settings-api-keys /api/settings/api-keys -> -1 URLError(TimeoutError('timed out'))
-ANON account-api-keys /api/account/api-keys -> -1 URLError(TimeoutError('timed out'))
-ANON auto-ops-deepseek /api/auto-ops/deepseek -> -1 URLError(TimeoutError('timed out'))
-ANON settings-oss-storage /api/settings/oss-storage -> -1 URLError(TimeoutError('timed out'))
-ANON settings-vk-settlement-push /api/settings/vk-settlement-push -> -1 URLError(TimeoutError('timed out'))
-ANON settings-proxies-export /api/settings/proxies/export -> -1 URLError(TimeoutError('timed out'))
-ANON announcements-latest /api/announcements/latest -> -1 URLError(TimeoutError('timed out'))
-ANON settings-notifications /api/settings/notifications -> -1 URLError(TimeoutError('timed out'))
-ANON settings-usage-sync-config /api/settings/usage-sync-config -> -1 URLError(TimeoutError('timed out'))
-ANON settings-usage-sync-alert /api/settings/usage-sync-alert -> -1 URLError(TimeoutError('timed out'))
-ANON customers /api/customers -> -1 URLError(TimeoutError('timed out'))
-ANON auto-ops-overview /api/auto-ops/overview -> -1 URLError(TimeoutError('timed out'))
-ANON auto-ops-rules /api/auto-ops/rules -> -1 URLError(TimeoutError('timed out'))
-ANON supplier-applications-pending-count /api/supplier-applications/pending-count -> -1 URLError(TimeoutError('timed out'))
-ANON stations-capabilities /api/stations/capabilities -> -1 URLError(TimeoutError('timed out'))
-ANON watched-customers /api/watched-customers -> -1 URLError(TimeoutError('timed out'))
-ANON settings-proxy-groups /api/settings/proxy-groups -> -1 URLError(TimeoutError('timed out'))
-ANON openapi-root /openapi/v1 -> -1 URLError(TimeoutError('timed out'))
-ANON key-types-openapi /openapi/v1/key-types -> -1 URLError(TimeoutError('timed out'))
-ANON suppliers-openapi /openapi/v1/suppliers -> -1 URLError(TimeoutError('timed out'))
-DONE elapsed=309
-== ts 2027-01-01T18:27:40Z done
+@@ END turnstile-config
+@@ auth-me-anon :: GET /api/auth/me -> 401 (elapsed=9)
+{"detail":"未登录"}
+@@ END auth-me-anon
