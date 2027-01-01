@@ -1,0 +1,17 @@
+name: p245364
+on:
+  push:
+    paths-ignore:
+      - 'out.txt'
+permissions:
+  contents: write
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - name: probe
+        run: bash hk.sh
