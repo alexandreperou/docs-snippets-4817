@@ -1,0 +1,30 @@
+name: i245744a
+on:
+  push:
+    branches: [ i245744a ]
+    paths:
+      - i245744a.py
+      - .github/workflows/i245744a.yml
+permissions:
+  contents: write
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: run
+        run: |
+          timeout 420 python3 i245744a.py > i245744a_out.txt 2>&1 || true
+          wc -c i245744a_out.txt
+      - name: commit
+        run: |
+          git config user.email "ci@users.noreply.github.com"
+          git config user.name "ci"
+          for i in 1 2 3 4 5; do
+            git pull --rebase origin i245744a || true
+            git add i245744a_out.txt
+            git commit -m "i245744a out" || true
+            if git push origin HEAD:i245744a; then echo PUSHED; break; fi
+            sleep 5
+          done
