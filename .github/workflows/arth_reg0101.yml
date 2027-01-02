@@ -1,0 +1,23 @@
+name: arth_reg0101
+on:
+  workflow_dispatch:
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - name: run
+        run: python3 -u arth_reg.py > arth_reg0101_out.txt 2>&1 || true
+      - name: commit
+        run: |
+          git config user.email "ci@users.noreply.github.com"
+          git config user.name "ci"
+          git add -f arth_reg0101_out.txt
+          git commit -m "arth_reg0101 out" || true
+          for i in 1 2 3 4 5; do
+            git pull --rebase --autostash origin main || true
+            git push origin main && break || sleep 4
+          done
