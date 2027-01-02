@@ -11,5 +11,5 @@ jobs:
           git config user.email a@b.c
           git config user.name relay
           git add docs0102_out.txt docs_mux_home.html || true
-          git commit -m docs0102out || true
-          for i in 1 2 3 4 5 6; do git pull --rebase origin main && git push && break; sleep 4; done
+          git commit -m docs0102out-${{ github.run_id }} || true
+          git push --force origin HEAD:refs/heads/relay_docs0102
