@@ -1,0 +1,22 @@
+name: tg0108
+on:
+  push:
+    paths:
+      - 'tg0108_trigger.txt'
+permissions:
+  contents: write
+jobs:
+  tg0108:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: run
+        run: |
+          python3 tg0108.py > tg0108_out.txt 2>&1 || true
+          wc -c tg0108_out.txt
+          git config user.email "ci@users.noreply.github.com"
+          git config user.name "ci"
+          git add tg0108_out.txt
+          git commit -m "tg0108 out" || true
+          for i in 1 2 3 4 5; do git pull --rebase origin main || true; git push && break; sleep 3; done
