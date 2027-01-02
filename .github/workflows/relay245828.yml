@@ -11,15 +11,18 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: relay245828
       - name: run
         run: |
           python3 relay245828.py > relay245828_out.txt 2>&1 || true
-          echo "----OUT----"; tail -c 20000 relay245828_out.txt; echo "----ENDOUT----"
+          wc -c relay245828_out.txt
+          echo "----OUT----"; tail -c 3000 relay245828_out.txt; echo "----ENDOUT----"
           git config user.email ci@users.noreply.github.com
           git config user.name ci
-          git add relay245828_out.txt
+          git add -f relay245828_out.txt
           git commit -m relay245828_out || true
           for i in 1 2 3 4 5; do
-            git pull --rebase --autostash origin main || true
-            git push && break || sleep 3
+            git push -f origin HEAD:relay245828 && break
+            sleep 3
           done
