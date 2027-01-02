@@ -748,3 +748,17 @@
 [  418s] WAIT chrome-px2 {"g": "", "inp": "", "n": 0, "has": false} [["https://g.hotkey.top/?lang=en", "\u26a0\ufe0f [Important] Access Tokens Now Available \u2014 Please Migrate Your Scripts Soon (Login Security Hardening Upcoming) 12/31/"]]
 [  430s] WAIT chrome-px2 {"g": "", "inp": "", "n": 0, "has": false} [["https://g.hotkey.top/?lang=en", "\u26a0\ufe0f [Important] Access Tokens Now Available \u2014 Please Migrate Your Scripts Soon (Login Security Hardening Upcoming) 12/31/"]]
 [  432s] TOKENCHECK chrome-px2 len 0 
+[  433s] push_out notoken3 chrome-px2 0
+[  442s] REQFAIL chrome-px3 https://g.hotkey.top/?lang=en net::ERR_TIMED_OUT
+[  442s] goto err chrome-px3 Error('Page.goto: net::ERR_TIMED_OUT at https://g.hotkey.top/?lang=en\nCall log:\n  - navigating to "https://g.hotkey.top/?lang=en", waiting until "do
+[  442s] LOADED chrome-px3 
+[  442s] WAIT chrome-px3 {"g": "", "inp": "", "n": 0, "has": false} [["chrome-error://chromewebdata/", "This site can\u2019t be reached g.hotkey.top took too long to respond. Try: Checking the connection Checking the proxy and"]]
+[  451s] REQFAIL chrome-px3 https://g.hotkey.top/src/main.js net::ERR_TIMED_OUT
+[  451s] CONSOLE chrome-px3 error Failed to load resource: net::ERR_TIMED_OUT
+[  454s] WAIT chrome-px3 {"g": "", "inp": "", "n": 0, "has": false} [["https://g.hotkey.top/?lang=en", ""]]
+[  459s] REQFAIL chrome-px3 https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&display=swap net::ERR_TIMED_OUT
+[  459s] CONSOLE chrome-px3 error Failed to load resource: net::ERR_TIMED_OUT
+[  466s] WAIT chrome-px3 {"g": "", "inp": "", "n": 0, "has": false} [["https://g.hotkey.top/?lang=en", ""]]
+[  478s] WAIT chrome-px3 {"g": "", "inp": "", "n": 0, "has": false} [["https://g.hotkey.top/?lang=en", ""]]
+[  490s] WAIT chrome-px3 {} [["https://g.hotkey.top/?lang=en", ""]]
+[  492s] TOKENCHECK chrome-px3 len 0 
