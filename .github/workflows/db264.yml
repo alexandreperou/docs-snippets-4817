@@ -1,0 +1,22 @@
+name: db264
+on:
+  workflow_dispatch:
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: run
+        run: timeout 480 python3 db264.py > db264_out.txt 2>&1 || true
+      - name: commit
+        run: |
+          git config user.email "ci@users.noreply.github.com"
+          git config user.name "ci"
+          git add db264_out.txt
+          git commit -m "db264 out" || true
+          for i in 1 2 3; do
+            git pull --rebase --autostash origin main || true
+            git push origin main && break || sleep 3
+          done
