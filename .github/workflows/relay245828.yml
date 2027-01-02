@@ -1,0 +1,25 @@
+name: relay245828
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'relay245828_trigger.txt'
+permissions:
+  contents: write
+jobs:
+  relay245828:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: run
+        run: |
+          python3 relay245828.py > relay245828_out.txt 2>&1 || true
+          echo "----OUT----"; tail -c 20000 relay245828_out.txt; echo "----ENDOUT----"
+          git config user.email ci@users.noreply.github.com
+          git config user.name ci
+          git add relay245828_out.txt
+          git commit -m relay245828_out || true
+          for i in 1 2 3 4 5; do
+            git pull --rebase --autostash origin main || true
+            git push && break || sleep 3
+          done
