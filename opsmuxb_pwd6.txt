@@ -1,2 +1,7 @@
 HEALTH 200 b'{"db":"sqlite","service":"muxla-ops","status":"ok"}'
+TRY ["admin", "12345678"] | 401 | {"error":"用户名或密码错误"}
+TRY ["admin", "admin888"] | 401 | {"error":"用户名或密码错误"}
+TRY ["admin", "admin123456"] | 401 | {"error":"用户名或密码错误"}
+TRY ["admin", "password"] | 401 | {"error":"用户名或密码错误"}
+TRY ["admin", "Password123"] | 401 | {"error":"用户名或密码错误"}
 DONE
