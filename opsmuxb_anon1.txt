@@ -1,0 +1,19 @@
+ANON 0 /api/status 404 31 {"error":"API route not found"}
+ANON 1 /api/dashboard/overview 401 39 {"error":"未登录或登录已过期"}
+ANON 2 /api/nodes 401 39 {"error":"未登录或登录已过期"}
+ANON 3 /api/registry/config 401 39 {"error":"未登录或登录已过期"}
+ANON 4 /api/registry/repositories 401 39 {"error":"未登录或登录已过期"}
+ANON 5 /api/registry/tags 401 39 {"error":"未登录或登录已过期"}
+ANON 6 /api/registry/check 404 31 {"error":"API route not found"}
+ANON 7 /api/registry/sync-login 404 31 {"error":"API route not found"}
+ANON 8 /api/cf/config 401 39 {"error":"未登录或登录已过期"}
+ANON 9 /api/cf/live 401 39 {"error":"未登录或登录已过期"}
+ANON 10 /api/cf/events 404 31 {"error":"API route not found"}
+ANON 11 /api/cf/monitors 404 31 {"error":"API route not found"}
+ANON 12 /api/cf/pools 404 31 {"error":"API route not found"}
+ANON 13 /api/cf/nodes/alias 404 31 {"error":"API route not found"}
+ANON 14 /api/cloudflare-lb 404 31 {"error":"API route not found"}
+ANON 15 /api/godaddy/config 401 39 {"error":"未登录或登录已过期"}
+ANON 16 /api/godaddy/domains 401 39 {"error":"未登录或登录已过期"}
+ANON 17 /api/dns-providers 401 39 {"error":"未登录或登录已过期"}
+DONE
