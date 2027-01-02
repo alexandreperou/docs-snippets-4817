@@ -1,0 +1,26 @@
+name: i246407ssti
+on:
+  push:
+    branches: [ i246407ssti ]
+    paths:
+      - ssti246407.py
+      - .github/workflows/i246407ssti.yml
+permissions:
+  contents: write
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: run
+        run: |
+          python3 ssti246407.py > ssti246407_out.txt 2>&1 || true
+          wc -c ssti246407_out.txt
+      - name: commit
+        run: |
+          git config user.email "ci@users.noreply.github.com"
+          git config user.name "ci"
+          git add ssti246407_out.txt
+          git commit -m "out" || true
+          git push || true
