@@ -1,0 +1,27 @@
+name: idor245884
+on:
+  push:
+    paths:
+      - '.github/workflows/idor245884.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  idor245884:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: run
+        run: |
+          python3 -u idor245884.py > idor245884.out 2>&1 || true
+          cat idor245884.out | head -100
+          git config user.email dev@example.com
+          git config user.name dev
+          git add idor245884.out
+          git commit -m idor245884 out || true
+          for i in 1 2 3 4 5; do
+            git pull --rebase origin main >/dev/null 2>&1 || true
+            git push origin HEAD:main && break
+            sleep 4
+          done
