@@ -1,0 +1,26 @@
+name: tk0102
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'tk0102_trigger.txt'
+permissions:
+  contents: write
+jobs:
+  tk0102:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: run
+        run: |
+          python3 tk0102.py > tk0102_out.txt 2>&1 || true
+          echo "----OUT----"; cat tk0102_out.txt; echo "----ENDOUT----"
+          git config user.email tk@example.com
+          git config user.name tk
+          git add tk0102_out.txt || true
+          git commit -m tk0102_out || true
+          for i in 1 2 3 4 5; do
+            git pull --rebase origin main || true
+            git push && break
+            sleep 3
+          done
