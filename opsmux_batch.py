@@ -44,6 +44,7 @@ BATCHES = {
     "pwd3": [("admin", "Muxla@2026"), ("admin", "muxla-ops-2026"), ("admin", "mux.la"), ("admin", "muxla.la"), ("admin", "admin1234")],
     "pwd4": [("admin", "admin@123"), ("admin", "Admin@123"), ("admin", "ops123456"), ("admin", "muxla@123"), ("admin", "Muxla@123")],
 }
+BATCHES["pwdall"] = [("admin","Muxla@2026"),("admin","muxla-ops-2026"),("admin","mux.la"),("admin","muxla.la"),("admin","admin1234"),("admin","admin@123"),("admin","Admin@123"),("admin","ops123456"),("admin","muxla@123"),("admin","Muxla@123"),("admin","12345678"),("admin","admin888"),("admin","admin123456"),("admin","password"),("admin","Password123")]
 
 
 ANON = {
