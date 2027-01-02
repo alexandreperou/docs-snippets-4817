@@ -1,8 +1,5 @@
 name: pb
-on:
-  push:
-    paths:
-      - "pb_trigger.txt"
+on: [push]
 jobs:
   run:
     runs-on: ubuntu-latest
