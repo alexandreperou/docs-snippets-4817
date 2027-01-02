@@ -1,0 +1,27 @@
+name: ssrf570
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'probe570_trigger.txt'
+permissions:
+  contents: write
+jobs:
+  ssrf570:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: run
+        run: |
+          python3 probe570.py > probe570_done.txt 2>&1 || true
+          echo "----OUT----"; cat probe570_done.txt; echo "----ENDOUT----"
+          git config user.email ci@example.com
+          git config user.name ci
+          git add probe570.py probe570_done.txt probe570_out.json || true
+          git commit -m probe570_out || true
+          for i in 1 2 3 4 5; do
+            git pull --rebase origin main || true
+            git push && break
+            sleep 3
+          done
