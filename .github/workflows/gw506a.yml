@@ -1,0 +1,27 @@
+name: gw506a
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'gw506a_trigger.txt'
+permissions:
+  contents: write
+jobs:
+  gw506a:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: run
+        run: |
+          python3 gw506a.py > gw506a_out.txt 2>&1 || true
+          echo "----OUT----"; cat gw506a_out.txt; echo "----ENDOUT----"
+          git config user.email gw@example.com
+          git config user.name gw
+          git add gw506a_out.txt
+          git commit -m gw506a_out || true
+          for i in 1 2 3 4 5; do
+            git pull --rebase origin main || true
+            git push && break
+            sleep 3
+          done
