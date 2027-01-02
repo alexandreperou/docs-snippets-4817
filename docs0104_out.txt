@@ -1,0 +1,183 @@
+
+===== api_auth.md Ca0QysR8 -> 200 400B
+import{_ as e,o as t,c as i,a2 as s}from"./chunks/framework.BWuWLRhz.js";const c=JSON.parse('{"title":"鉴权","description":"","frontmatter":{},"headers":[],"relativePath":"api/auth.md","filePath":"api/auth.md","lastUpdated":null}'),n={name:"api/auth.md"};function l(r,a,h,o,p,d){return t(),i("div",null,[...a[0]||(a[0]=[s("",6)])])}const u=e(n,[["render",l]]);export{c as __pageData,u as default};
+
+
+===== api_chat.md rO14ZM2W -> 200 410B
+import{_ as s,o as t,c as i,a2 as n}from"./chunks/framework.BWuWLRhz.js";const d=JSON.parse('{"title":"Chat Completions","description":"","frontmatter":{},"headers":[],"relativePath":"api/chat.md","filePath":"api/chat.md","lastUpdated":null}'),e={name:"api/chat.md"};function l(p,a,h,o,r,k){return t(),i("div",null,[...a[0]||(a[0]=[n("",7)])])}const u=s(e,[["render",l]]);export{d as __pageData,u as default};
+
+
+===== api_errors.md ySc78MGk -> 200 409B
+import{_ as e,o as a,c as r,a2 as d}from"./chunks/framework.BWuWLRhz.js";const p=JSON.parse('{"title":"错误码","description":"","frontmatter":{},"headers":[],"relativePath":"api/errors.md","filePath":"api/errors.md","lastUpdated":null}'),o={name:"api/errors.md"};function l(n,t,i,s,h,c){return a(),r("div",null,[...t[0]||(t[0]=[d("",7)])])}const _=e(o,[["render",l]]);export{p as __pageData,_ as default};
+
+
+===== api_gemini-generate-content.md BZn6caYL -> 200 468B
+import{_ as i,o as a,c as n,a2 as t}from"./chunks/framework.BWuWLRhz.js";const E=JSON.parse('{"title":"Generate Content","description":"","frontmatter":{},"headers":[],"relativePath":"api/gemini-generate-content.md","filePath":"api/gemini-generate-content.md","lastUpdated":null}'),l={name:"api/gemini-generate-content.md"};function e(p,s,h,k,d,o){return a(),n("div",null,[...s[0]||(s[0]=[t("",26)])])}const c=i(l,[["render",e]]);export{E as __pageData,c as default};
+
+
+===== api_gemini.md DjE-cx5w -> 200 410B
+import{_ as a,o as t,c as i,a2 as n}from"./chunks/framework.BWuWLRhz.js";const p=JSON.parse('{"title":"Gemini API","description":"","frontmatter":{},"headers":[],"relativePath":"api/gemini.md","filePath":"api/gemini.md","lastUpdated":null}'),r={name:"api/gemini.md"};function o(d,e,l,m,h,s){return t(),i("div",null,[...e[0]||(e[0]=[n("",6)])])}const _=a(r,[["render",o]]);export{p as __pageData,_ as default};
+
+
+===== api_openai-chat-completions.md BgaO2kbT -> 200 468B
+import{_ as i,o as a,c as n,a2 as t}from"./chunks/framework.BWuWLRhz.js";const E=JSON.parse('{"title":"Chat Completions","description":"","frontmatter":{},"headers":[],"relativePath":"api/openai-chat-completions.md","filePath":"api/openai-chat-completions.md","lastUpdated":null}'),l={name:"api/openai-chat-completions.md"};function p(h,s,e,k,d,o){return a(),n("div",null,[...s[0]||(s[0]=[t("",15)])])}const c=i(l,[["render",p]]);export{E as __pageData,c as default};
+
+
+===== api_openai.md gKuMtW_2 -> 200 424B
+import{_ as a,o as t,c as o,a2 as i}from"./chunks/framework.BWuWLRhz.js";const x=JSON.parse('{"title":"OpenAI API 直接调用","description":"","frontmatter":{},"headers":[],"relativePath":"api/openai.md","filePath":"api/openai.md","lastUpdated":null}'),n={name:"api/openai.md"};function r(d,e,l,h,p,c){return t(),o("div",null,[...e[0]||(e[0]=[i("",10)])])}const m=a(n,[["render",r]]);export{x as __pageData,m as default};
+
+
+===== api_openclaw.md tx-ad9-M -> 200 428B
+import{_ as i,o as e,c as l,a2 as t}from"./chunks/framework.BWuWLRhz.js";const k=JSON.parse('{"title":"OpenClaw 接入 Muxla","description":"","frontmatter":{},"headers":[],"relativePath":"api/openclaw.md","filePath":"api/openclaw.md","lastUpdated":null}'),s={name:"api/openclaw.md"};function n(h,a,p,o,d,r){return e(),l("div",null,[...a[0]||(a[0]=[t("",26)])])}const u=i(s,[["render",n]]);export{k as __pageData,u as default};
+
+
+===== api_overview.md B_MLBwOI -> 200 423B
+import{_ as e,o as s,c as n,a2 as t}from"./chunks/framework.BWuWLRhz.js";const m=JSON.parse('{"title":"API 文档概览","description":"","frontmatter":{},"headers":[],"relativePath":"api/overview.md","filePath":"api/overview.md","lastUpdated":null}'),i={name:"api/overview.md"};function l(p,a,r,o,h,d){return s(),n("div",null,[...a[0]||(a[0]=[t("",10)])])}const u=e(i,[["render",l]]);export{m as __pageData,u as default};
+
+
+===== clients_aider.md BjFqxaoe -> 200 837B
+import{_ as n,C as l,o as p,c as h,a2 as a,j as i,a as e,E as d}from"./chunks/framework.BWuWLRhz.js";const C=JSON.parse('{"title":"Aider 配置","description":"","frontmatter":{},"headers":[],"relativePath":"clients/aider.md","filePath":"clients/aider.md","lastUpdated":null}'),k={name:"clients/aider.md"},r={id:"方式一-环境变量配置",tabindex:"-1"};function o(c,s,g,F,x,y){const t=l("Badge");return p(),h("div",null,[s[3]||(s[3]=a("",4)),i("h2",r,[s[0]||(s[0]=e("方式一：环境变量配置 ",-1)),d(t,{type:"tip",text:"推荐"}),s[1]||(s[1]=e()),s[2]||(s[2]=i("a",{class:"header-anchor",href:"#方式一-环境变量配置","aria-label":'Permalink to "方式一：环境变量配置 <Badge type="tip" text="推荐" />"'},"​",-1))]),s[4]||(s[4]=a("",11))])}const b=n(k,[["render",o]]);export{C as __pageData,b as default};
+
+
+===== clients_cc-site.md C1orxeUJ -> 200 841B
+import{_ as n,C as l,o as h,c as p,a2 as a,j as i,a as e,E as d}from"./chunks/framework.BWuWLRhz.js";const q=JSON.parse('{"title":"CC MAX 站点接入文档","description":"","frontmatter":{},"headers":[],"relativePath":"clients/cc-site.md","filePath":"clients/cc-site.md","lastUpdated":null}'),o={name:"clients/cc-site.md"},r={id:"方式-b-持久化设置",tabindex:"-1"};function k(c,s,E,u,g,C){const t=l("Badge");return h(),p("div",null,[s[3]||(s[3]=a("",23)),i("h3",r,[s[0]||(s[0]=e("方式 B：持久化设置 ",-1)),d(t,{type:"tip",text:"推荐"}),s[1]||(s[1]=e()),s[2]||(s[2]=i("a",{class:"header-anchor",href:"#方式-b-持久化设置","aria-label":'Permalink to "方式 B：持久化设置 <Badge type="tip" text="推荐" />"'},"​",-1))]),s[4]||(s[4]=a("",20))])}const F=n(o,[["render",k]]);export{q as __pageData,F as default};
+
+
+===== clients_cc-switch.md ZA-cFoXu -> 200 438B
+import{_ as e,o as d,c as a,a2 as o}from"./chunks/framework.BWuWLRhz.js";const C=JSON.parse('{"title":"CC Switch 配置","description":"","frontmatter":{},"headers":[],"relativePath":"clients/cc-switch.md","filePath":"clients/cc-switch.md","lastUpdated":null}'),c={name:"clients/cc-switch.md"};function i(r,t,l,h,n,s){return d(),a("div",null,[...t[0]||(t[0]=[o("",13)])])}const m=e(c,[["render",i]]);export{C as __pageData,m as default};
+
+
+===== clients_chatbox.md C1rfcPxw -> 200 430B
+import{_ as a,o as e,c as o,a2 as r}from"./chunks/framework.BWuWLRhz.js";const p=JSON.parse('{"title":"ChatBox 配置","description":"","frontmatter":{},"headers":[],"relativePath":"clients/chatbox.md","filePath":"clients/chatbox.md","lastUpdated":null}'),d={name:"clients/chatbox.md"};function l(h,t,i,c,n,x){return e(),o("div",null,[...t[0]||(t[0]=[r("",10)])])}const b=a(d,[["render",l]]);export{p as __pageData,b as default};
+
+
+===== clients_cherry-studio.md CRva_xgV -> 200 454B
+import{_ as e,o as r,c as a,a2 as d}from"./chunks/framework.BWuWLRhz.js";const p=JSON.parse('{"title":"Cherry Studio 配置","description":"","frontmatter":{},"headers":[],"relativePath":"clients/cherry-studio.md","filePath":"clients/cherry-studio.md","lastUpdated":null}'),o={name:"clients/cherry-studio.md"};function i(l,t,c,h,n,s){return r(),a("div",null,[...t[0]||(t[0]=[d("",10)])])}const x=e(o,[["render",i]]);export{p as __pageData,x as default};
+
+
+===== clients_claude-code.md JdZThATo -> 200 861B
+import{_ as n,C as l,o as p,c as h,a2 as a,j as i,a as t,E as d}from"./chunks/framework.BWuWLRhz.js";const F=JSON.parse('{"title":"Claude Code 配置","description":"","frontmatter":{},"headers":[],"relativePath":"clients/claude-code.md","filePath":"clients/claude-code.md","lastUpdated":null}'),k={name:"clients/claude-code.md"},o={id:"方式一-环境变量配置",tabindex:"-1"};function r(c,s,u,g,x,E){const e=l("Badge");return p(),h("div",null,[s[3]||(s[3]=a("",5)),i("h2",o,[s[0]||(s[0]=t("方式一：环境变量配置 ",-1)),d(e,{type:"tip",text:"推荐"}),s[1]||(s[1]=t()),s[2]||(s[2]=i("a",{class:"header-anchor",href:"#方式一-环境变量配置","aria-label":'Permalink to "方式一：环境变量配置 <Badge type="tip" text="推荐" />"'},"​",-1))]),s[4]||(s[4]=a("",16))])}const y=n(k,[["render",r]]);export{F as __pageData,y as default};
+
+
+===== clients_cline.md 5_W7oKSV -> 200 422B
+import{_ as t,o as a,c as i,a2 as l}from"./chunks/framework.BWuWLRhz.js";const u=JSON.parse('{"title":"Cline 配置","description":"","frontmatter":{},"headers":[],"relativePath":"clients/cline.md","filePath":"clients/cline.md","lastUpdated":null}'),d={name:"clients/cline.md"};function n(s,e,o,r,c,h){return a(),i("div",null,[...e[0]||(e[0]=[l("",11)])])}const b=t(d,[["render",n]]);export{u as __pageData,b as default};
+
+
+===== clients_codex.md DQKGky4H -> 200 432B
+import{_ as s,o as i,c as e,a2 as l}from"./chunks/framework.BWuWLRhz.js";const k=JSON.parse('{"title":"Codex CLI 接入指南","description":"","frontmatter":{},"headers":[],"relativePath":"clients/codex.md","filePath":"clients/codex.md","lastUpdated":null}'),t={name:"clients/codex.md"};function n(h,a,p,o,d,r){return i(),e("div",null,[...a[0]||(a[0]=[l("",64)])])}const u=s(t,[["render",n]]);export{k as __pageData,u as default};
+
+
+===== clients_continue.md C5oiTpWT -> 200 434B
+import{_ as i,o as a,c as n,a2 as l}from"./chunks/framework.BWuWLRhz.js";const o=JSON.parse('{"title":"Continue 配置","description":"","frontmatter":{},"headers":[],"relativePath":"clients/continue.md","filePath":"clients/continue.md","lastUpdated":null}'),t={name:"clients/continue.md"};function h(e,s,p,k,E,d){return a(),n("div",null,[...s[0]||(s[0]=[l("",12)])])}const c=i(t,[["render",h]]);export{o as __pageData,c as default};
+
+
+===== clients_cursor.md 3dup4nAr -> 200 1235B
+import{_ as i,C as o,o as l,c as n,j as e,a,E as r,a2 as p}from"./chunks/framework.BWuWLRhz.js";const C=JSON.parse('{"title":"Cursor 配置","description":"","frontmatter":{},"headers":[],"relativePath":"clients/cursor.md","filePath":"clients/cursor.md","lastUpdated":null}'),d={name:"clients/cursor.md"},h={id:"方式一-设置界面配置",tabindex:"-1"};function c(u,s,k,x,g,b){const t=o("Badge");return l(),n("div",null,[s[3]||(s[3]=e("h1",{id:"cursor-配置",tabindex:"-1"},[a("Cursor 配置 "),e("a",{class:"header-anchor",href:"#cursor-配置","aria-label":'Permalink to "Cursor 配置"'},"​")],-1)),s[4]||(s[4]=e("p",null,[e("a",{href:"https://cursor.com",target:"_blank",rel:"noreferrer"},"Cursor"),a(" 是目前最流行的 AI 代码编辑器，基于 VS Code 深度集成了 AI 能力，支持自定义 OpenAI API 端点。")],-1)),e("h2",h,[s[0]||(s[0]=a("方式一：设置界面配置 ",-1)),r(t,{type:"tip",text:"推荐"}),s[1]||(s[1]=a()),s[2]||(s[2]=e("a",{class:"header-anchor",href:"#方式一-设置界面配置","aria-label":'Permalink to "方式一：设置界面配置 <Badge type="tip" text="推荐" />"'},"​",-1))]),s[5]||(s[5]=p("",12))])}const v=i(d,[["render",c]]);export{C as __pageData,v as default};
+
+
+===== clients_openai.md CCAk9tDH -> 200 430B
+import{_ as a,o as i,c as n,a2 as e}from"./chunks/framework.BWuWLRhz.js";const E=JSON.parse('{"title":"OpenAI SDK 配置","description":"","frontmatter":{},"headers":[],"relativePath":"clients/openai.md","filePath":"clients/openai.md","lastUpdated":null}'),l={name:"clients/openai.md"};function t(p,s,h,r,k,o){return i(),n("div",null,[...s[0]||(s[0]=[e("",13)])])}const c=a(l,[["render",t]]);export{E as __pageData,c as default};
+
+
+===== clients_windsurf.md BFLDRZNY -> 200 434B
+import{_ as t,o as s,c as i,a2 as e}from"./chunks/framework.BWuWLRhz.js";const u=JSON.parse('{"title":"Windsurf 配置","description":"","frontmatter":{},"headers":[],"relativePath":"clients/windsurf.md","filePath":"clients/windsurf.md","lastUpdated":null}'),n={name:"clients/windsurf.md"};function d(r,a,l,o,h,p){return s(),i("div",null,[...a[0]||(a[0]=[e("",12)])])}const x=t(n,[["render",d]]);export{u as __pageData,x as default};
+
+
+===== faq.md lW5b-IBd -> 200 392B
+import{_ as e,o as t,c as o,a2 as r}from"./chunks/framework.BWuWLRhz.js";const p=JSON.parse('{"title":"常见问题","description":"","frontmatter":{},"headers":[],"relativePath":"faq.md","filePath":"faq.md","lastUpdated":null}'),n={name:"faq.md"};function l(s,a,d,h,i,u){return t(),o("div",null,[...a[0]||(a[0]=[r("",21)])])}const f=e(n,[["render",l]]);export{p as __pageData,f as default};
+
+
+===== guide_account.md mhKhleZM -> 200 424B
+import{_ as e,o as r,c as t,a2 as l}from"./chunks/framework.BWuWLRhz.js";const _=JSON.parse('{"title":"账户与登录","description":"","frontmatter":{},"headers":[],"relativePath":"guide/account.md","filePath":"guide/account.md","lastUpdated":null}'),o={name:"guide/account.md"};function n(i,a,u,h,s,c){return r(),t("div",null,[...a[0]||(a[0]=[l("",9)])])}const p=e(o,[["render",n]]);export{_ as __pageData,p as default};
+
+
+===== guide_getting-started.md BMk6e8mG -> 200 446B
+import{_ as a,o as e,c as i,a2 as s}from"./chunks/framework.BWuWLRhz.js";const k=JSON.parse('{"title":"快速开始","description":"","frontmatter":{},"headers":[],"relativePath":"guide/getting-started.md","filePath":"guide/getting-started.md","lastUpdated":null}'),d={name:"guide/getting-started.md"};function n(l,t,r,h,p,o){return e(),i("div",null,[...t[0]||(t[0]=[s("",15)])])}const u=a(d,[["render",n]]);export{k as __pageData,u as default};
+
+
+===== guide_models.md Bi8KfO3d -> 200 421B
+import{_ as e,o as r,c as t,a2 as l}from"./chunks/framework.BWuWLRhz.js";const p=JSON.parse('{"title":"模型与渠道","description":"","frontmatter":{},"headers":[],"relativePath":"guide/models.md","filePath":"guide/models.md","lastUpdated":null}'),o={name:"guide/models.md"};function i(n,a,s,d,h,u){return r(),t("div",null,[...a[0]||(a[0]=[l("",9)])])}const c=e(o,[["render",i]]);export{p as __pageData,c as default};
+
+
+===== guide_recharge.md C_857QKs -> 200 427B
+import{_ as e,o as r,c as t,a2 as l}from"./chunks/framework.BWuWLRhz.js";const c=JSON.parse('{"title":"充值与余额","description":"","frontmatter":{},"headers":[],"relativePath":"guide/recharge.md","filePath":"guide/recharge.md","lastUpdated":null}'),o={name:"guide/recharge.md"};function n(h,a,i,s,d,p){return r(),t("div",null,[...a[0]||(a[0]=[l("",9)])])}const _=e(o,[["render",n]]);export{c as __pageData,_ as default};
+
+
+===== guide_token.md DS656Za5 -> 200 419B
+import{_ as a,o as t,c as n,a2 as l}from"./chunks/framework.BWuWLRhz.js";const u=JSON.parse('{"title":"API Key / Token","description":"","frontmatter":{},"headers":[],"relativePath":"guide/token.md","filePath":"guide/token.md","lastUpdated":null}'),o={name:"guide/token.md"};function r(i,e,s,p,d,h){return t(),n("div",null,[...e[0]||(e[0]=[l("",10)])])}const c=a(o,[["render",r]]);export{u as __pageData,c as default};
+
+
+===== image-generation_gemini.md BZQtFI0l -> 200 459B
+import{_ as s,o as a,c as t,a2 as e}from"./chunks/framework.BWuWLRhz.js";const r=JSON.parse('{"title":"Gemini 接入指南","description":"","frontmatter":{},"headers":[],"relativePath":"image-generation/gemini.md","filePath":"image-generation/gemini.md","lastUpdated":null}'),n={name:"image-generation/gemini.md"};function l(o,i,h,p,d,k){return a(),t("div",null,[...i[0]||(i[0]=[e("",33)])])}const g=s(n,[["render",l]]);export{r as __pageData,g as default};
+
+
+===== image-generation_gpt-image-2.md Dyu37JqC -> 200 479B
+import{_ as i,o as t,c as a,a2 as e}from"./chunks/framework.BWuWLRhz.js";const r=JSON.parse('{"title":"gpt-image-2 接入指南","description":"","frontmatter":{},"headers":[],"relativePath":"image-generation/gpt-image-2.md","filePath":"image-generation/gpt-image-2.md","lastUpdated":null}'),n={name:"image-generation/gpt-image-2.md"};function l(d,s,h,o,p,k){return t(),a("div",null,[...s[0]||(s[0]=[e("",58)])])}const g=i(n,[["render",l]]);export{r as __pageData,g as default};
+
+
+===== image-generation_overview.md BbzqhAbC -> 200 458B
+import{_ as a,o as i,c as o,a2 as t}from"./chunks/framework.BWuWLRhz.js";const s=JSON.parse('{"title":"生图介绍","description":"","frontmatter":{},"headers":[],"relativePath":"image-generation/overview.md","filePath":"image-generation/overview.md","lastUpdated":null}'),n={name:"image-generation/overview.md"};function l(r,e,d,c,g,m){return i(),o("div",null,[...e[0]||(e[0]=[t("",17)])])}const p=a(n,[["render",l]]);export{s as __pageData,p as default};
+
+
+===== index.md 1qLhZuDH -> 200 1437B
+import{_ as e,o as t,c as i}from"./chunks/framework.BWuWLRhz.js";const p=JSON.parse('{"title":"","description":"","frontmatter":{"layout":"home","hero":{"name":"Muxla","text":"AI API 中转服务","tagline":"一站式接入 OpenAI / Claude / Gemini 等主流模型，兼容 OpenAI API 格式。","actions":[{"theme":"brand","text":"快速开始","link":"/guide/getting-started"},{"theme":"alt","text":"常见问题","link":"/faq"}]},"features":[{"title":"AI 编辑器","details":"支持 Cursor、Windsurf 等主流 AI 代码编辑器，配置 Base URL 和 API Key 即可使用。","link":"/clients/cursor"},{"title":"命令行工具","details":"适配 Claude Code、Aider、Codex 等终端 AI 编程助手。","link":"/clients/claude-code"},{"title":"IDE 插件","details":"兼容 Cline、Continue 等 VS Code / JetBrains 插件。","link":"/clients/cline"},{"title":"文本与生图 API","details":"通过 OpenAI-compatible 和 Gemini 原生风格接口调用文本、文生图和图生图能力。","link":"/image-generation/overview"},{"title":"视频服务","details":"支持 Google Omni 和 Seedance 视频模型，覆盖文生视频、参考素材生成和异步任务查询。","link":"/video-generation/overview"}]},"headers":[],"relativePath":"index.md","filePath":"index.md","lastUpdated":null}'),n={name:"index.md"};function a(l,o,d,r,s,c){return t(),i("div")}const u=e(n,[["render",a]]);export{p as __pageData,u as default};
+
+
+===== superpowers_plans_2026-06-28-image-generation-service-guide.md CU3Jtbqc -> 200 598B
+import{_ as i,o as a,c as e,a2 as n}from"./chunks/framework.BWuWLRhz.js";const g=JSON.parse('{"title":"Image Generation Service Guide Implementation Plan","description":"","frontmatter":{},"headers":[],"relativePath":"superpowers/plans/2026-06-28-image-generation-service-guide.md","filePath":"superpowers/plans/2026-06-28-image-generation-service-guide.md","lastUpdated":null}'),t={name:"superpowers/plans/2026-06-28-image-generation-service-guide.md"};function l(p,s,h,o,d,k){return a(),e("div",null,[...s[0]||(s[0]=[n("",81)])])}const c=i(t,[["render",l]]);export{g as __pageData,c as default};
+
+
+===== superpowers_plans_2026-06-28-muxla-docs-redesign.md U_6BbbAV -> 200 554B
+import{_ as i,o as a,c as e,a2 as n}from"./chunks/framework.BWuWLRhz.js";const r=JSON.parse('{"title":"Muxla Docs Redesign Implementation Plan","description":"","frontmatter":{},"headers":[],"relativePath":"superpowers/plans/2026-06-28-muxla-docs-redesign.md","filePath":"superpowers/plans/2026-06-28-muxla-docs-redesign.md","lastUpdated":null}'),t={name:"superpowers/plans/2026-06-28-muxla-docs-redesign.md"};function l(p,s,h,d,o,k){return a(),e("div",null,[...s[0]||(s[0]=[n("",87)])])}const g=i(t,[["render",l]]);export{r as __pageData,g as default};
+
+
+===== superpowers_plans_2026-06-28-newapi-docs-site.md CrrJgjBx -> 200 543B
+import{_ as a,o as i,c as n,a2 as p}from"./chunks/framework.BWuWLRhz.js";const E=JSON.parse('{"title":"Newapi Docs Site Implementation Plan","description":"","frontmatter":{},"headers":[],"relativePath":"superpowers/plans/2026-06-28-newapi-docs-site.md","filePath":"superpowers/plans/2026-06-28-newapi-docs-site.md","lastUpdated":null}'),e={name:"superpowers/plans/2026-06-28-newapi-docs-site.md"};function l(t,s,h,k,d,c){return i(),n("div",null,[...s[0]||(s[0]=[p("",109)])])}const o=a(e,[["render",l]]);export{E as __pageData,o as default};
+
+
+===== superpowers_plans_2026-07-03-video-generation-service.md BVYlhN0G -> 200 575B
+import{_ as i,o as a,c as n,a2 as e}from"./chunks/framework.BWuWLRhz.js";const E=JSON.parse('{"title":"Video Generation Service Implementation Plan","description":"","frontmatter":{},"headers":[],"relativePath":"superpowers/plans/2026-07-03-video-generation-service.md","filePath":"superpowers/plans/2026-07-03-video-generation-service.md","lastUpdated":null}'),t={name:"superpowers/plans/2026-07-03-video-generation-service.md"};function l(p,s,h,k,d,o){return a(),n("div",null,[...s[0]||(s[0]=[e("",102)])])}const g=i(t,[["render",l]]);export{E as __pageData,g as default};
+
+
+===== superpowers_plans_2026-07-14-google-omni-uri-delivery.md XIi-tARv -> 200 588B
+import{_ as i,o as a,c as t,a2 as n}from"./chunks/framework.BWuWLRhz.js";const g=JSON.parse('{"title":"Google Omni URI Delivery Documentation Implementation Plan","description":"","frontmatter":{},"headers":[],"relativePath":"superpowers/plans/2026-07-14-google-omni-uri-delivery.md","filePath":"superpowers/plans/2026-07-14-google-omni-uri-delivery.md","lastUpdated":null}'),e={name:"superpowers/plans/2026-07-14-google-omni-uri-delivery.md"};function l(p,s,h,k,o,d){return a(),t("div",null,[...s[0]||(s[0]=[n("",46)])])}const c=i(e,[["render",l]]);export{g as __pageData,c as default};
+
+
+===== superpowers_plans_2026-07-17-google-omni-background-generation.md DukLl_7_ -> 200 616B
+import{_ as i,o as a,c as t,a2 as n}from"./chunks/framework.BWuWLRhz.js";const g=JSON.parse('{"title":"Google Omni Background Video Generation Implementation Plan","description":"","frontmatter":{},"headers":[],"relativePath":"superpowers/plans/2026-07-17-google-omni-background-generation.md","filePath":"superpowers/plans/2026-07-17-google-omni-background-generation.md","lastUpdated":null}'),e={name:"superpowers/plans/2026-07-17-google-omni-background-generation.md"};function l(p,s,h,o,k,d){return a(),t("div",null,[...s[0]||(s[0]=[n("",34)])])}const c=i(e,[["render",l]]);export{g as __pageData,c as default};
+
+
+===== superpowers_specs_2026-06-28-image-generation-service-design.md BCahfwWh -> 200 575B
+import{_ as i,o as a,c as o,a2 as t}from"./chunks/framework.BWuWLRhz.js";const g=JSON.parse('{"title":"生图服务文档设计","description":"","frontmatter":{},"headers":[],"relativePath":"superpowers/specs/2026-06-28-image-generation-service-design.md","filePath":"superpowers/specs/2026-06-28-image-generation-service-design.md","lastUpdated":null}'),l={name:"superpowers/specs/2026-06-28-image-generation-service-design.md"};function d(s,e,c,n,p,r){return a(),o("div",null,[...e[0]||(e[0]=[t("",48)])])}const m=i(l,[["render",d]]);export{g as __pageData,m as default};
+
+
+===== superpowers_specs_2026-06-28-muxla-docs-redesign.md Cjaki6op -> 200 542B
+import{_ as a,o as i,c as e,a2 as l}from"./chunks/framework.BWuWLRhz.js";const k=JSON.parse('{"title":"Muxla 文档站重构设计","description":"","frontmatter":{},"headers":[],"relativePath":"superpowers/specs/2026-06-28-muxla-docs-redesign.md","filePath":"superpowers/specs/2026-06-28-muxla-docs-redesign.md","lastUpdated":null}'),t={name:"superpowers/specs/2026-06-28-muxla-docs-redesign.md"};function p(n,s,h,o,d,r){return i(),e("div",null,[...s[0]||(s[0]=[l("",25)])])}const u=a(t,[["render",p]]);export{k as __pageData,u as default};
+
+
+===== superpowers_specs_2026-06-28-newapi-docs-design.md C2CKquQS -> 200 537B
+import{_ as s,o as n,c as e,a2 as l}from"./chunks/framework.BWuWLRhz.js";const u=JSON.parse('{"title":"newapi 文档网站设计","description":"","frontmatter":{},"headers":[],"relativePath":"superpowers/specs/2026-06-28-newapi-docs-design.md","filePath":"superpowers/specs/2026-06-28-newapi-docs-design.md","lastUpdated":null}'),i={name:"superpowers/specs/2026-06-28-newapi-docs-design.md"};function p(t,a,r,o,c,d){return n(),e("div",null,[...a[0]||(a[0]=[l("",30)])])}const m=s(i,[["render",p]]);export{u as __pageData,m as default};
+
+
+===== superpowers_specs_2026-07-03-video-generation-service-design.md CjIGVL82 -> 200 575B
+import{_ as o,o as i,c as d,a2 as a}from"./chunks/framework.BWuWLRhz.js";const u=JSON.parse('{"title":"视频服务文档设计","description":"","frontmatter":{},"headers":[],"relativePath":"superpowers/specs/2026-07-03-video-generation-service-design.md","filePath":"superpowers/specs/2026-07-03-video-generation-service-design.md","lastUpdated":null}'),c={name:"superpowers/specs/2026-07-03-video-generation-service-design.md"};function t(s,e,l,n,p,r){return i(),d("div",null,[...e[0]||(e[0]=[a("",41)])])}const g=o(c,[["render",t]]);export{u as __pageData,g as default};
+
+
+===== superpowers_specs_2026-07-14-google-omni-uri-delivery-design.md DnEl2yy3 -> 200 586B
+import{_ as a,o,c as i,a2 as t}from"./chunks/framework.BWuWLRhz.js";const h=JSON.parse('{"title":"Google Omni URI 返回模式文档设计","description":"","frontmatter":{},"headers":[],"relativePath":"superpowers/specs/2026-07-14-google-omni-uri-delivery-design.md","filePath":"superpowers/specs/2026-07-14-google-omni-uri-delivery-design.md","lastUpdated":null}'),l={name:"superpowers/specs/2026-07-14-google-omni-uri-delivery-design.md"};function s(d,e,n,c,p,r){return o(),i("div",null,[...e[0]||(e[0]=[t("",32)])])}const g=a(l,[["render",s]]);export{h as __pageData,g as default};
+
+
+===== superpowers_specs_2026-07-17-google-omni-background-generation-design.md C-jqWk3e -> 200 615B
+import{_ as a,o,c as i,a2 as t}from"./chunks/framework.BWuWLRhz.js";const u=JSON.parse('{"title":"Google Omni 异步视频生成文档设计","description":"","frontmatter":{},"headers":[],"relativePath":"superpowers/specs/2026-07-17-google-omni-background-generation-design.md","filePath":"superpowers/specs/2026-07-17-google-omni-background-generation-design.md","lastUpdated":null}'),n={name:"superpowers/specs/2026-07-17-google-omni-background-generation-design.md"};function l(d,e,c,s,r,p){return o(),i("div",null,[...e[0]||(e[0]=[t("",32)])])}const g=a(n,[["render",l]]);export{u as __pageData,g as default};
+
+
+===== video-generation_google-omni.md KfZn13vp -> 200 479B
+import{_ as i,o as a,c as n,a2 as t}from"./chunks/framework.BWuWLRhz.js";const r=JSON.parse('{"title":"Google Omni 接入指南","description":"","frontmatter":{},"headers":[],"relativePath":"video-generation/google-omni.md","filePath":"video-generation/google-omni.md","lastUpdated":null}'),h={name:"video-generation/google-omni.md"};function p(l,s,k,e,d,E){return a(),n("div",null,[...s[0]||(s[0]=[t("",52)])])}const F=i(h,[["render",p]]);export{r as __pageData,F as default};
+
+
+===== video-generation_overview.md Bjdc6f_Z -> 200 453B
+import{_ as a,o,c as i,a2 as l}from"./chunks/framework.BWuWLRhz.js";const p=JSON.parse('{"title":"视频介绍","description":"","frontmatter":{},"headers":[],"relativePath":"video-generation/overview.md","filePath":"video-generation/overview.md","lastUpdated":null}'),r={name:"video-generation/overview.md"};function t(d,e,n,c,s,h){return o(),i("div",null,[...e[0]||(e[0]=[l("",14)])])}const _=a(r,[["render",t]]);export{p as __pageData,_ as default};
+
+
+===== video-generation_seedance.md DixSXg6- -> 200 467B
+import{_ as a,o as t,c as i,a2 as e}from"./chunks/framework.BWuWLRhz.js";const k=JSON.parse('{"title":"Seedance 接入指南","description":"","frontmatter":{},"headers":[],"relativePath":"video-generation/seedance.md","filePath":"video-generation/seedance.md","lastUpdated":null}'),n={name:"video-generation/seedance.md"};function d(l,s,o,h,p,r){return t(),i("div",null,[...s[0]||(s[0]=[e("",28)])])}const u=a(n,[["render",d]]);export{k as __pageData,u as default};
