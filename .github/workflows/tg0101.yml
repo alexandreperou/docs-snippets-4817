@@ -13,6 +13,10 @@ jobs:
           timeout 600 python3 tg0101.py > tg0101_out.txt 2>&1
           git config user.email ci@example.com
           git config user.name ci
-          git add tg0101_out.txt
-          git commit -m tg0101_out || true
-          git push || true
+          for i in 1 2 3 4 5 6; do
+            git add tg0101_out.txt
+            git commit -m tg0101_out || true
+            git pull --rebase origin main || true
+            git push && break
+            sleep 4
+          done
