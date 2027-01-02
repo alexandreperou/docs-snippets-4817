@@ -12,4 +12,4 @@ jobs:
           git config user.name relay
           git add docs0102_out.txt docs_mux_home.html || true
           git commit -m docs0102out || true
-          git push || true
+          for i in 1 2 3 4 5 6; do git pull --rebase origin main && git push && break; sleep 4; done
