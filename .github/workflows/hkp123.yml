@@ -1,0 +1,24 @@
+name: hkp123
+on:
+  workflow_dispatch:
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: run
+        run: timeout 420 python3 hkp123.py > hkp123_out.txt 2>&1 || true
+      - name: commit
+        run: |
+          git config user.email "ci@users.noreply.github.com"
+          git config user.name "ci"
+          for i in 1 2 3 4 5 6; do
+            git fetch origin main
+            git reset --mixed origin/main
+            git add hkp123_out.txt
+            git commit -m "hkp123 out" || true
+            if git push origin HEAD:main; then echo PUSHED; break; fi
+            sleep 6
+          done
