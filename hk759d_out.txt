@@ -1,0 +1,138 @@
+[    0s] START ['hk759_solve4.py']
+[    0s] DIRECT-CONFIG 200 {"enabled":true,"site_key":"0x4AAAAAAHK_YMJD5It-MwD_","require_all_scopes":false,"action":"login"}
+
+[    0s] HOSTS-HAS-BRUNHILD True
+[    0s] RUNNER-IP 200 172.210.6.19
+[    0s] PLIST https://raw.githubusercontent.com/TheSpeedX/PROXY-List/maste 200 49837
+[    0s] PLIST https://raw.githubusercontent.com/monosans/proxy-list/main/p 200 16970
+[    0s] PLIST https://raw.githubusercontent.com/proxifly/free-proxy-list/m 200 136655
+[    0s] CANDIDATES 1500
+[    6s] PROXY-OK 116.80.83.131:6000
+[   13s] PROXY-OK 177.11.151.185:12323
+[   13s] PROXY-OK 93.91.156.65:8080
+[   13s] PROXY-OK 103.51.205.94:8080
+[   13s] PROXY-OK 113.46.227.104:2388
+[   13s] PROXY-OK 41.33.203.116:1976
+[   13s] PROXY-OK 202.136.83.167:8090
+[   13s] PROXY-OK 103.177.93.37:8080
+[   13s] PROXIES 8 ['116.80.83.131:6000', '177.11.151.185:12323', '93.91.156.65:8080', '103.51.205.94:8080', '113.46.227.104:2388', '41.33.203.116:1976', '202.136.83.167:8090', '103.177.93.37:8080']
+[   22s] RESP chrome 200 https://g.hotkey.top/api/turnstile-config
+[   22s] CONSOLE chrome error Failed to load resource: the server responded with a status of 401 (Unauthorized)
+[   22s] LOADED chrome Vertex Key Studio · GCP 授权
+[   22s] RESP chrome 200 https://g.hotkey.top/api/turnstile-config
+[   22s] WAIT chrome {"g": "", "inp": "", "n": 0, "has": false} [["https://g.hotkey.top/?lang=en", "\u26a0\ufe0f [Important] Access Tokens Now Available \u2014 Please Migrate Your Scripts Soon (Login Security Hardening Upcoming) 12/31/"]]
+[   22s] RESP chrome 302 https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit
+[   22s] RESP chrome 200 https://challenges.cloudflare.com/turnstile/v0/g/17ee31ac63b7/api.js
+[   22s] RESP chrome 200 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rch/dok4z/0x4AAAAAAHK_YMJD5It
+[   24s] RESP chrome 200 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/fo/4115209609:1798848636:LFZPQ4ACGTAEbuzGFVT0
+[   24s] RESP chrome 200 blob:https://challenges.cloudflare.com/7bd335cc-000f-424e-9f03-a4c0675cde9b
+[   24s] RESP chrome 401 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/pat/a735aa7bba1357fc/1798849941097/d6c7dabf31
+[   24s] RESP chrome 204 https://brunhild.challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/i/a735aa7bba1357fc/ClE6pCSQiA1SrmTA8
+[   25s] RESP chrome 200 blob:https://challenges.cloudflare.com/7bd335cc-000f-424e-9f03-a4c0675cde9b
+[   25s] CONSOLE chrome error %c%d font-size:0;color:transparent NaN
+[   25s] CONSOLE chrome error %c%d font-size:0;color:transparent NaN
+[   25s] CONSOLE chrome error %c%o font-size:0;color:transparent {}
+[   25s] CONSOLE chrome error %c%o font-size:0;color:transparent {}
+[   25s] RESP chrome 200 blob:https://challenges.cloudflare.com/7bd335cc-000f-424e-9f03-a4c0675cde9b
+[   25s] c-chrome fclick body toklen 0
+[   27s] RESP chrome 200 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/di/a735aa7bba1357fc/1798849941098/Ct55k9caiht
+[   27s] RESP chrome 200 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/fo/4115209609:1798848636:LFZPQ4ACGTAEbuzGFVT0
+[   27s] RESP chrome 200 blob:https://challenges.cloudflare.com/38103da7-74da-433b-8430-59b9e4488e6e
+[   28s] c-chrome bboxclick 546 733 toklen 0
+[   28s] RESP chrome 200 blob:https://challenges.cloudflare.com/38103da7-74da-433b-8430-59b9e4488e6e
+[   28s] RESP chrome 200 blob:https://challenges.cloudflare.com/38103da7-74da-433b-8430-59b9e4488e6e
+[   28s] RESP chrome 200 blob:https://challenges.cloudflare.com/38103da7-74da-433b-8430-59b9e4488e6e
+[   29s] RESP chrome 200 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/fo/4115209609:1798848636:LFZPQ4ACGTAEbuzGFVT0
+[   29s] CONSOLE chrome warning [Cloudflare Turnstile] Error: 600010.
+[   29s] c-chrome bboxclick 668 733 toklen 0
+[   31s] c-chrome fclick body toklen 0
+[   32s] c-chrome bboxclick 546 733 toklen 0
+[   33s] c-chrome bboxclick 668 733 toklen 0
+[   36s] c-chrome fclick body toklen 0
+[   37s] c-chrome bboxclick 546 733 toklen 0
+[   38s] c-chrome bboxclick 668 733 toklen 0
+[   38s] WAIT chrome {} [["https://g.hotkey.top/?lang=en", "\u26a0\ufe0f [Important] Access Tokens Now Available \u2014 Please Migrate Your Scripts Soon (Login Security Hardening Upcoming) 12/31/"], ["https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rch/dok4z/0x4AAAAAAHK_YMJD5It", ""]]
+[   39s] REQFAIL chrome blob:https://challenges.cloudflare.com/1a33eabd-97ed-42bf-9106-96bfd11b70d1 net::ERR_ABORTED
+[   39s] RESP chrome 200 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rchCqHC0dJ8rak_UKfu2M4UpoJijs
+[   39s] RESP chrome 200 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/fo/4115209609:1798848636:LFZPQ4ACGTAEbuzGFVT0
+[   40s] RESP chrome 200 blob:https://challenges.cloudflare.com/65fd659e-32bf-47d7-b25a-d327aa971c58
+[   40s] RESP chrome 401 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/pat/a735aae1dc4157fc/1798849956793/3dcb86c44a
+[   40s] RESP chrome 204 https://brunhild.challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/i/a735aae1dc4157fc/CiwoFZQtS_hHufI-b
+[   41s] c-chrome fclick body toklen 0
+[   41s] CONSOLE chrome error %c%d font-size:0;color:transparent NaN
+[   41s] CONSOLE chrome error %c%d font-size:0;color:transparent NaN
+[   41s] CONSOLE chrome error %c%o font-size:0;color:transparent {}
+[   41s] CONSOLE chrome error %c%o font-size:0;color:transparent {}
+[   41s] RESP chrome 200 blob:https://challenges.cloudflare.com/65fd659e-32bf-47d7-b25a-d327aa971c58
+[   41s] RESP chrome 200 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/di/a735aae1dc4157fc/1798849956795/CkuhWi0XPgx
+[   42s] RESP chrome 200 blob:https://challenges.cloudflare.com/65fd659e-32bf-47d7-b25a-d327aa971c58
+[   43s] RESP chrome 200 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/fo/4115209609:1798848636:LFZPQ4ACGTAEbuzGFVT0
+[   43s] c-chrome bboxclick 546 733 toklen 0
+[   43s] RESP chrome 200 blob:https://challenges.cloudflare.com/5896b0c9-33f6-499d-a9e1-f7fbeda826e0
+[   43s] RESP chrome 200 blob:https://challenges.cloudflare.com/5896b0c9-33f6-499d-a9e1-f7fbeda826e0
+[   43s] RESP chrome 200 blob:https://challenges.cloudflare.com/5896b0c9-33f6-499d-a9e1-f7fbeda826e0
+[   43s] RESP chrome 200 blob:https://challenges.cloudflare.com/5896b0c9-33f6-499d-a9e1-f7fbeda826e0
+[   44s] c-chrome bboxclick 668 733 toklen 0
+[   44s] RESP chrome 200 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/fo/4115209609:1798848636:LFZPQ4ACGTAEbuzGFVT0
+[   44s] CONSOLE chrome warning [Cloudflare Turnstile] Error: 600010.
+[   46s] c-chrome fclick body toklen 0
+[   47s] c-chrome bboxclick 546 733 toklen 0
+[   48s] c-chrome bboxclick 668 733 toklen 0
+[   50s] c-chrome fclick body toklen 0
+[   51s] c-chrome bboxclick 546 733 toklen 0
+[   52s] c-chrome bboxclick 668 733 toklen 0
+[   52s] WAIT chrome {} [["https://g.hotkey.top/?lang=en", "\u26a0\ufe0f [Important] Access Tokens Now Available \u2014 Please Migrate Your Scripts Soon (Login Security Hardening Upcoming) 12/31/"], ["https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rchCqHC0dJ8rak_UKfu2M4UpoJijs", ""]]
+[   54s] REQFAIL chrome blob:https://challenges.cloudflare.com/5a1b69d9-0dce-4579-8576-bc623a7dbf40 net::ERR_ABORTED
+[   54s] RESP chrome 200 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rchCsfh2zUsZXIDbHwSvm_DmCpL-Y
+[   54s] RESP chrome 200 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/fo/4115209609:1798848636:LFZPQ4ACGTAEbuzGFVT0
+[   54s] RESP chrome 200 blob:https://challenges.cloudflare.com/2ea8236a-01ed-48a3-a5d7-544909fb0703
+[   54s] RESP chrome 204 https://brunhild.challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/i/a735ab3ede8a57fc/CtjTHMEFvx7FGemNd
+[   54s] RESP chrome 401 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/pat/a735ab3ede8a57fc/1798849971354/94eacdb0c2
+[   55s] CONSOLE chrome error %c%d font-size:0;color:transparent NaN
+[   55s] CONSOLE chrome error %c%d font-size:0;color:transparent NaN
+[   55s] CONSOLE chrome error %c%o font-size:0;color:transparent {}
+[   55s] CONSOLE chrome error %c%o font-size:0;color:transparent {}
+[   55s] RESP chrome 200 blob:https://challenges.cloudflare.com/2ea8236a-01ed-48a3-a5d7-544909fb0703
+[   55s] RESP chrome 200 blob:https://challenges.cloudflare.com/2ea8236a-01ed-48a3-a5d7-544909fb0703
+[   55s] c-chrome fclick body toklen 0
+[   56s] RESP chrome 200 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/di/a735ab3ede8a57fc/1798849971358/CmCdZIWJkCo
+[   56s] RESP chrome 200 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/fo/4115209609:1798848636:LFZPQ4ACGTAEbuzGFVT0
+[   56s] RESP chrome 200 blob:https://challenges.cloudflare.com/34b45df5-7e57-4434-8020-2c9a8fe6af03
+[   57s] c-chrome bboxclick 546 733 toklen 0
+[   57s] RESP chrome 200 blob:https://challenges.cloudflare.com/34b45df5-7e57-4434-8020-2c9a8fe6af03
+[   57s] RESP chrome 200 blob:https://challenges.cloudflare.com/34b45df5-7e57-4434-8020-2c9a8fe6af03
+[   57s] RESP chrome 200 blob:https://challenges.cloudflare.com/34b45df5-7e57-4434-8020-2c9a8fe6af03
+[   58s] c-chrome bboxclick 668 733 toklen 0
+[   58s] RESP chrome 200 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/fo/4115209609:1798848636:LFZPQ4ACGTAEbuzGFVT0
+[   58s] CONSOLE chrome warning [Cloudflare Turnstile] Error: 600010.
+[   61s] c-chrome fclick body toklen 0
+[   62s] c-chrome bboxclick 546 733 toklen 0
+[   63s] c-chrome bboxclick 668 733 toklen 0
+[   66s] c-chrome fclick body toklen 0
+[   67s] c-chrome bboxclick 546 733 toklen 0
+[   68s] c-chrome bboxclick 668 733 toklen 0
+[   68s] WAIT chrome {} [["https://g.hotkey.top/?lang=en", "\u26a0\ufe0f [Important] Access Tokens Now Available \u2014 Please Migrate Your Scripts Soon (Login Security Hardening Upcoming) 12/31/"], ["https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rchCsfh2zUsZXIDbHwSvm_DmCpL-Y", ""]]
+[   68s] REQFAIL chrome blob:https://challenges.cloudflare.com/77764f62-8456-4c7f-97f8-517f7c7eaf80 net::ERR_ABORTED
+[   68s] RESP chrome 200 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rchCijH38NtZnLCzoBJhjr9GMq7-u
+[   68s] RESP chrome 200 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/fo/4115209609:1798848636:LFZPQ4ACGTAEbuzGFVT0
+[   68s] RESP chrome 200 blob:https://challenges.cloudflare.com/1e408cc2-9f20-40e0-ba58-27d6b98927fd
+[   69s] RESP chrome 204 https://brunhild.challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/i/a735ab982eed57fc/CrfK5SpBt83Px0ZF6
+[   69s] RESP chrome 401 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/pat/a735ab982eed57fc/1798849985652/4cafe854e0
+[   69s] RESP chrome 200 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/di/a735ab982eed57fc/1798849985653/CkQS6dWbi9Q
+[   70s] RESP chrome 200 blob:https://challenges.cloudflare.com/1e408cc2-9f20-40e0-ba58-27d6b98927fd
+[   70s] CONSOLE chrome error %c%d font-size:0;color:transparent NaN
+[   70s] CONSOLE chrome error %c%d font-size:0;color:transparent NaN
+[   70s] CONSOLE chrome error %c%o font-size:0;color:transparent {}
+[   70s] CONSOLE chrome error %c%o font-size:0;color:transparent {}
+[   70s] RESP chrome 200 blob:https://challenges.cloudflare.com/1e408cc2-9f20-40e0-ba58-27d6b98927fd
+[   71s] RESP chrome 200 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/fo/4115209609:1798848636:LFZPQ4ACGTAEbuzGFVT0
+[   71s] RESP chrome 200 blob:https://challenges.cloudflare.com/87264389-ff7a-4f2b-a163-65c1529a6183
+[   71s] c-chrome fclick body toklen 0
+[   72s] RESP chrome 200 blob:https://challenges.cloudflare.com/87264389-ff7a-4f2b-a163-65c1529a6183
+[   72s] RESP chrome 200 blob:https://challenges.cloudflare.com/87264389-ff7a-4f2b-a163-65c1529a6183
+[   72s] RESP chrome 200 blob:https://challenges.cloudflare.com/87264389-ff7a-4f2b-a163-65c1529a6183
+[   72s] c-chrome bboxclick 546 733 toklen 0
+[   72s] RESP chrome 200 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/fo/4115209609:1798848636:LFZPQ4ACGTAEbuzGFVT0
+[   72s] CONSOLE chrome warning [Cloudflare Turnstile] Error: 600010.
+[   73s] c-chrome bboxclick 668 733 toklen 0
+[   74s] TOKENCHECK chrome len 0 
