@@ -1,0 +1,103 @@
+
+########## g.hotkey.top
+ROOT 200 422 nginx
+  HTML: <!doctype html> <html lang="zh-CN"> <head> <meta charset="UTF-8" /> <meta name="viewport" content="width=device-width, initial-scale=1.0" /> <meta name="theme-color" content="#f4f7fb" /> <link rel="stylesheet" href="/src/styles.css" /> <title>Vertex Key Studio · GCP 授权</title> </head> <body> <div id="app"></div> <script type="module" src="/src/main.js"></script> </body> </html>
+  ASSETS: ['/src/main.js', '/src/styles.css']
+  /.git/HEAD -> 403
+  /.git/config -> 403
+  /.env -> 403
+  /package.json -> 200 422 b'<!doctype html>\n<html lang="zh-CN">\n  <head>\n    <meta charset="UTF-8" />\n    <meta name="viewport" content="width=device-width, initial-scale=1.0" />\n    <meta name="theme-color" content="#f4f7fb" />'
+  /Dockerfile -> 200 422 b'<!doctype html>\n<html lang="zh-CN">\n  <head>\n    <meta charset="UTF-8" />\n    <meta name="viewport" content="width=device-width, initial-scale=1.0" />\n    <meta name="theme-color" content="#f4f7fb" />'
+  /docker-compose.yml -> 403
+  /.github/workflows/ -> 200 422 b'<!doctype html>\n<html lang="zh-CN">\n  <head>\n    <meta charset="UTF-8" />\n    <meta name="viewport" content="width=device-width, initial-scale=1.0" />\n    <meta name="theme-color" content="#f4f7fb" />'
+  /Jenkinsfile -> 200 422 b'<!doctype html>\n<html lang="zh-CN">\n  <head>\n    <meta charset="UTF-8" />\n    <meta name="viewport" content="width=device-width, initial-scale=1.0" />\n    <meta name="theme-color" content="#f4f7fb" />'
+  /.gitlab-ci.yml -> 200 422 b'<!doctype html>\n<html lang="zh-CN">\n  <head>\n    <meta charset="UTF-8" />\n    <meta name="viewport" content="width=device-width, initial-scale=1.0" />\n    <meta name="theme-color" content="#f4f7fb" />'
+  /.npmrc -> 403
+  /yarn.lock -> 200 422 b'<!doctype html>\n<html lang="zh-CN">\n  <head>\n    <meta charset="UTF-8" />\n    <meta name="viewport" content="width=device-width, initial-scale=1.0" />\n    <meta name="theme-color" content="#f4f7fb" />'
+  /pnpm-lock.yaml -> 200 422 b'<!doctype html>\n<html lang="zh-CN">\n  <head>\n    <meta charset="UTF-8" />\n    <meta name="viewport" content="width=device-width, initial-scale=1.0" />\n    <meta name="theme-color" content="#f4f7fb" />'
+  /package-lock.json -> 200 422 b'<!doctype html>\n<html lang="zh-CN">\n  <head>\n    <meta charset="UTF-8" />\n    <meta name="viewport" content="width=device-width, initial-scale=1.0" />\n    <meta name="theme-color" content="#f4f7fb" />'
+  /asset-manifest.json -> 200 422 b'<!doctype html>\n<html lang="zh-CN">\n  <head>\n    <meta charset="UTF-8" />\n    <meta name="viewport" content="width=device-width, initial-scale=1.0" />\n    <meta name="theme-color" content="#f4f7fb" />'
+  /config.json -> 200 422 b'<!doctype html>\n<html lang="zh-CN">\n  <head>\n    <meta charset="UTF-8" />\n    <meta name="viewport" content="width=device-width, initial-scale=1.0" />\n    <meta name="theme-color" content="#f4f7fb" />'
+  /robots.txt -> 200 422 b'<!doctype html>\n<html lang="zh-CN">\n  <head>\n    <meta charset="UTF-8" />\n    <meta name="viewport" content="width=device-width, initial-scale=1.0" />\n    <meta name="theme-color" content="#f4f7fb" />'
+  /version -> 200 422 b'<!doctype html>\n<html lang="zh-CN">\n  <head>\n    <meta charset="UTF-8" />\n    <meta name="viewport" content="width=device-width, initial-scale=1.0" />\n    <meta name="theme-color" content="#f4f7fb" />'
+  MAP https://g.hotkey.top/src/main.js.map -> 0 25
+  MAP https://g.hotkey.top/src/styles.css.map -> 0 25
+
+########## a.hotkey.top
+ROOT 0 25 
+  ASSETS: []
+
+########## ast0.hotkey.top
+ROOT 0 25 
+  ASSETS: []
+
+########## k.hotkey.top
+ROOT 200 1099 
+  HTML: <!DOCTYPE html> <html lang="zh-CN"> <head> <meta charset="UTF-8" /> <meta name="viewport" content="width=device-width, initial-scale=1.0" /> <title>加载中 / Loading</title> <link rel="icon" href="/runtime/branding/neutral.svg" /> <link rel="preconnect" href="https://fonts.googleapis.com" /> <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin /> <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" /> <script type="module" crossorigin src="/assets/index-DunP3OtH.js"></script> <link rel="modulepreload" crossorigin href="/assets/vendor-DGegvFA5.js"> <link rel="modulepreload" crossorigin href="/assets/element-plus-BPOX51rq.js"> <link rel="stylesheet" crossorigin href="/assets/element
+  ASSETS: ['/assets/element-plus-BPOX51rq.js', '/assets/element-plus-y9438Lsb.css', '/assets/index-DunP3OtH.js', '/assets/index-SNW3ZJSU.css', '/assets/vendor-DGegvFA5.js']
+  MAP https://k.hotkey.top/assets/element-plus-BPOX51rq.js.map -> 0 25
+  MAP https://k.hotkey.top/assets/element-plus-y9438Lsb.css.map -> 0 25
+  MAP https://k.hotkey.top/assets/index-DunP3OtH.js.map -> 0 25
+  MAP https://k.hotkey.top/assets/index-SNW3ZJSU.css.map -> 0 25
+  MAP https://k.hotkey.top/assets/vendor-DGegvFA5.js.map -> 0 25
+
+########## anti.hotkey.top
+ROOT 200 177524 nginx/1.22.1
+  ASSETS: ['/app.js', '/bridge_versions.js', '/dashboard_live.js', '/hub.js', '/portal.js', '/risk_center.js', '/runtime_health.js', '/settings.js', '/styles.css', '/usage.js', '/vms.js']
+  INLINEKEY sk-pane-monitor
+  INLINEKEY sk-pane-guard-config
+  INLINEKEY sk-pane-client-policy
+  /.git/HEAD -> 403
+  /.git/config -> 403
+  /.env -> 403
+  /Dockerfile -> 200 177524 b'<!DOCTYPE html>\n<html lang="zh-CN">\n<head>\n  <meta charset="UTF-8" />\n  <meta name="viewport" content="width=device-width, initial-scale=1.0" />\n  <title>Anti Muxla</title>\n  <link rel="stylesheet" hr'
+  /docker-compose.yml -> 403
+  MAP https://anti.hotkey.top/app.js.map -> 0 25
+  MAP https://anti.hotkey.top/bridge_versions.js.map -> 0 25
+  MAP https://anti.hotkey.top/dashboard_live.js.map -> 0 25
+  MAP https://anti.hotkey.top/hub.js.map -> 0 25
+  MAP https://anti.hotkey.top/portal.js.map -> 0 25
+  MAP https://anti.hotkey.top/risk_center.js.map -> 0 25
+  MAP https://anti.hotkey.top/runtime_health.js.map -> 0 25
+  MAP https://anti.hotkey.top/settings.js.map -> 0 25
+  MAP https://anti.hotkey.top/styles.css.map -> 0 25
+  MAP https://anti.hotkey.top/usage.js.map -> 0 25
+  MAP https://anti.hotkey.top/vms.js.map -> 0 25
+
+########## mux.la
+ROOT 200 1765 nginx/1.30.5
+  HTML: <!doctype html> <html lang="en"> <head> <meta charset="UTF-8" /> <link rel="icon" type="image/png" href="/logo.png" /> <meta name="viewport" content="width=device-width, initial-scale=1.0" /> <meta name="google" content="notranslate" /> <!-- Primary Meta Tags --> <title>New API</title> <meta name="title" content="New API" /> <meta name="description" content="Unified AI API gateway and admin dashboard." /> <meta name="theme-color" content="#fff" /> <!-- Resolve the theme before first paint so the page never flashes light and one-shot detectors (e.g. Dark Reader) see the real theme. Keep in sync with ThemeProvider and THEME_STORAGE_KEYS.mode. --> <script> ;(function () { var theme = 'system' try { theme = localStorage.getItem('newapi:theme:v1:mode') || 'system' } catch (e) {} if (theme !== '
+  ASSETS: ['/static/css/index.428c56f5ea.css', '/static/js/96002.e35ae31c2e.js', '/static/js/index.9ea8cbcbfe.js', '/static/js/lib-react.318395377d.js', '/static/js/vendor-tanstack.0aa6397db7.js', '/static/js/vendor-ui-primitives.a88f75a579.js']
+  /.git/HEAD -> 403
+  /.git/config -> 403
+  /.env -> 403
+  /package.json -> 200 1765 b'<!doctype html>\n<html lang="en">\n  <head>\n    <meta charset="UTF-8" />\n    <link rel="icon" type="image/png" href="/logo.png" />\n    <meta name="viewport" content="width=device-width, initial-scale=1.'
+  /Dockerfile -> 200 1765 b'<!doctype html>\n<html lang="en">\n  <head>\n    <meta charset="UTF-8" />\n    <link rel="icon" type="image/png" href="/logo.png" />\n    <meta name="viewport" content="width=device-width, initial-scale=1.'
+  /docker-compose.yml -> 403
+  /.github/workflows/ -> 200 1765 b'<!doctype html>\n<html lang="en">\n  <head>\n    <meta charset="UTF-8" />\n    <link rel="icon" type="image/png" href="/logo.png" />\n    <meta name="viewport" content="width=device-width, initial-scale=1.'
+  MAP https://mux.la/static/css/index.428c56f5ea.css.map -> 0 25
+  MAP https://mux.la/static/js/96002.e35ae31c2e.js.map -> 0 25
+  MAP https://mux.la/static/js/index.9ea8cbcbfe.js.map -> 0 25
+  MAP https://mux.la/static/js/lib-react.318395377d.js.map -> 0 25
+  MAP https://mux.la/static/js/vendor-tanstack.0aa6397db7.js.map -> 0 25
+  MAP https://mux.la/static/js/vendor-ui-primitives.a88f75a579.js.map -> 0 25
+
+########## ops.mux.la
+ROOT 200 554 nginx/1.30.9
+  HTML: <!doctype html> <html lang="zh-CN"> <head> <meta charset="UTF-8" /> <meta name="viewport" content="width=device-width, initial-scale=1.0" /> <title>Muxla Ops - Token 中转多节点运维管控平台</title> <style>@layer theme, base, antd, components, utilities;</style> <script type="module" crossorigin src="/assets/index-Bivu0Kad.js"></script> <link rel="stylesheet" crossorigin href="/assets/index-L0OtatTg.css"> </head> <body class="bg-slate-50 text-slate-900 antialiased"> <div id="root"></div> </body> </html>
+  ASSETS: ['/assets/index-Bivu0Kad.js', '/assets/index-L0OtatTg.css']
+  /.git/HEAD -> 403
+  /.git/config -> 403
+  /.env -> 403
+  /package.json -> 200 554 b'<!doctype html>\n<html lang="zh-CN">\n  <head>\n    <meta charset="UTF-8" />\n    <meta name="viewport" content="width=device-width, initial-scale=1.0" />\n    <title>Muxla Ops - Token \xe4\xb8\xad\xe8\xbd\xac\xe5\xa4\x9a\xe8\x8a\x82\xe7\x82\xb9\xe8\xbf\x90\xe7\xbb'
+  /Dockerfile -> 200 554 b'<!doctype html>\n<html lang="zh-CN">\n  <head>\n    <meta charset="UTF-8" />\n    <meta name="viewport" content="width=device-width, initial-scale=1.0" />\n    <title>Muxla Ops - Token \xe4\xb8\xad\xe8\xbd\xac\xe5\xa4\x9a\xe8\x8a\x82\xe7\x82\xb9\xe8\xbf\x90\xe7\xbb'
+  /docker-compose.yml -> 403
+  /.github/workflows/ -> 200 554 b'<!doctype html>\n<html lang="zh-CN">\n  <head>\n    <meta charset="UTF-8" />\n    <meta name="viewport" content="width=device-width, initial-scale=1.0" />\n    <title>Muxla Ops - Token \xe4\xb8\xad\xe8\xbd\xac\xe5\xa4\x9a\xe8\x8a\x82\xe7\x82\xb9\xe8\xbf\x90\xe7\xbb'
+  /Jenkinsfile -> 200 554 b'<!doctype html>\n<html lang="zh-CN">\n  <head>\n    <meta charset="UTF-8" />\n    <meta name="viewport" content="width=device-width, initial-scale=1.0" />\n    <title>Muxla Ops - Token \xe4\xb8\xad\xe8\xbd\xac\xe5\xa4\x9a\xe8\x8a\x82\xe7\x82\xb9\xe8\xbf\x90\xe7\xbb'
+  MAP https://ops.mux.la/assets/index-Bivu0Kad.js.map -> 0 25
+  MAP https://ops.mux.la/assets/index-L0OtatTg.css.map -> 0 25
+
+########## docs.mux.la
+ROOT 0 25 
+  ASSETS: []
+DONE
