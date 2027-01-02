@@ -1,0 +1,260 @@
+== A announcements
+### /api/announcement/latest -> 200 len=7499
+   hdr Server = nginx
+   hdr Content-Type = application/json; charset=utf-8
+    {"announcement":{"id":4,"title":"【重要通知】「访问令牌」功能已上线，请自动化脚本尽快切换（登录功能即将安全加固）","content":"各位供应商及合作伙伴：\n系统现已正式上线「访问令牌（vks_）」功能。近期我们将对网页登录功能进行安全加固升级，届时依赖模拟网页登录（账号密码 / Cookie）的自动化脚本和外部工具可能会被拦截或失效。\n为避免影响您的批量导号、状态查询与跑量统计，请尽快完成切换：\n创建令牌：登录后台后，点击左侧菜单「访问令牌」，新建并复制您的 vks_ 个人访问令牌（明文仅展示一次，请妥善保存）。\n替换鉴权方式：在您的脚本或外部工具中，取消模拟登录流程，改用请求头 Authorization: Bearer vks_\u003c你的令牌\u003e 直接调用接口。\n查看对接文档：「访问令牌」页面底部已提供完整的接口清单、参数说明与 curl 示例，支持批量导入 Refresh Token、查询账号状态、同步与汇总跑量、条款复测、结算恢复，以及主体成员列表与成员跑量报表查询。\n\n安全与使用提示：\n访问令牌与网页密码解耦，修改网页登录密码不影响令牌正常使用；\n支持按用途创建多个令牌并随时停用或删除，遵循最小权限原则，请勿泄露或提交到公开仓库。\n\n请各位使用脚本对接的供应商尽快安排迁移，如有接入问题请联系管理员协助。感谢配合！","title_en":"[Important] Access Tokens Now Available — Please Migrate Your Scripts Soon (Login Security Hardening Upcoming)","content_en":"Dear Suppliers and Partners,\nPersonal Access Tokens (vks_) are now live. We will soon roll out security hardening upgrades to the web login flow, which may disrupt or block automated scripts and external tools that rely on simulated web logins (username/password or session cookies).\nTo avoid any interruption to your account imports, status checks, and usage tracking, please migrate as soon as possible:\nGenerate a Token: Sign in, open Access Toke
+### /api/announcements -> 401 len=39
+   hdr Server = nginx
+   hdr Content-Type = application/json; charset=utf-8
+    {"error":"请先登录","login_required":true} 
+### /api/announcement/list -> 401 len=39
+   hdr Server = nginx
+   hdr Content-Type = application/json; charset=utf-8
+    {"error":"请先登录","login_required":true} 
+### /api/announcements/list -> 401 len=39
+   hdr Server = nginx
+   hdr Content-Type = application/json; charset=utf-8
+    {"error":"请先登录","login_required":true} 
+### ann/1 -> 401 len=39
+   hdr Server = nginx
+   hdr Content-Type = application/json; charset=utf-8
+    {"error":"请先登录","login_required":true} 
+### ann/2 -> 401 len=39
+   hdr Server = nginx
+   hdr Content-Type = application/json; charset=utf-8
+    {"error":"请先登录","login_required":true} 
+### ann/3 -> 401 len=39
+   hdr Server = nginx
+   hdr Content-Type = application/json; charset=utf-8
+    {"error":"请先登录","login_required":true} 
+### ann/4 -> 401 len=39
+   hdr Server = nginx
+   hdr Content-Type = application/json; charset=utf-8
+    {"error":"请先登录","login_required":true} 
+### ann/5 -> 401 len=39
+   hdr Server = nginx
+   hdr Content-Type = application/json; charset=utf-8
+    {"error":"请先登录","login_required":true} 
+### ann/6 -> 401 len=39
+   hdr Server = nginx
+   hdr Content-Type = application/json; charset=utf-8
+    {"error":"请先登录","login_required":true} 
+### ann/7 -> 401 len=39
+   hdr Server = nginx
+   hdr Content-Type = application/json; charset=utf-8
+    {"error":"请先登录","login_required":true} 
+### ann/8 -> 401 len=39
+   hdr Server = nginx
+   hdr Content-Type = application/json; charset=utf-8
+    {"error":"请先登录","login_required":true} 
+### ann/9 -> 401 len=39
+   hdr Server = nginx
+   hdr Content-Type = application/json; charset=utf-8
+    {"error":"请先登录","login_required":true} 
+### ann/10 -> 401 len=39
+   hdr Server = nginx
+   hdr Content-Type = application/json; charset=utf-8
+    {"error":"请先登录","login_required":true} 
+### ann/11 -> 401 len=39
+   hdr Server = nginx
+   hdr Content-Type = application/json; charset=utf-8
+    {"error":"请先登录","login_required":true} 
+### ann/12 -> 401 len=39
+   hdr Server = nginx
+   hdr Content-Type = application/json; charset=utf-8
+    {"error":"请先登录","login_required":true} 
+== B docs/openapi
+### /api/openapi.json -> 401 len=39
+   hdr Server = nginx
+   hdr Content-Type = application/json; charset=utf-8
+    {"error":"请先登录","login_required":true} 
+### /api/docs -> 401 len=39
+   hdr Server = nginx
+   hdr Content-Type = application/json; charset=utf-8
+    {"error":"请先登录","login_required":true} 
+### /api/redoc -> 401 len=39
+   hdr Server = nginx
+   hdr Content-Type = application/json; charset=utf-8
+    {"error":"请先登录","login_required":true} 
+### /api/swagger.json -> 401 len=39
+   hdr Server = nginx
+   hdr Content-Type = application/json; charset=utf-8
+    {"error":"请先登录","login_required":true} 
+### /api/schema -> 401 len=39
+   hdr Server = nginx
+   hdr Content-Type = application/json; charset=utf-8
+    {"error":"请先登录","login_required":true} 
+### /api/v1/openapi.json -> 401 len=39
+   hdr Server = nginx
+   hdr Content-Type = application/json; charset=utf-8
+    {"error":"请先登录","login_required":true} 
+### /api/docs/ -> 401 len=39
+   hdr Server = nginx
+   hdr Content-Type = application/json; charset=utf-8
+    {"error":"请先登录","login_required":true} 
+### /api/openapi.yaml -> 401 len=39
+   hdr Server = nginx
+   hdr Content-Type = application/json; charset=utf-8
+    {"error":"请先登录","login_required":true} 
+== C public/status
+### /api/version -> 401 len=39
+   hdr Server = nginx
+   hdr Content-Type = application/json; charset=utf-8
+    {"error":"请先登录","login_required":true} 
+### /api/status -> 401 len=39
+   hdr Server = nginx
+   hdr Content-Type = application/json; charset=utf-8
+    {"error":"请先登录","login_required":true} 
+### /api/public -> 401 len=39
+   hdr Server = nginx
+   hdr Content-Type = application/json; charset=utf-8
+    {"error":"请先登录","login_required":true} 
+### /api/public/info -> 401 len=39
+   hdr Server = nginx
+   hdr Content-Type = application/json; charset=utf-8
+    {"error":"请先登录","login_required":true} 
+### /api/config -> 401 len=39
+   hdr Server = nginx
+   hdr Content-Type = application/json; charset=utf-8
+    {"error":"请先登录","login_required":true} 
+### /api/settings/public -> 401 len=39
+   hdr Server = nginx
+   hdr Content-Type = application/json; charset=utf-8
+    {"error":"请先登录","login_required":true} 
+### /api/auth/google/config -> 401 len=39
+   hdr Server = nginx
+   hdr Content-Type = application/json; charset=utf-8
+    {"error":"请先登录","login_required":true} 
+### /api/auth/google/url -> 401 len=39
+   hdr Server = nginx
+   hdr Content-Type = application/json; charset=utf-8
+    {"error":"请先登录","login_required":true} 
+### /api/turnstile-config -> 200 len=99
+   hdr Server = nginx
+   hdr Content-Type = application/json; charset=utf-8
+    {"enabled":true,"site_key":"0x4AAAAAAHK_YMJD5It-MwD_","require_all_scopes":false,"action":"login"} 
+### /api/health -> 200 len=16
+   hdr Server = nginx
+   hdr Content-Type = application/json; charset=utf-8
+    {"status":"ok"} 
+== D OPTIONS/method matrix on vks_-allowed paths
+### OPTIONS /api/me -> 401 len=39
+   hdr Server = nginx
+   hdr Content-Type = application/json; charset=utf-8
+    {"error":"请先登录","login_required":true} 
+### GET vks_0x64 /api/me -> 401 len=19
+   hdr Server = nginx
+   hdr Content-Type = application/json; charset=utf-8
+    {"error":"访问令牌无效"} 
+### OPTIONS /api/api-tokens -> 401 len=39
+   hdr Server = nginx
+   hdr Content-Type = application/json; charset=utf-8
+    {"error":"请先登录","login_required":true} 
+### GET vks_0x64 /api/api-tokens -> 401 len=19
+   hdr Server = nginx
+   hdr Content-Type = application/json; charset=utf-8
+    {"error":"访问令牌无效"} 
+### OPTIONS /api/accounts -> 401 len=39
+   hdr Server = nginx
+   hdr Content-Type = application/json; charset=utf-8
+    {"error":"请先登录","login_required":true} 
+### GET vks_0x64 /api/accounts -> 401 len=19
+   hdr Server = nginx
+   hdr Content-Type = application/json; charset=utf-8
+    {"error":"访问令牌无效"} 
+### OPTIONS /api/usage/summary -> 401 len=39
+   hdr Server = nginx
+   hdr Content-Type = application/json; charset=utf-8
+    {"error":"请先登录","login_required":true} 
+### GET vks_0x64 /api/usage/summary -> 401 len=19
+   hdr Server = nginx
+   hdr Content-Type = application/json; charset=utf-8
+    {"error":"访问令牌无效"} 
+== E token-shape oracle on /api/me (invalid tokens of varying shapes)
+### me [vks_] -> 401 len=19
+   hdr Server = nginx
+   hdr Content-Type = application/json; charset=utf-8
+    {"error":"访问令牌无效"} 
+### me [vks_a] -> 401 len=19
+   hdr Server = nginx
+   hdr Content-Type = application/json; charset=utf-8
+    {"error":"访问令牌无效"} 
+### me [vks_abc] -> 401 len=19
+   hdr Server = nginx
+   hdr Content-Type = application/json; charset=utf-8
+    {"error":"访问令牌无效"} 
+### me [vks_aaaaaaaaaaaaaaaa] -> 401 len=19
+   hdr Server = nginx
+   hdr Content-Type = application/json; charset=utf-8
+    {"error":"访问令牌无效"} 
+### me [vks_0000000000000000] -> 401 len=19
+   hdr Server = nginx
+   hdr Content-Type = application/json; charset=utf-8
+    {"error":"访问令牌无效"} 
+### me [vks_1111111111111111] -> 401 len=19
+   hdr Server = nginx
+   hdr Content-Type = application/json; charset=utf-8
+    {"error":"访问令牌无效"} 
+### me [vks_zzzzzzzzzzzzzzzz] -> 401 len=19
+   hdr Server = nginx
+   hdr Content-Type = application/json; charset=utf-8
+    {"error":"访问令牌无效"} 
+### me [vks_-] -> 401 len=19
+   hdr Server = nginx
+   hdr Content-Type = application/json; charset=utf-8
+    {"error":"访问令牌无效"} 
+### me [vks_ ] -> 401 len=19
+   hdr Server = nginx
+   hdr Content-Type = application/json; charset=utf-8
+    {"error":"访问令牌无效"} 
+### me [vks_x y] -> 401 len=19
+   hdr Server = nginx
+   hdr Content-Type = application/json; charset=utf-8
+    {"error":"访问令牌无效"} 
+### me [bearer] -> 401 len=19
+   hdr Server = nginx
+   hdr Content-Type = application/json; charset=utf-8
+    {"error":"访问令牌无效"} 
+### me [aaaaaaaaaaaaaaaaaaaa] -> 401 len=19
+   hdr Server = nginx
+   hdr Content-Type = application/json; charset=utf-8
+    {"error":"访问令牌无效"} 
+### me [vks_0000000000000000] -> 401 len=19
+   hdr Server = nginx
+   hdr Content-Type = application/json; charset=utf-8
+    {"error":"访问令牌无效"} 
+== F POST /api/accounts/import-tokens with invalid vks_ (shape oracle)
+### import [vks_] -> 401 len=19
+   hdr Server = nginx
+   hdr Content-Type = application/json; charset=utf-8
+    {"error":"访问令牌无效"} 
+### import [vks_a] -> 401 len=19
+   hdr Server = nginx
+   hdr Content-Type = application/json; charset=utf-8
+    {"error":"访问令牌无效"} 
+### import [ok] -> 401 len=19
+   hdr Server = nginx
+   hdr Content-Type = application/json; charset=utf-8
+    {"error":"访问令牌无效"} 
+== G 9-principal endpoints anon status
+### GET /api/principal/members -> 401 len=39
+   hdr Server = nginx
+   hdr Content-Type = application/json; charset=utf-8
+    {"error":"请先登录","login_required":true} 
+### GET /api/reports/member-usage -> 401 len=39
+   hdr Server = nginx
+   hdr Content-Type = application/json; charset=utf-8
+    {"error":"请先登录","login_required":true} 
+### POST /api/accounts/1/usage/sync -> 401 len=39
+   hdr Server = nginx
+   hdr Content-Type = application/json; charset=utf-8
+    {"error":"请先登录","login_required":true} 
+### POST /api/accounts/1/terms/recheck -> 401 len=39
+   hdr Server = nginx
+   hdr Content-Type = application/json; charset=utf-8
+    {"error":"请先登录","login_required":true} 
+### POST /api/accounts/1/billing/restore -> 401 len=39
+   hdr Server = nginx
+   hdr Content-Type = application/json; charset=utf-8
+    {"error":"请先登录","login_required":true} 
+DONE
