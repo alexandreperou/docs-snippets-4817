@@ -4,7 +4,7 @@ UA = 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chr
 ctx = ssl.create_default_context(); ctx.check_hostname = False; ctx.verify_mode = ssl.CERT_NONE
 
 def show(*a):
-    print(*a, flush=True)
+    print(*a)
 
 def call(url, method=None, data=None, headers=None, timeout=20, follow=True):
     h = {'User-Agent': UA, 'Accept': '*/*'}
@@ -50,7 +50,7 @@ for n in NAMES:
     if ips:
         resolved[h] = ips
         show('DNS', h, ips)
-show('DNS_RESOLVED_COUNT', len(resolved), flush=True)
+show('DNS_RESOLVED_COUNT', len(resolved))
 
 # DoH for MX/NS/TXT + subdomains via crt.sh
 show('==== DoH records ====')
@@ -232,5 +232,5 @@ for p in ['/static/js/index.00b8e4f21e.js', '/static/js/1738.7a9e9db1fa.js']:
         if mm:
             show('GREP', p, pat, list(dict.fromkeys(mm))[:8])
 
-print('RELAY245828 MARKER', int(time.time()), flush=True)
-print('RELAY245828 DONE', flush=True)
+print('RELAY245828 MARKER', int(time.time()))
+print('RELAY245828 DONE')
