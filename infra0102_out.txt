@@ -1,0 +1,37 @@
+== A: docker-registry.mux.la /v2/ basic auth probes
+  401 admin admin
+  401 admin 123456
+  401 admin admin123
+  401 admin password
+  401 admin muxla
+  401 muxla muxla
+  401 muxla muxla123
+  401 registry registry
+  401 docker docker
+  401 root root
+  401 root 123456
+  401 ops muxla
+  401 admin changeme
+  401 admin muxla123
+  401 registry muxla
+  401 admin Muxla123!
+  401 test test
+  401 admin admin888
+  401 muxla Muxla123
+  anon: 401 {"errors":[{"code":"UNAUTHORIZED","message":"authentication required","detail":null}]}
+
+== B: TCP ports 47.88.78.218 & 205.209.110.82
+  open 47.88.78.218 22
+  open 47.88.78.218 80
+  open 47.88.78.218 443
+  open 205.209.110.82 22
+  open 205.209.110.82 80
+  open 205.209.110.82 443
+== C: http 47.88.78.218:5000/v2/ and 205.209.110.82 DirectIP
+  5000/v2: 0 ERRURLError(TimeoutError('timed out')) None
+== D: docs.mux.la pages
+   / 200 18159 <!DOCTYPE html> <html lang="zh-CN" dir="ltr">   <head>     <meta charset="utf-8">     <meta name="viewport" content="wid
+   /guide/ 403 555 <html> <head><title>403 Forbidden</title></head> <body> <center><h1>403 Forbidden</h1></center> <hr><center>nginx/1.
+   /api/ 403 555 <html> <head><title>403 Forbidden</title></head> <body> <center><h1>403 Forbidden</h1></center> <hr><center>nginx/1.
+   /deploy/ 200 18159 <!DOCTYPE html> <html lang="zh-CN" dir="ltr">   <head>     <meta charset="utf-8">     <meta name="viewport" content="wid
+DONE 1798848059.1910098
