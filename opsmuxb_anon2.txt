@@ -1,0 +1,19 @@
+ANON 0 /api/nginx/sites 401 39 {"error":"未登录或登录已过期"}
+ANON 1 /api/fail2ban/config 401 39 {"error":"未登录或登录已过期"}
+ANON 2 /api/fail2ban/rules 401 39 {"error":"未登录或登录已过期"}
+ANON 3 /api/ipv6proxy/overview 401 39 {"error":"未登录或登录已过期"}
+ANON 4 /api/ipv6proxy/export 401 39 {"error":"未登录或登录已过期"}
+ANON 5 /api/service-lines 401 39 {"error":"未登录或登录已过期"}
+ANON 6 /api/rollouts 401 39 {"error":"未登录或登录已过期"}
+ANON 7 /api/certificates 401 39 {"error":"未登录或登录已过期"}
+ANON 8 /api/containers 401 39 {"error":"未登录或登录已过期"}
+ANON 9 /api/data 404 31 {"error":"API route not found"}
+ANON 10 /api/registry 404 31 {"error":"API route not found"}
+ANON 11 /api/nginx 404 31 {"error":"API route not found"}
+ANON 12 /api/fail2ban 404 31 {"error":"API route not found"}
+ANON 13 /api/godaddy 404 31 {"error":"API route not found"}
+ANON 14 /api/ipv6-proxy 404 31 {"error":"API route not found"}
+ANON 15 /api/auth/me 401 39 {"error":"未登录或登录已过期"}
+ANON 16 /api/cf/autoprotect 404 31 {"error":"API route not found"}
+ANON 17 /api/register 404 31 {"error":"API route not found"}
+DONE
