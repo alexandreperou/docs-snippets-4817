@@ -1,0 +1,19 @@
+name: sst0102
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: run
+        run: timeout 120 python3 sst0102.py > sst0102_out.txt 2>&1 || true
+      - name: commit
+        run: |
+          git config user.email "ci@users.noreply.github.com"
+          git config user.name "ci"
+          git add sst0102_out.txt || true
+          git commit -m "sst0102 out" || true
+          git push || true
