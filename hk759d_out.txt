@@ -655,3 +655,79 @@
 [  303s] REQFAIL chrome-px0 https://brunhild.challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/i/a735b1362f1a9ce5/Cvs01Q3uT-6s567EM net::ERR_TUNNEL_CONNECTION_FAILED
 [  303s] c-chrome-px0 bboxclick 668 733 toklen 0
 [  304s] TOKENCHECK chrome-px0 len 0 
+[  305s] push_out notoken3 chrome-px0 0
+[  305s] RESP chrome-px0 200 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/fo/4115209609:1798848636:LFZPQ4ACGTAEbuzGFVT0
+[  305s] RESP chrome-px0 200 blob:https://challenges.cloudflare.com/a2f0767d-a416-4e24-9357-a6dbc5fb0e58
+[  321s] LOADED chrome-px1 Vertex Key Studio · GCP 授权
+[  321s] WAIT chrome-px1 {"g": "", "inp": "", "n": 0, "has": false} [["https://g.hotkey.top/?lang=en", ""]]
+[  321s] RESP chrome-px1 200 https://g.hotkey.top/api/turnstile-config
+[  321s] CONSOLE chrome-px1 error Failed to load resource: the server responded with a status of 401 (Unauthorized)
+[  322s] RESP chrome-px1 200 https://g.hotkey.top/api/turnstile-config
+[  324s] RESP chrome-px1 302 https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit
+[  325s] RESP chrome-px1 200 https://challenges.cloudflare.com/turnstile/v0/g/17ee31ac63b7/api.js
+[  331s] RESP chrome-px1 200 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rch/oryci/0x4AAAAAAHK_YMJD5It
+[  332s] RESP chrome-px1 200 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/fo/4115209609:1798848636:LFZPQ4ACGTAEbuzGFVT0
+[  333s] RESP chrome-px1 200 blob:https://challenges.cloudflare.com/2ea05f53-31e8-46c5-8923-924007ee8aad
+[  334s] c-chrome-px1 fclick body toklen 0
+[  334s] RESP chrome-px1 401 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/pat/a735b20109127e26/1798850249242/d799e3cf55
+[  334s] CONSOLE chrome-px1 error %c%d font-size:0;color:transparent NaN
+[  334s] CONSOLE chrome-px1 error %c%d font-size:0;color:transparent NaN
+[  334s] CONSOLE chrome-px1 error %c%o font-size:0;color:transparent {}
+[  334s] CONSOLE chrome-px1 error %c%o font-size:0;color:transparent {}
+[  334s] RESP chrome-px1 200 blob:https://challenges.cloudflare.com/2ea05f53-31e8-46c5-8923-924007ee8aad
+[  334s] RESP chrome-px1 200 blob:https://challenges.cloudflare.com/2ea05f53-31e8-46c5-8923-924007ee8aad
+[  335s] c-chrome-px1 bboxclick 546 733 toklen 0
+[  335s] RESP chrome-px1 200 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/di/a735b20109127e26/1798850249243/CpngZkswNji
+[  336s] c-chrome-px1 bboxclick 668 733 toklen 0
+[  336s] WAIT chrome-px1 {} [["https://g.hotkey.top/?lang=en", "\u26a0\ufe0f [Important] Access Tokens Now Available \u2014 Please Migrate Your Scripts Soon (Login Security Hardening Upcoming) 12/31/"], ["https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rch/oryci/0x4AAAAAAHK_YMJD5It", ""]]
+[  338s] RESP chrome-px1 200 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/fo/4115209609:1798848636:LFZPQ4ACGTAEbuzGFVT0
+[  338s] RESP chrome-px1 200 blob:https://challenges.cloudflare.com/56c6ccb9-0e53-46a5-9956-3ae12e71bbc8
+[  338s] c-chrome-px1 fclick body toklen 0
+[  339s] RESP chrome-px1 200 blob:https://challenges.cloudflare.com/56c6ccb9-0e53-46a5-9956-3ae12e71bbc8
+[  339s] RESP chrome-px1 200 blob:https://challenges.cloudflare.com/56c6ccb9-0e53-46a5-9956-3ae12e71bbc8
+[  339s] RESP chrome-px1 200 blob:https://challenges.cloudflare.com/56c6ccb9-0e53-46a5-9956-3ae12e71bbc8
+[  339s] c-chrome-px1 bboxclick 546 733 toklen 0
+[  340s] c-chrome-px1 bboxclick 668 733 toklen 0
+[  341s] RESP chrome-px1 200 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/fo/4115209609:1798848636:LFZPQ4ACGTAEbuzGFVT0
+[  341s] CONSOLE chrome-px1 warning [Cloudflare Turnstile] Error: 600010.
+[  343s] c-chrome-px1 fclick body toklen 0
+[  344s] c-chrome-px1 bboxclick 546 733 toklen 0
+[  345s] c-chrome-px1 bboxclick 668 733 toklen 0
+[  348s] c-chrome-px1 fclick body toklen 0
+[  349s] c-chrome-px1 bboxclick 546 733 toklen 0
+[  350s] c-chrome-px1 bboxclick 668 733 toklen 0
+[  350s] WAIT chrome-px1 {} [["https://g.hotkey.top/?lang=en", "\u26a0\ufe0f [Important] Access Tokens Now Available \u2014 Please Migrate Your Scripts Soon (Login Security Hardening Upcoming) 12/31/"], ["https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rch/oryci/0x4AAAAAAHK_YMJD5It", ""]]
+[  351s] REQFAIL chrome-px1 blob:https://challenges.cloudflare.com/26ed0489-024a-4c4a-ba74-55181734c635 net::ERR_ABORTED
+[  351s] REQFAIL chrome-px1 https://brunhild.challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/i/a735b20109127e26/Ch4_aWnW6EwUNKMKM net::ERR_ABORTED
+[  351s] RESP chrome-px1 200 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rchCkKyIFa3OQ34yr2JZt2Xjq-AG6
+[  353s] RESP chrome-px1 200 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/fo/4115209609:1798848636:LFZPQ4ACGTAEbuzGFVT0
+[  353s] c-chrome-px1 fclick body toklen 0
+[  354s] c-chrome-px1 bboxclick 546 733 toklen 0
+[  355s] c-chrome-px1 bboxclick 668 733 toklen 0
+[  357s] RESP chrome-px1 200 blob:https://challenges.cloudflare.com/162ee238-c7f0-487b-87d7-4e4b230fe6c6
+[  357s] RESP chrome-px1 200 blob:https://challenges.cloudflare.com/162ee238-c7f0-487b-87d7-4e4b230fe6c6
+[  357s] CONSOLE chrome-px1 error %c%d font-size:0;color:transparent NaN
+[  357s] CONSOLE chrome-px1 error %c%d font-size:0;color:transparent NaN
+[  357s] CONSOLE chrome-px1 error %c%o font-size:0;color:transparent {}
+[  357s] CONSOLE chrome-px1 error %c%o font-size:0;color:transparent {}
+[  357s] RESP chrome-px1 200 blob:https://challenges.cloudflare.com/162ee238-c7f0-487b-87d7-4e4b230fe6c6
+[  357s] RESP chrome-px1 401 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/pat/a735b2817d167e26/1798850269773/3aa099fab7
+[  359s] c-chrome-px1 fclick body toklen 0
+[  359s] RESP chrome-px1 200 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/di/a735b2817d167e26/1798850269777/Cs9pW2FIjTY
+[  360s] c-chrome-px1 bboxclick 546 733 toklen 0
+[  361s] c-chrome-px1 bboxclick 668 733 toklen 0
+[  361s] RESP chrome-px1 200 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/fo/4115209609:1798848636:LFZPQ4ACGTAEbuzGFVT0
+[  362s] RESP chrome-px1 200 blob:https://challenges.cloudflare.com/380b81a8-7c8c-4981-a937-5d31313d282a
+[  363s] RESP chrome-px1 200 blob:https://challenges.cloudflare.com/380b81a8-7c8c-4981-a937-5d31313d282a
+[  363s] RESP chrome-px1 200 blob:https://challenges.cloudflare.com/380b81a8-7c8c-4981-a937-5d31313d282a
+[  363s] RESP chrome-px1 200 blob:https://challenges.cloudflare.com/380b81a8-7c8c-4981-a937-5d31313d282a
+[  364s] c-chrome-px1 fclick body toklen 0
+[  365s] c-chrome-px1 bboxclick 546 733 toklen 0
+[  365s] RESP chrome-px1 200 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/fo/4115209609:1798848636:LFZPQ4ACGTAEbuzGFVT0
+[  365s] CONSOLE chrome-px1 warning [Cloudflare Turnstile] Error: 600010.
+[  366s] c-chrome-px1 bboxclick 668 733 toklen 0
+[  366s] WAIT chrome-px1 {} [["https://g.hotkey.top/?lang=en", "\u26a0\ufe0f [Important] Access Tokens Now Available \u2014 Please Migrate Your Scripts Soon (Login Security Hardening Upcoming) 12/31/"], ["https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rchCkKyIFa3OQ34yr2JZt2Xjq-AG6", ""]]
+[  369s] c-chrome-px1 fclick body toklen 0
+[  370s] c-chrome-px1 bboxclick 546 733 toklen 0
+[  371s] c-chrome-px1 bboxclick 668 733 toklen 0
+[  372s] TOKENCHECK chrome-px1 len 0 
