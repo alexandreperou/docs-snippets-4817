@@ -1,6 +1,10 @@
 name: wl245762
 on:
   workflow_dispatch:
+    inputs:
+      mode:
+        description: mode
+        default: ro
 permissions:
   contents: write
 jobs:
@@ -9,6 +13,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: run
+        env:
+          WL762_MODE: ${{ inputs.mode }}
         run: |
           timeout 420 python3 wl245762.py > wl762_log.txt 2>&1 || true
           cat wl762_log.txt
