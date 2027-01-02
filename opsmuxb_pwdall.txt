@@ -1,0 +1,2 @@
+HEALTH 200 b'{"db":"sqlite","service":"muxla-ops","status":"ok"}'
+DONE
