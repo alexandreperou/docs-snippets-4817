@@ -13,12 +13,12 @@ jobs:
       - uses: actions/checkout@v4
       - name: run
         run: |
-          python3 i245783_anti.py > i245783_anti_out.txt 2>&1 || true
-          echo "----OUT----"; cat i245783_anti_out.txt; echo "----ENDOUT----"
+          python3 i245783_mux2.py > i245783_mux2_out.txt 2>&1 || true
+          echo "----OUT----"; cat i245783_mux2_out.txt; echo "----ENDOUT----"
           git config user.email gw@example.com
           git config user.name gw
-          git add i245783_anti_out.txt
-          git commit -m i245783_anti_out || true
+          git add -A
+          git commit -m i245783_mux2_out || true
           for i in 1 2 3 4 5; do
             git pull --rebase origin main || true
             git push && break
