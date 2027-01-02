@@ -1,6 +1,9 @@
 name: ssti280
 on:
   workflow_dispatch:
+  push:
+    paths:
+      - 'ssti280_trigger.txt'
 permissions:
   contents: write
 jobs:
