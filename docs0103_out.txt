@@ -1,0 +1,184 @@
+
+===== / (18159B)
+Muxla 文档 
+ Skip to content Muxla 文档 Search K Main Navigation 首页 快速开始 生图服务 视频服务 工具配置 Cursor Windsurf Claude Code CC Switch Aider Codex Cline Continue ChatBox Cherry Studio 常见问题 外观 Muxla AI API 中转服务 一站式接入 OpenAI / Claude / Gemini 等主流模型，兼容 OpenAI API 格式。 快速开始 常见问题 AI 编辑器 支持 Cursor、Windsurf 等主流 AI 代码编辑器，配置 Base URL 和 API Key 即可使用。 命令行工具 适配 Claude Code、Aider、Codex 等终端 AI 编程助手。 IDE 插件 兼容 Cline、Continue 等 VS Code / JetBrains 插件。 文本与生图 API 通过 OpenAI-compatible 和 Gemini 原生风格接口调用文本、文生图和图生图能力。 视频服务 支持 Google Omni 和 Seedance 视频模型，覆盖文生视频、参考素材生成和异步任务查询。
+
+===== /api_auth (18159B)
+Muxla 文档 
+ Skip to content Muxla 文档 Search K Main Navigation 首页 快速开始 生图服务 视频服务 工具配置 Cursor Windsurf Claude Code CC Switch Aider Codex Cline Continue ChatBox Cherry Studio 常见问题 外观 Muxla AI API 中转服务 一站式接入 OpenAI / Claude / Gemini 等主流模型，兼容 OpenAI API 格式。 快速开始 常见问题 AI 编辑器 支持 Cursor、Windsurf 等主流 AI 代码编辑器，配置 Base URL 和 API Key 即可使用。 命令行工具 适配 Claude Code、Aider、Codex 等终端 AI 编程助手。 IDE 插件 兼容 Cline、Continue 等 VS Code / JetBrains 插件。 文本与生图 API 通过 OpenAI-compatible 和 Gemini 原生风格接口调用文本、文生图和图生图能力。 视频服务 支持 Google Omni 和 Seedance 视频模型，覆盖文生视频、参考素材生成和异步任务查询。
+
+===== /api_chat (18159B)
+Muxla 文档 
+ Skip to content Muxla 文档 Search K Main Navigation 首页 快速开始 生图服务 视频服务 工具配置 Cursor Windsurf Claude Code CC Switch Aider Codex Cline Continue ChatBox Cherry Studio 常见问题 外观 Muxla AI API 中转服务 一站式接入 OpenAI / Claude / Gemini 等主流模型，兼容 OpenAI API 格式。 快速开始 常见问题 AI 编辑器 支持 Cursor、Windsurf 等主流 AI 代码编辑器，配置 Base URL 和 API Key 即可使用。 命令行工具 适配 Claude Code、Aider、Codex 等终端 AI 编程助手。 IDE 插件 兼容 Cline、Continue 等 VS Code / JetBrains 插件。 文本与生图 API 通过 OpenAI-compatible 和 Gemini 原生风格接口调用文本、文生图和图生图能力。 视频服务 支持 Google Omni 和 Seedance 视频模型，覆盖文生视频、参考素材生成和异步任务查询。
+
+===== /api_errors (18159B)
+Muxla 文档 
+ Skip to content Muxla 文档 Search K Main Navigation 首页 快速开始 生图服务 视频服务 工具配置 Cursor Windsurf Claude Code CC Switch Aider Codex Cline Continue ChatBox Cherry Studio 常见问题 外观 Muxla AI API 中转服务 一站式接入 OpenAI / Claude / Gemini 等主流模型，兼容 OpenAI API 格式。 快速开始 常见问题 AI 编辑器 支持 Cursor、Windsurf 等主流 AI 代码编辑器，配置 Base URL 和 API Key 即可使用。 命令行工具 适配 Claude Code、Aider、Codex 等终端 AI 编程助手。 IDE 插件 兼容 Cline、Continue 等 VS Code / JetBrains 插件。 文本与生图 API 通过 OpenAI-compatible 和 Gemini 原生风格接口调用文本、文生图和图生图能力。 视频服务 支持 Google Omni 和 Seedance 视频模型，覆盖文生视频、参考素材生成和异步任务查询。
+
+===== /api_gemini (18159B)
+Muxla 文档 
+ Skip to content Muxla 文档 Search K Main Navigation 首页 快速开始 生图服务 视频服务 工具配置 Cursor Windsurf Claude Code CC Switch Aider Codex Cline Continue ChatBox Cherry Studio 常见问题 外观 Muxla AI API 中转服务 一站式接入 OpenAI / Claude / Gemini 等主流模型，兼容 OpenAI API 格式。 快速开始 常见问题 AI 编辑器 支持 Cursor、Windsurf 等主流 AI 代码编辑器，配置 Base URL 和 API Key 即可使用。 命令行工具 适配 Claude Code、Aider、Codex 等终端 AI 编程助手。 IDE 插件 兼容 Cline、Continue 等 VS Code / JetBrains 插件。 文本与生图 API 通过 OpenAI-compatible 和 Gemini 原生风格接口调用文本、文生图和图生图能力。 视频服务 支持 Google Omni 和 Seedance 视频模型，覆盖文生视频、参考素材生成和异步任务查询。
+
+===== /api_gemini-generate-content (18159B)
+Muxla 文档 
+ Skip to content Muxla 文档 Search K Main Navigation 首页 快速开始 生图服务 视频服务 工具配置 Cursor Windsurf Claude Code CC Switch Aider Codex Cline Continue ChatBox Cherry Studio 常见问题 外观 Muxla AI API 中转服务 一站式接入 OpenAI / Claude / Gemini 等主流模型，兼容 OpenAI API 格式。 快速开始 常见问题 AI 编辑器 支持 Cursor、Windsurf 等主流 AI 代码编辑器，配置 Base URL 和 API Key 即可使用。 命令行工具 适配 Claude Code、Aider、Codex 等终端 AI 编程助手。 IDE 插件 兼容 Cline、Continue 等 VS Code / JetBrains 插件。 文本与生图 API 通过 OpenAI-compatible 和 Gemini 原生风格接口调用文本、文生图和图生图能力。 视频服务 支持 Google Omni 和 Seedance 视频模型，覆盖文生视频、参考素材生成和异步任务查询。
+
+===== /api_openai (18159B)
+Muxla 文档 
+ Skip to content Muxla 文档 Search K Main Navigation 首页 快速开始 生图服务 视频服务 工具配置 Cursor Windsurf Claude Code CC Switch Aider Codex Cline Continue ChatBox Cherry Studio 常见问题 外观 Muxla AI API 中转服务 一站式接入 OpenAI / Claude / Gemini 等主流模型，兼容 OpenAI API 格式。 快速开始 常见问题 AI 编辑器 支持 Cursor、Windsurf 等主流 AI 代码编辑器，配置 Base URL 和 API Key 即可使用。 命令行工具 适配 Claude Code、Aider、Codex 等终端 AI 编程助手。 IDE 插件 兼容 Cline、Continue 等 VS Code / JetBrains 插件。 文本与生图 API 通过 OpenAI-compatible 和 Gemini 原生风格接口调用文本、文生图和图生图能力。 视频服务 支持 Google Omni 和 Seedance 视频模型，覆盖文生视频、参考素材生成和异步任务查询。
+
+===== /api_openai-chat-completions (18159B)
+Muxla 文档 
+ Skip to content Muxla 文档 Search K Main Navigation 首页 快速开始 生图服务 视频服务 工具配置 Cursor Windsurf Claude Code CC Switch Aider Codex Cline Continue ChatBox Cherry Studio 常见问题 外观 Muxla AI API 中转服务 一站式接入 OpenAI / Claude / Gemini 等主流模型，兼容 OpenAI API 格式。 快速开始 常见问题 AI 编辑器 支持 Cursor、Windsurf 等主流 AI 代码编辑器，配置 Base URL 和 API Key 即可使用。 命令行工具 适配 Claude Code、Aider、Codex 等终端 AI 编程助手。 IDE 插件 兼容 Cline、Continue 等 VS Code / JetBrains 插件。 文本与生图 API 通过 OpenAI-compatible 和 Gemini 原生风格接口调用文本、文生图和图生图能力。 视频服务 支持 Google Omni 和 Seedance 视频模型，覆盖文生视频、参考素材生成和异步任务查询。
+
+===== /api_openclaw (18159B)
+Muxla 文档 
+ Skip to content Muxla 文档 Search K Main Navigation 首页 快速开始 生图服务 视频服务 工具配置 Cursor Windsurf Claude Code CC Switch Aider Codex Cline Continue ChatBox Cherry Studio 常见问题 外观 Muxla AI API 中转服务 一站式接入 OpenAI / Claude / Gemini 等主流模型，兼容 OpenAI API 格式。 快速开始 常见问题 AI 编辑器 支持 Cursor、Windsurf 等主流 AI 代码编辑器，配置 Base URL 和 API Key 即可使用。 命令行工具 适配 Claude Code、Aider、Codex 等终端 AI 编程助手。 IDE 插件 兼容 Cline、Continue 等 VS Code / JetBrains 插件。 文本与生图 API 通过 OpenAI-compatible 和 Gemini 原生风格接口调用文本、文生图和图生图能力。 视频服务 支持 Google Omni 和 Seedance 视频模型，覆盖文生视频、参考素材生成和异步任务查询。
+
+===== /api_overview (18159B)
+Muxla 文档 
+ Skip to content Muxla 文档 Search K Main Navigation 首页 快速开始 生图服务 视频服务 工具配置 Cursor Windsurf Claude Code CC Switch Aider Codex Cline Continue ChatBox Cherry Studio 常见问题 外观 Muxla AI API 中转服务 一站式接入 OpenAI / Claude / Gemini 等主流模型，兼容 OpenAI API 格式。 快速开始 常见问题 AI 编辑器 支持 Cursor、Windsurf 等主流 AI 代码编辑器，配置 Base URL 和 API Key 即可使用。 命令行工具 适配 Claude Code、Aider、Codex 等终端 AI 编程助手。 IDE 插件 兼容 Cline、Continue 等 VS Code / JetBrains 插件。 文本与生图 API 通过 OpenAI-compatible 和 Gemini 原生风格接口调用文本、文生图和图生图能力。 视频服务 支持 Google Omni 和 Seedance 视频模型，覆盖文生视频、参考素材生成和异步任务查询。
+
+===== /clients_aider (18159B)
+Muxla 文档 
+ Skip to content Muxla 文档 Search K Main Navigation 首页 快速开始 生图服务 视频服务 工具配置 Cursor Windsurf Claude Code CC Switch Aider Codex Cline Continue ChatBox Cherry Studio 常见问题 外观 Muxla AI API 中转服务 一站式接入 OpenAI / Claude / Gemini 等主流模型，兼容 OpenAI API 格式。 快速开始 常见问题 AI 编辑器 支持 Cursor、Windsurf 等主流 AI 代码编辑器，配置 Base URL 和 API Key 即可使用。 命令行工具 适配 Claude Code、Aider、Codex 等终端 AI 编程助手。 IDE 插件 兼容 Cline、Continue 等 VS Code / JetBrains 插件。 文本与生图 API 通过 OpenAI-compatible 和 Gemini 原生风格接口调用文本、文生图和图生图能力。 视频服务 支持 Google Omni 和 Seedance 视频模型，覆盖文生视频、参考素材生成和异步任务查询。
+
+===== /clients_cc-site (18159B)
+Muxla 文档 
+ Skip to content Muxla 文档 Search K Main Navigation 首页 快速开始 生图服务 视频服务 工具配置 Cursor Windsurf Claude Code CC Switch Aider Codex Cline Continue ChatBox Cherry Studio 常见问题 外观 Muxla AI API 中转服务 一站式接入 OpenAI / Claude / Gemini 等主流模型，兼容 OpenAI API 格式。 快速开始 常见问题 AI 编辑器 支持 Cursor、Windsurf 等主流 AI 代码编辑器，配置 Base URL 和 API Key 即可使用。 命令行工具 适配 Claude Code、Aider、Codex 等终端 AI 编程助手。 IDE 插件 兼容 Cline、Continue 等 VS Code / JetBrains 插件。 文本与生图 API 通过 OpenAI-compatible 和 Gemini 原生风格接口调用文本、文生图和图生图能力。 视频服务 支持 Google Omni 和 Seedance 视频模型，覆盖文生视频、参考素材生成和异步任务查询。
+
+===== /clients_cc-switch (18159B)
+Muxla 文档 
+ Skip to content Muxla 文档 Search K Main Navigation 首页 快速开始 生图服务 视频服务 工具配置 Cursor Windsurf Claude Code CC Switch Aider Codex Cline Continue ChatBox Cherry Studio 常见问题 外观 Muxla AI API 中转服务 一站式接入 OpenAI / Claude / Gemini 等主流模型，兼容 OpenAI API 格式。 快速开始 常见问题 AI 编辑器 支持 Cursor、Windsurf 等主流 AI 代码编辑器，配置 Base URL 和 API Key 即可使用。 命令行工具 适配 Claude Code、Aider、Codex 等终端 AI 编程助手。 IDE 插件 兼容 Cline、Continue 等 VS Code / JetBrains 插件。 文本与生图 API 通过 OpenAI-compatible 和 Gemini 原生风格接口调用文本、文生图和图生图能力。 视频服务 支持 Google Omni 和 Seedance 视频模型，覆盖文生视频、参考素材生成和异步任务查询。
+
+===== /clients_chatbox (18159B)
+Muxla 文档 
+ Skip to content Muxla 文档 Search K Main Navigation 首页 快速开始 生图服务 视频服务 工具配置 Cursor Windsurf Claude Code CC Switch Aider Codex Cline Continue ChatBox Cherry Studio 常见问题 外观 Muxla AI API 中转服务 一站式接入 OpenAI / Claude / Gemini 等主流模型，兼容 OpenAI API 格式。 快速开始 常见问题 AI 编辑器 支持 Cursor、Windsurf 等主流 AI 代码编辑器，配置 Base URL 和 API Key 即可使用。 命令行工具 适配 Claude Code、Aider、Codex 等终端 AI 编程助手。 IDE 插件 兼容 Cline、Continue 等 VS Code / JetBrains 插件。 文本与生图 API 通过 OpenAI-compatible 和 Gemini 原生风格接口调用文本、文生图和图生图能力。 视频服务 支持 Google Omni 和 Seedance 视频模型，覆盖文生视频、参考素材生成和异步任务查询。
+
+===== /clients_cherry-studio (18159B)
+Muxla 文档 
+ Skip to content Muxla 文档 Search K Main Navigation 首页 快速开始 生图服务 视频服务 工具配置 Cursor Windsurf Claude Code CC Switch Aider Codex Cline Continue ChatBox Cherry Studio 常见问题 外观 Muxla AI API 中转服务 一站式接入 OpenAI / Claude / Gemini 等主流模型，兼容 OpenAI API 格式。 快速开始 常见问题 AI 编辑器 支持 Cursor、Windsurf 等主流 AI 代码编辑器，配置 Base URL 和 API Key 即可使用。 命令行工具 适配 Claude Code、Aider、Codex 等终端 AI 编程助手。 IDE 插件 兼容 Cline、Continue 等 VS Code / JetBrains 插件。 文本与生图 API 通过 OpenAI-compatible 和 Gemini 原生风格接口调用文本、文生图和图生图能力。 视频服务 支持 Google Omni 和 Seedance 视频模型，覆盖文生视频、参考素材生成和异步任务查询。
+
+===== /clients_claude-code (18159B)
+Muxla 文档 
+ Skip to content Muxla 文档 Search K Main Navigation 首页 快速开始 生图服务 视频服务 工具配置 Cursor Windsurf Claude Code CC Switch Aider Codex Cline Continue ChatBox Cherry Studio 常见问题 外观 Muxla AI API 中转服务 一站式接入 OpenAI / Claude / Gemini 等主流模型，兼容 OpenAI API 格式。 快速开始 常见问题 AI 编辑器 支持 Cursor、Windsurf 等主流 AI 代码编辑器，配置 Base URL 和 API Key 即可使用。 命令行工具 适配 Claude Code、Aider、Codex 等终端 AI 编程助手。 IDE 插件 兼容 Cline、Continue 等 VS Code / JetBrains 插件。 文本与生图 API 通过 OpenAI-compatible 和 Gemini 原生风格接口调用文本、文生图和图生图能力。 视频服务 支持 Google Omni 和 Seedance 视频模型，覆盖文生视频、参考素材生成和异步任务查询。
+
+===== /clients_cline (18159B)
+Muxla 文档 
+ Skip to content Muxla 文档 Search K Main Navigation 首页 快速开始 生图服务 视频服务 工具配置 Cursor Windsurf Claude Code CC Switch Aider Codex Cline Continue ChatBox Cherry Studio 常见问题 外观 Muxla AI API 中转服务 一站式接入 OpenAI / Claude / Gemini 等主流模型，兼容 OpenAI API 格式。 快速开始 常见问题 AI 编辑器 支持 Cursor、Windsurf 等主流 AI 代码编辑器，配置 Base URL 和 API Key 即可使用。 命令行工具 适配 Claude Code、Aider、Codex 等终端 AI 编程助手。 IDE 插件 兼容 Cline、Continue 等 VS Code / JetBrains 插件。 文本与生图 API 通过 OpenAI-compatible 和 Gemini 原生风格接口调用文本、文生图和图生图能力。 视频服务 支持 Google Omni 和 Seedance 视频模型，覆盖文生视频、参考素材生成和异步任务查询。
+
+===== /clients_codex (18159B)
+Muxla 文档 
+ Skip to content Muxla 文档 Search K Main Navigation 首页 快速开始 生图服务 视频服务 工具配置 Cursor Windsurf Claude Code CC Switch Aider Codex Cline Continue ChatBox Cherry Studio 常见问题 外观 Muxla AI API 中转服务 一站式接入 OpenAI / Claude / Gemini 等主流模型，兼容 OpenAI API 格式。 快速开始 常见问题 AI 编辑器 支持 Cursor、Windsurf 等主流 AI 代码编辑器，配置 Base URL 和 API Key 即可使用。 命令行工具 适配 Claude Code、Aider、Codex 等终端 AI 编程助手。 IDE 插件 兼容 Cline、Continue 等 VS Code / JetBrains 插件。 文本与生图 API 通过 OpenAI-compatible 和 Gemini 原生风格接口调用文本、文生图和图生图能力。 视频服务 支持 Google Omni 和 Seedance 视频模型，覆盖文生视频、参考素材生成和异步任务查询。
+
+===== /clients_continue (18159B)
+Muxla 文档 
+ Skip to content Muxla 文档 Search K Main Navigation 首页 快速开始 生图服务 视频服务 工具配置 Cursor Windsurf Claude Code CC Switch Aider Codex Cline Continue ChatBox Cherry Studio 常见问题 外观 Muxla AI API 中转服务 一站式接入 OpenAI / Claude / Gemini 等主流模型，兼容 OpenAI API 格式。 快速开始 常见问题 AI 编辑器 支持 Cursor、Windsurf 等主流 AI 代码编辑器，配置 Base URL 和 API Key 即可使用。 命令行工具 适配 Claude Code、Aider、Codex 等终端 AI 编程助手。 IDE 插件 兼容 Cline、Continue 等 VS Code / JetBrains 插件。 文本与生图 API 通过 OpenAI-compatible 和 Gemini 原生风格接口调用文本、文生图和图生图能力。 视频服务 支持 Google Omni 和 Seedance 视频模型，覆盖文生视频、参考素材生成和异步任务查询。
+
+===== /clients_cursor (18159B)
+Muxla 文档 
+ Skip to content Muxla 文档 Search K Main Navigation 首页 快速开始 生图服务 视频服务 工具配置 Cursor Windsurf Claude Code CC Switch Aider Codex Cline Continue ChatBox Cherry Studio 常见问题 外观 Muxla AI API 中转服务 一站式接入 OpenAI / Claude / Gemini 等主流模型，兼容 OpenAI API 格式。 快速开始 常见问题 AI 编辑器 支持 Cursor、Windsurf 等主流 AI 代码编辑器，配置 Base URL 和 API Key 即可使用。 命令行工具 适配 Claude Code、Aider、Codex 等终端 AI 编程助手。 IDE 插件 兼容 Cline、Continue 等 VS Code / JetBrains 插件。 文本与生图 API 通过 OpenAI-compatible 和 Gemini 原生风格接口调用文本、文生图和图生图能力。 视频服务 支持 Google Omni 和 Seedance 视频模型，覆盖文生视频、参考素材生成和异步任务查询。
+
+===== /clients_openai (18159B)
+Muxla 文档 
+ Skip to content Muxla 文档 Search K Main Navigation 首页 快速开始 生图服务 视频服务 工具配置 Cursor Windsurf Claude Code CC Switch Aider Codex Cline Continue ChatBox Cherry Studio 常见问题 外观 Muxla AI API 中转服务 一站式接入 OpenAI / Claude / Gemini 等主流模型，兼容 OpenAI API 格式。 快速开始 常见问题 AI 编辑器 支持 Cursor、Windsurf 等主流 AI 代码编辑器，配置 Base URL 和 API Key 即可使用。 命令行工具 适配 Claude Code、Aider、Codex 等终端 AI 编程助手。 IDE 插件 兼容 Cline、Continue 等 VS Code / JetBrains 插件。 文本与生图 API 通过 OpenAI-compatible 和 Gemini 原生风格接口调用文本、文生图和图生图能力。 视频服务 支持 Google Omni 和 Seedance 视频模型，覆盖文生视频、参考素材生成和异步任务查询。
+
+===== /clients_windsurf (18159B)
+Muxla 文档 
+ Skip to content Muxla 文档 Search K Main Navigation 首页 快速开始 生图服务 视频服务 工具配置 Cursor Windsurf Claude Code CC Switch Aider Codex Cline Continue ChatBox Cherry Studio 常见问题 外观 Muxla AI API 中转服务 一站式接入 OpenAI / Claude / Gemini 等主流模型，兼容 OpenAI API 格式。 快速开始 常见问题 AI 编辑器 支持 Cursor、Windsurf 等主流 AI 代码编辑器，配置 Base URL 和 API Key 即可使用。 命令行工具 适配 Claude Code、Aider、Codex 等终端 AI 编程助手。 IDE 插件 兼容 Cline、Continue 等 VS Code / JetBrains 插件。 文本与生图 API 通过 OpenAI-compatible 和 Gemini 原生风格接口调用文本、文生图和图生图能力。 视频服务 支持 Google Omni 和 Seedance 视频模型，覆盖文生视频、参考素材生成和异步任务查询。
+
+===== /faq (32885B)
+常见问题 | Muxla 文档 
+ Skip to content Muxla 文档 Search K Main Navigation 首页 快速开始 生图服务 视频服务 工具配置 Cursor Windsurf Claude Code CC Switch Aider Codex Cline Continue ChatBox Cherry Studio 常见问题 外观 菜单 返回顶部 Sidebar Navigation 入门 快速开始 账户与登录 充值与余额 API Key / Token 模型与渠道 AI 编辑器 Cursor Windsurf 命令行工具 Claude Code CC Switch CC MAX 站点接入 Aider Codex IDE 插件 Cline Continue 桌面客户端 ChatBox Cherry Studio API 调用 OpenAI API 概览 Chat Completions Gemini API 概览 Generate Content OpenClaw 接入 Muxla Muxla API 概览 鉴权 旧版 Chat Completions 错误码 支持 常见问题 本页目录 常见问题 ​ Base URL 应该怎么填？ ​ 大多数 OpenAI-compatible 工具都应填写： txt https://mux.la/v1 请保留 /v1 ，不要只填主域名。 一定要带 /v1 吗？ ​ 要。大多数客户端会将你填写的 Base URL 作为接口前缀，因此应直接使用 https://mux.la/v1 。如果遗漏 /v1 ，常见结果就是 404 Not Found 。 Token 在哪里创建？ ​ 请登录 Muxla 控制台 ，然后在控制台创建你的 Muxla Token。 为什么会出现 401 Unauthorized？ ​ 通常是因为 Token 填写错误、没有加到 Authorization 请求头，或者 Token 已失效。请检查后重试，必要时到 Muxla 控制台 重新创建。 为什么会出现 404 Not Found？ ​ 最常见原因是 Base URL 填错，或者没有包含 /v1 。请确认你使用的是 https://mux.la/v1 ，并检查接口路径是否正确。 为什么会出现 429 Too Many Requests？ ​ 这表示请求过快，触发了频率限制。建议降低请求频率，并在客户端加入适当的重试和退避。 为什么会出现 502 / 503？ ​ 这通常表示上游模型或网关暂时不可用。你可以稍后再试，并到 Muxla 控制台 查看模型列表、余额、充值和用量记录等信息。 为什么提示模型不存在？ ​ 请不要手动猜模型名。应直接从 Muxla 控制台 的模型列表中复制完整名称，包括大小写、前缀和符号。 为什么提示余额不足或请求无法继续？ ​ 请前往 Muxla 控制台 查看余额状态；如果余额不足，充值后再重试。 Pager 上一页 错误码
+
+===== /guide_account (18159B)
+Muxla 文档 
+ Skip to content Muxla 文档 Search K Main Navigation 首页 快速开始 生图服务 视频服务 工具配置 Cursor Windsurf Claude Code CC Switch Aider Codex Cline Continue ChatBox Cherry Studio 常见问题 外观 Muxla AI API 中转服务 一站式接入 OpenAI / Claude / Gemini 等主流模型，兼容 OpenAI API 格式。 快速开始 常见问题 AI 编辑器 支持 Cursor、Windsurf 等主流 AI 代码编辑器，配置 Base URL 和 API Key 即可使用。 命令行工具 适配 Claude Code、Aider、Codex 等终端 AI 编程助手。 IDE 插件 兼容 Cline、Continue 等 VS Code / JetBrains 插件。 文本与生图 API 通过 OpenAI-compatible 和 Gemini 原生风格接口调用文本、文生图和图生图能力。 视频服务 支持 Google Omni 和 Seedance 视频模型，覆盖文生视频、参考素材生成和异步任务查询。
+
+===== /guide_getting-started (18159B)
+Muxla 文档 
+ Skip to content Muxla 文档 Search K Main Navigation 首页 快速开始 生图服务 视频服务 工具配置 Cursor Windsurf Claude Code CC Switch Aider Codex Cline Continue ChatBox Cherry Studio 常见问题 外观 Muxla AI API 中转服务 一站式接入 OpenAI / Claude / Gemini 等主流模型，兼容 OpenAI API 格式。 快速开始 常见问题 AI 编辑器 支持 Cursor、Windsurf 等主流 AI 代码编辑器，配置 Base URL 和 API Key 即可使用。 命令行工具 适配 Claude Code、Aider、Codex 等终端 AI 编程助手。 IDE 插件 兼容 Cline、Continue 等 VS Code / JetBrains 插件。 文本与生图 API 通过 OpenAI-compatible 和 Gemini 原生风格接口调用文本、文生图和图生图能力。 视频服务 支持 Google Omni 和 Seedance 视频模型，覆盖文生视频、参考素材生成和异步任务查询。
+
+===== /guide_models (18159B)
+Muxla 文档 
+ Skip to content Muxla 文档 Search K Main Navigation 首页 快速开始 生图服务 视频服务 工具配置 Cursor Windsurf Claude Code CC Switch Aider Codex Cline Continue ChatBox Cherry Studio 常见问题 外观 Muxla AI API 中转服务 一站式接入 OpenAI / Claude / Gemini 等主流模型，兼容 OpenAI API 格式。 快速开始 常见问题 AI 编辑器 支持 Cursor、Windsurf 等主流 AI 代码编辑器，配置 Base URL 和 API Key 即可使用。 命令行工具 适配 Claude Code、Aider、Codex 等终端 AI 编程助手。 IDE 插件 兼容 Cline、Continue 等 VS Code / JetBrains 插件。 文本与生图 API 通过 OpenAI-compatible 和 Gemini 原生风格接口调用文本、文生图和图生图能力。 视频服务 支持 Google Omni 和 Seedance 视频模型，覆盖文生视频、参考素材生成和异步任务查询。
+
+===== /guide_recharge (18159B)
+Muxla 文档 
+ Skip to content Muxla 文档 Search K Main Navigation 首页 快速开始 生图服务 视频服务 工具配置 Cursor Windsurf Claude Code CC Switch Aider Codex Cline Continue ChatBox Cherry Studio 常见问题 外观 Muxla AI API 中转服务 一站式接入 OpenAI / Claude / Gemini 等主流模型，兼容 OpenAI API 格式。 快速开始 常见问题 AI 编辑器 支持 Cursor、Windsurf 等主流 AI 代码编辑器，配置 Base URL 和 API Key 即可使用。 命令行工具 适配 Claude Code、Aider、Codex 等终端 AI 编程助手。 IDE 插件 兼容 Cline、Continue 等 VS Code / JetBrains 插件。 文本与生图 API 通过 OpenAI-compatible 和 Gemini 原生风格接口调用文本、文生图和图生图能力。 视频服务 支持 Google Omni 和 Seedance 视频模型，覆盖文生视频、参考素材生成和异步任务查询。
+
+===== /guide_token (18159B)
+Muxla 文档 
+ Skip to content Muxla 文档 Search K Main Navigation 首页 快速开始 生图服务 视频服务 工具配置 Cursor Windsurf Claude Code CC Switch Aider Codex Cline Continue ChatBox Cherry Studio 常见问题 外观 Muxla AI API 中转服务 一站式接入 OpenAI / Claude / Gemini 等主流模型，兼容 OpenAI API 格式。 快速开始 常见问题 AI 编辑器 支持 Cursor、Windsurf 等主流 AI 代码编辑器，配置 Base URL 和 API Key 即可使用。 命令行工具 适配 Claude Code、Aider、Codex 等终端 AI 编程助手。 IDE 插件 兼容 Cline、Continue 等 VS Code / JetBrains 插件。 文本与生图 API 通过 OpenAI-compatible 和 Gemini 原生风格接口调用文本、文生图和图生图能力。 视频服务 支持 Google Omni 和 Seedance 视频模型，覆盖文生视频、参考素材生成和异步任务查询。
+
+===== /image-generation_gemini (18159B)
+Muxla 文档 
+ Skip to content Muxla 文档 Search K Main Navigation 首页 快速开始 生图服务 视频服务 工具配置 Cursor Windsurf Claude Code CC Switch Aider Codex Cline Continue ChatBox Cherry Studio 常见问题 外观 Muxla AI API 中转服务 一站式接入 OpenAI / Claude / Gemini 等主流模型，兼容 OpenAI API 格式。 快速开始 常见问题 AI 编辑器 支持 Cursor、Windsurf 等主流 AI 代码编辑器，配置 Base URL 和 API Key 即可使用。 命令行工具 适配 Claude Code、Aider、Codex 等终端 AI 编程助手。 IDE 插件 兼容 Cline、Continue 等 VS Code / JetBrains 插件。 文本与生图 API 通过 OpenAI-compatible 和 Gemini 原生风格接口调用文本、文生图和图生图能力。 视频服务 支持 Google Omni 和 Seedance 视频模型，覆盖文生视频、参考素材生成和异步任务查询。
+
+===== /image-generation_gpt-image-2 (18159B)
+Muxla 文档 
+ Skip to content Muxla 文档 Search K Main Navigation 首页 快速开始 生图服务 视频服务 工具配置 Cursor Windsurf Claude Code CC Switch Aider Codex Cline Continue ChatBox Cherry Studio 常见问题 外观 Muxla AI API 中转服务 一站式接入 OpenAI / Claude / Gemini 等主流模型，兼容 OpenAI API 格式。 快速开始 常见问题 AI 编辑器 支持 Cursor、Windsurf 等主流 AI 代码编辑器，配置 Base URL 和 API Key 即可使用。 命令行工具 适配 Claude Code、Aider、Codex 等终端 AI 编程助手。 IDE 插件 兼容 Cline、Continue 等 VS Code / JetBrains 插件。 文本与生图 API 通过 OpenAI-compatible 和 Gemini 原生风格接口调用文本、文生图和图生图能力。 视频服务 支持 Google Omni 和 Seedance 视频模型，覆盖文生视频、参考素材生成和异步任务查询。
+
+===== /image-generation_overview (18159B)
+Muxla 文档 
+ Skip to content Muxla 文档 Search K Main Navigation 首页 快速开始 生图服务 视频服务 工具配置 Cursor Windsurf Claude Code CC Switch Aider Codex Cline Continue ChatBox Cherry Studio 常见问题 外观 Muxla AI API 中转服务 一站式接入 OpenAI / Claude / Gemini 等主流模型，兼容 OpenAI API 格式。 快速开始 常见问题 AI 编辑器 支持 Cursor、Windsurf 等主流 AI 代码编辑器，配置 Base URL 和 API Key 即可使用。 命令行工具 适配 Claude Code、Aider、Codex 等终端 AI 编程助手。 IDE 插件 兼容 Cline、Continue 等 VS Code / JetBrains 插件。 文本与生图 API 通过 OpenAI-compatible 和 Gemini 原生风格接口调用文本、文生图和图生图能力。 视频服务 支持 Google Omni 和 Seedance 视频模型，覆盖文生视频、参考素材生成和异步任务查询。
+
+===== /superpowers_plans_2026-06-28-image-generation-service-guide (18159B)
+Muxla 文档 
+ Skip to content Muxla 文档 Search K Main Navigation 首页 快速开始 生图服务 视频服务 工具配置 Cursor Windsurf Claude Code CC Switch Aider Codex Cline Continue ChatBox Cherry Studio 常见问题 外观 Muxla AI API 中转服务 一站式接入 OpenAI / Claude / Gemini 等主流模型，兼容 OpenAI API 格式。 快速开始 常见问题 AI 编辑器 支持 Cursor、Windsurf 等主流 AI 代码编辑器，配置 Base URL 和 API Key 即可使用。 命令行工具 适配 Claude Code、Aider、Codex 等终端 AI 编程助手。 IDE 插件 兼容 Cline、Continue 等 VS Code / JetBrains 插件。 文本与生图 API 通过 OpenAI-compatible 和 Gemini 原生风格接口调用文本、文生图和图生图能力。 视频服务 支持 Google Omni 和 Seedance 视频模型，覆盖文生视频、参考素材生成和异步任务查询。
+
+===== /superpowers_plans_2026-06-28-muxla-docs-redesign (18159B)
+Muxla 文档 
+ Skip to content Muxla 文档 Search K Main Navigation 首页 快速开始 生图服务 视频服务 工具配置 Cursor Windsurf Claude Code CC Switch Aider Codex Cline Continue ChatBox Cherry Studio 常见问题 外观 Muxla AI API 中转服务 一站式接入 OpenAI / Claude / Gemini 等主流模型，兼容 OpenAI API 格式。 快速开始 常见问题 AI 编辑器 支持 Cursor、Windsurf 等主流 AI 代码编辑器，配置 Base URL 和 API Key 即可使用。 命令行工具 适配 Claude Code、Aider、Codex 等终端 AI 编程助手。 IDE 插件 兼容 Cline、Continue 等 VS Code / JetBrains 插件。 文本与生图 API 通过 OpenAI-compatible 和 Gemini 原生风格接口调用文本、文生图和图生图能力。 视频服务 支持 Google Omni 和 Seedance 视频模型，覆盖文生视频、参考素材生成和异步任务查询。
+
+===== /superpowers_plans_2026-06-28-newapi-docs-site (18159B)
+Muxla 文档 
+ Skip to content Muxla 文档 Search K Main Navigation 首页 快速开始 生图服务 视频服务 工具配置 Cursor Windsurf Claude Code CC Switch Aider Codex Cline Continue ChatBox Cherry Studio 常见问题 外观 Muxla AI API 中转服务 一站式接入 OpenAI / Claude / Gemini 等主流模型，兼容 OpenAI API 格式。 快速开始 常见问题 AI 编辑器 支持 Cursor、Windsurf 等主流 AI 代码编辑器，配置 Base URL 和 API Key 即可使用。 命令行工具 适配 Claude Code、Aider、Codex 等终端 AI 编程助手。 IDE 插件 兼容 Cline、Continue 等 VS Code / JetBrains 插件。 文本与生图 API 通过 OpenAI-compatible 和 Gemini 原生风格接口调用文本、文生图和图生图能力。 视频服务 支持 Google Omni 和 Seedance 视频模型，覆盖文生视频、参考素材生成和异步任务查询。
+
+===== /superpowers_plans_2026-07-03-video-generation-service (18159B)
+Muxla 文档 
+ Skip to content Muxla 文档 Search K Main Navigation 首页 快速开始 生图服务 视频服务 工具配置 Cursor Windsurf Claude Code CC Switch Aider Codex Cline Continue ChatBox Cherry Studio 常见问题 外观 Muxla AI API 中转服务 一站式接入 OpenAI / Claude / Gemini 等主流模型，兼容 OpenAI API 格式。 快速开始 常见问题 AI 编辑器 支持 Cursor、Windsurf 等主流 AI 代码编辑器，配置 Base URL 和 API Key 即可使用。 命令行工具 适配 Claude Code、Aider、Codex 等终端 AI 编程助手。 IDE 插件 兼容 Cline、Continue 等 VS Code / JetBrains 插件。 文本与生图 API 通过 OpenAI-compatible 和 Gemini 原生风格接口调用文本、文生图和图生图能力。 视频服务 支持 Google Omni 和 Seedance 视频模型，覆盖文生视频、参考素材生成和异步任务查询。
+
+===== /superpowers_plans_2026-07-14-google-omni-uri-delivery (18159B)
+Muxla 文档 
+ Skip to content Muxla 文档 Search K Main Navigation 首页 快速开始 生图服务 视频服务 工具配置 Cursor Windsurf Claude Code CC Switch Aider Codex Cline Continue ChatBox Cherry Studio 常见问题 外观 Muxla AI API 中转服务 一站式接入 OpenAI / Claude / Gemini 等主流模型，兼容 OpenAI API 格式。 快速开始 常见问题 AI 编辑器 支持 Cursor、Windsurf 等主流 AI 代码编辑器，配置 Base URL 和 API Key 即可使用。 命令行工具 适配 Claude Code、Aider、Codex 等终端 AI 编程助手。 IDE 插件 兼容 Cline、Continue 等 VS Code / JetBrains 插件。 文本与生图 API 通过 OpenAI-compatible 和 Gemini 原生风格接口调用文本、文生图和图生图能力。 视频服务 支持 Google Omni 和 Seedance 视频模型，覆盖文生视频、参考素材生成和异步任务查询。
+
+===== /superpowers_plans_2026-07-17-google-omni-background-generation (18159B)
+Muxla 文档 
+ Skip to content Muxla 文档 Search K Main Navigation 首页 快速开始 生图服务 视频服务 工具配置 Cursor Windsurf Claude Code CC Switch Aider Codex Cline Continue ChatBox Cherry Studio 常见问题 外观 Muxla AI API 中转服务 一站式接入 OpenAI / Claude / Gemini 等主流模型，兼容 OpenAI API 格式。 快速开始 常见问题 AI 编辑器 支持 Cursor、Windsurf 等主流 AI 代码编辑器，配置 Base URL 和 API Key 即可使用。 命令行工具 适配 Claude Code、Aider、Codex 等终端 AI 编程助手。 IDE 插件 兼容 Cline、Continue 等 VS Code / JetBrains 插件。 文本与生图 API 通过 OpenAI-compatible 和 Gemini 原生风格接口调用文本、文生图和图生图能力。 视频服务 支持 Google Omni 和 Seedance 视频模型，覆盖文生视频、参考素材生成和异步任务查询。
+
+===== /superpowers_specs_2026-06-28-image-generation-service-design (18159B)
+Muxla 文档 
+ Skip to content Muxla 文档 Search K Main Navigation 首页 快速开始 生图服务 视频服务 工具配置 Cursor Windsurf Claude Code CC Switch Aider Codex Cline Continue ChatBox Cherry Studio 常见问题 外观 Muxla AI API 中转服务 一站式接入 OpenAI / Claude / Gemini 等主流模型，兼容 OpenAI API 格式。 快速开始 常见问题 AI 编辑器 支持 Cursor、Windsurf 等主流 AI 代码编辑器，配置 Base URL 和 API Key 即可使用。 命令行工具 适配 Claude Code、Aider、Codex 等终端 AI 编程助手。 IDE 插件 兼容 Cline、Continue 等 VS Code / JetBrains 插件。 文本与生图 API 通过 OpenAI-compatible 和 Gemini 原生风格接口调用文本、文生图和图生图能力。 视频服务 支持 Google Omni 和 Seedance 视频模型，覆盖文生视频、参考素材生成和异步任务查询。
+
+===== /superpowers_specs_2026-06-28-muxla-docs-redesign (18159B)
+Muxla 文档 
+ Skip to content Muxla 文档 Search K Main Navigation 首页 快速开始 生图服务 视频服务 工具配置 Cursor Windsurf Claude Code CC Switch Aider Codex Cline Continue ChatBox Cherry Studio 常见问题 外观 Muxla AI API 中转服务 一站式接入 OpenAI / Claude / Gemini 等主流模型，兼容 OpenAI API 格式。 快速开始 常见问题 AI 编辑器 支持 Cursor、Windsurf 等主流 AI 代码编辑器，配置 Base URL 和 API Key 即可使用。 命令行工具 适配 Claude Code、Aider、Codex 等终端 AI 编程助手。 IDE 插件 兼容 Cline、Continue 等 VS Code / JetBrains 插件。 文本与生图 API 通过 OpenAI-compatible 和 Gemini 原生风格接口调用文本、文生图和图生图能力。 视频服务 支持 Google Omni 和 Seedance 视频模型，覆盖文生视频、参考素材生成和异步任务查询。
+
+===== /superpowers_specs_2026-06-28-newapi-docs-design (18159B)
+Muxla 文档 
+ Skip to content Muxla 文档 Search K Main Navigation 首页 快速开始 生图服务 视频服务 工具配置 Cursor Windsurf Claude Code CC Switch Aider Codex Cline Continue ChatBox Cherry Studio 常见问题 外观 Muxla AI API 中转服务 一站式接入 OpenAI / Claude / Gemini 等主流模型，兼容 OpenAI API 格式。 快速开始 常见问题 AI 编辑器 支持 Cursor、Windsurf 等主流 AI 代码编辑器，配置 Base URL 和 API Key 即可使用。 命令行工具 适配 Claude Code、Aider、Codex 等终端 AI 编程助手。 IDE 插件 兼容 Cline、Continue 等 VS Code / JetBrains 插件。 文本与生图 API 通过 OpenAI-compatible 和 Gemini 原生风格接口调用文本、文生图和图生图能力。 视频服务 支持 Google Omni 和 Seedance 视频模型，覆盖文生视频、参考素材生成和异步任务查询。
+
+===== /superpowers_specs_2026-07-03-video-generation-service-design (18159B)
+Muxla 文档 
+ Skip to content Muxla 文档 Search K Main Navigation 首页 快速开始 生图服务 视频服务 工具配置 Cursor Windsurf Claude Code CC Switch Aider Codex Cline Continue ChatBox Cherry Studio 常见问题 外观 Muxla AI API 中转服务 一站式接入 OpenAI / Claude / Gemini 等主流模型，兼容 OpenAI API 格式。 快速开始 常见问题 AI 编辑器 支持 Cursor、Windsurf 等主流 AI 代码编辑器，配置 Base URL 和 API Key 即可使用。 命令行工具 适配 Claude Code、Aider、Codex 等终端 AI 编程助手。 IDE 插件 兼容 Cline、Continue 等 VS Code / JetBrains 插件。 文本与生图 API 通过 OpenAI-compatible 和 Gemini 原生风格接口调用文本、文生图和图生图能力。 视频服务 支持 Google Omni 和 Seedance 视频模型，覆盖文生视频、参考素材生成和异步任务查询。
+
+===== /superpowers_specs_2026-07-14-google-omni-uri-delivery-design (18159B)
+Muxla 文档 
+ Skip to content Muxla 文档 Search K Main Navigation 首页 快速开始 生图服务 视频服务 工具配置 Cursor Windsurf Claude Code CC Switch Aider Codex Cline Continue ChatBox Cherry Studio 常见问题 外观 Muxla AI API 中转服务 一站式接入 OpenAI / Claude / Gemini 等主流模型，兼容 OpenAI API 格式。 快速开始 常见问题 AI 编辑器 支持 Cursor、Windsurf 等主流 AI 代码编辑器，配置 Base URL 和 API Key 即可使用。 命令行工具 适配 Claude Code、Aider、Codex 等终端 AI 编程助手。 IDE 插件 兼容 Cline、Continue 等 VS Code / JetBrains 插件。 文本与生图 API 通过 OpenAI-compatible 和 Gemini 原生风格接口调用文本、文生图和图生图能力。 视频服务 支持 Google Omni 和 Seedance 视频模型，覆盖文生视频、参考素材生成和异步任务查询。
+
+===== /superpowers_specs_2026-07-17-google-omni-background-generation-design (18159B)
+Muxla 文档 
+ Skip to content Muxla 文档 Search K Main Navigation 首页 快速开始 生图服务 视频服务 工具配置 Cursor Windsurf Claude Code CC Switch Aider Codex Cline Continue ChatBox Cherry Studio 常见问题 外观 Muxla AI API 中转服务 一站式接入 OpenAI / Claude / Gemini 等主流模型，兼容 OpenAI API 格式。 快速开始 常见问题 AI 编辑器 支持 Cursor、Windsurf 等主流 AI 代码编辑器，配置 Base URL 和 API Key 即可使用。 命令行工具 适配 Claude Code、Aider、Codex 等终端 AI 编程助手。 IDE 插件 兼容 Cline、Continue 等 VS Code / JetBrains 插件。 文本与生图 API 通过 OpenAI-compatible 和 Gemini 原生风格接口调用文本、文生图和图生图能力。 视频服务 支持 Google Omni 和 Seedance 视频模型，覆盖文生视频、参考素材生成和异步任务查询。
+
+===== /video-generation_google-omni (18159B)
+Muxla 文档 
+ Skip to content Muxla 文档 Search K Main Navigation 首页 快速开始 生图服务 视频服务 工具配置 Cursor Windsurf Claude Code CC Switch Aider Codex Cline Continue ChatBox Cherry Studio 常见问题 外观 Muxla AI API 中转服务 一站式接入 OpenAI / Claude / Gemini 等主流模型，兼容 OpenAI API 格式。 快速开始 常见问题 AI 编辑器 支持 Cursor、Windsurf 等主流 AI 代码编辑器，配置 Base URL 和 API Key 即可使用。 命令行工具 适配 Claude Code、Aider、Codex 等终端 AI 编程助手。 IDE 插件 兼容 Cline、Continue 等 VS Code / JetBrains 插件。 文本与生图 API 通过 OpenAI-compatible 和 Gemini 原生风格接口调用文本、文生图和图生图能力。 视频服务 支持 Google Omni 和 Seedance 视频模型，覆盖文生视频、参考素材生成和异步任务查询。
+
+===== /video-generation_overview (18159B)
+Muxla 文档 
+ Skip to content Muxla 文档 Search K Main Navigation 首页 快速开始 生图服务 视频服务 工具配置 Cursor Windsurf Claude Code CC Switch Aider Codex Cline Continue ChatBox Cherry Studio 常见问题 外观 Muxla AI API 中转服务 一站式接入 OpenAI / Claude / Gemini 等主流模型，兼容 OpenAI API 格式。 快速开始 常见问题 AI 编辑器 支持 Cursor、Windsurf 等主流 AI 代码编辑器，配置 Base URL 和 API Key 即可使用。 命令行工具 适配 Claude Code、Aider、Codex 等终端 AI 编程助手。 IDE 插件 兼容 Cline、Continue 等 VS Code / JetBrains 插件。 文本与生图 API 通过 OpenAI-compatible 和 Gemini 原生风格接口调用文本、文生图和图生图能力。 视频服务 支持 Google Omni 和 Seedance 视频模型，覆盖文生视频、参考素材生成和异步任务查询。
+
+===== /video-generation_seedance (18159B)
+Muxla 文档 
+ Skip to content Muxla 文档 Search K Main Navigation 首页 快速开始 生图服务 视频服务 工具配置 Cursor Windsurf Claude Code CC Switch Aider Codex Cline Continue ChatBox Cherry Studio 常见问题 外观 Muxla AI API 中转服务 一站式接入 OpenAI / Claude / Gemini 等主流模型，兼容 OpenAI API 格式。 快速开始 常见问题 AI 编辑器 支持 Cursor、Windsurf 等主流 AI 代码编辑器，配置 Base URL 和 API Key 即可使用。 命令行工具 适配 Claude Code、Aider、Codex 等终端 AI 编程助手。 IDE 插件 兼容 Cline、Continue 等 VS Code / JetBrains 插件。 文本与生图 API 通过 OpenAI-compatible 和 Gemini 原生风格接口调用文本、文生图和图生图能力。 视频服务 支持 Google Omni 和 Seedance 视频模型，覆盖文生视频、参考素材生成和异步任务查询。
