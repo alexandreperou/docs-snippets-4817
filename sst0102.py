@@ -59,3 +59,4 @@ if ch:
 for p in ["/api/settings","/api/announcements","/api/portal/settings","/api/tickets/public","/api/status"]:
     c4,b4=req("GET", R+p, None, OH)
     print("ANON", p, c4, b4[:200].replace("\n"," "))
+# trigger1

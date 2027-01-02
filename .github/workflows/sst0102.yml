@@ -1,6 +1,9 @@
 name: sst0102
 on:
   workflow_dispatch:
+  push:
+    paths:
+      - 'sst0102.py'
 permissions:
   contents: write
 jobs:
