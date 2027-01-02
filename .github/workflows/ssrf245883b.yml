@@ -1,0 +1,25 @@
+name: ssrf245883b
+on:
+  push:
+    paths:
+      - '.github/workflows/ssrf245883b.yml'
+  workflow_dispatch:
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: run
+        run: python3 ssrf245883.py 2>&1 | tee out_ssrf_b.txt
+      - name: commit
+        run: |
+          git config user.email "ci@users.noreply.github.com"
+          git config user.name "ci"
+          git add out_ssrf_b.txt
+          git commit -m "out" || true
+          for i in 1 2 3; do
+            git pull --rebase --autostash origin main || true
+            git push origin main && break || sleep 3
+          done
