@@ -111,3 +111,5 @@ else:
             break
         time.sleep(0.6)
 log("DONE")
+
+BATCHES["pwd6"] = [("admin","12345678"),("admin","admin888"),("admin","admin123456"),("admin","password"),("admin","Password123")]
