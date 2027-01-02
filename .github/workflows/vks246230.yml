@@ -1,0 +1,30 @@
+name: vks246230
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'vks246230_trigger.txt'
+permissions:
+  contents: write
+jobs:
+  vks246230:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: run
+        run: |
+          timeout 720 python3 vks246230.py > vks246230_out.txt 2>&1 || true
+          wc -c vks246230_out.txt
+      - name: commit
+        run: |
+          git config user.email "ci@users.noreply.github.com"
+          git config user.name "ci"
+          for i in 1 2 3 4 5 6; do
+            git fetch origin main
+            git reset --mixed origin/main
+            git add vks246230_out.txt
+            git commit -m "vks246230 out" || true
+            if git push origin HEAD:main; then echo PUSHED; break; fi
+            sleep 6
+          done
