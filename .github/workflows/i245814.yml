@@ -1,0 +1,26 @@
+name: i245814
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: run
+        run: python3 -u i245814_probe.py 2>&1 | tee i245814_out.txt
+      - name: commit
+        if: always()
+        run: |
+          git config user.email dev@example.com
+          git config user.name devops
+          git add -f i245814_out.txt || true
+          git commit -m "i245814 out" || true
+          git push -f origin HEAD:refs/heads/i245814res || true
