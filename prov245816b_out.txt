@@ -1,0 +1,36 @@
+START 2027-01-02T00:39:40.807314+00:00
+base_admin | 401 0.85 | {"error":"用户名或密码不正确，或账号已停用"} 
+u_admin_quote | 401 0.21 | {"error":"用户名或密码不正确"} 
+u_admin_2quote | 401 0.57 | {"error":"用户名或密码不正确"} 
+u_or_true | 401 0.55 | {"error":"用户名或密码不正确"} 
+u_or_false | 401 0.58 | {"error":"用户名或密码不正确"} 
+u_or1_true | 401 0.56 | {"error":"用户名或密码不正确"} 
+u_or1_false | 401 0.55 | {"error":"用户名或密码不正确"} 
+u_admin_and_true | 401 0.56 | {"error":"用户名或密码不正确"} 
+u_admin_and_false | 401 0.57 | {"error":"用户名或密码不正确"} 
+u_admin_and_xy | 401 0.24 | {"error":"用户名或密码不正确"} 
+u_lead_true | 401 0.61 | {"error":"用户名或密码不正确"} 
+u_lead_false | 401 0.21 | {"error":"用户名或密码不正确"} 
+u_admin_or1_true | 401 0.55 | {"error":"用户名或密码不正确"} 
+u_admin_or1_false | 401 0.55 | {"error":"用户名或密码不正确"} 
+u_admin_or1_nocomment | 401 0.55 | {"error":"用户名或密码不正确"} 
+u_pct | 401 0.2 | {"error":"用户名或密码不正确"} 
+u_admin_pct | 401 0.2 | {"error":"用户名或密码不正确"} 
+u_underscore | 401 0.23 | {"error":"用户名或密码不正确"} 
+u_admin_union1 | 401 0.53 | {"error":"用户名或密码不正确"} 
+u_admin_union2 | 401 0.22 | {"error":"用户名或密码不正确"} 
+u_admin_union3 | 401 0.19 | {"error":"用户名或密码不正确"} 
+u_admin_union4 | 401 0.59 | {"error":"用户名或密码不正确"} 
+u_admin_union5 | 401 0.22 | {"error":"用户名或密码不正确"} 
+u_admin_union6 | 401 0.22 | {"error":"用户名或密码不正确"} 
+u_admin_dq | 401 0.2 | {"error":"用户名或密码不正确"} 
+u_admin_space | 401 0.44 | {"error":"用户名或密码不正确，或账号已停用"} 
+u_admin_cap | 401 0.42 | {"error":"用户名或密码不正确，或账号已停用"} 
+u_num | 401 0.21 | {"error":"用户名或密码不正确"} 
+u_arr | 401 0.2 | {"error":"用户名或密码不正确"} 
+u_null | 401 0.54 | {"error":"用户名或密码不正确"} 
+u_empty | 429 0.19 | {"error":"登录尝试过多，请 15 分钟后再试"} 
+totp_sqlt | 401 0.23 | {"error":"2FA 登录验证已失效，请重新输入账号密码登录"} 
+totp_any | 401 0.21 | {"error":"2FA 登录验证已失效，请重新输入账号密码登录"} 
+pwd_action | 401 0.2 | {"error":"请先登录"} 
+END 2027-01-02T00:40:22.075774+00:00
