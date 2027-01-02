@@ -1,0 +1,28 @@
+name: k176
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  k:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0,1,2,3,4,5,6,7]
+    steps:
+      - uses: actions/checkout@v4
+      - name: probe
+        run: |
+          python3 -u k176probe.py ${{ matrix.shard }} || true
+          cp /tmp/k176_out_${{ matrix.shard }}.txt ./k176_out_${{ matrix.shard }}.txt || true
+          cat ./k176_out_${{ matrix.shard }}.txt || true
+      - name: commit
+        run: |
+          git config user.email "ci@users.noreply.github.com"
+          git config user.name "ci"
+          git checkout -B k176out${{ matrix.shard }}
+          git add -f k176_out_${{ matrix.shard }}.txt
+          git commit -m "k176 out ${{ matrix.shard }}" || true
+          git push -f origin k176out${{ matrix.shard }}
