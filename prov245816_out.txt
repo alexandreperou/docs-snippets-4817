@@ -1,0 +1,36 @@
+/home/runner/work/docs-snippets-4817/docs-snippets-4817/prov245816.py:41: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  print("START", datetime.datetime.utcnow().isoformat(), flush=True)
+START 2027-01-02T00:09:26.507999
+STATUS_EP 200 2.71 {"ok":true,"service":"supplier-portal-ops","release":"2026.12.18-r4","request_id":"req_bd514b5958b6dc","vault":{"channels_endpoint":"/api/v1/vault/channels","export_endpoint":"/api/v1/vault/export","s
+baseline_unknown | {"username": "nosuchuser_zzz_245816", "password": "x"} | 401 0.76 | {"error":"用户名或密码不正确，或账号已停用"}
+baseline_admin | {"username": "admin", "password": "x"} | 401 0.84 | {"error":"用户名或密码不正确，或账号已停用"}
+baseline_opsbot | {"username": "ops_sync_bot", "password": "x"} | 401 0.81 | {"error":"用户名或密码不正确，或账号已停用"}
+u_admin-- | {"username": "admin' --", "password": "x"} | 401 0.58 | {"error":"用户名或密码不正确"}
+u_admin--nospace | {"username": "admin'--", "password": "x"} | 401 0.57 | {"error":"用户名或密码不正确"}
+u_admin_or11_1 | {"username": "admin' OR '1'='1' --", "password": "x"} | 401 0.54 | {"error":"用户名或密码不正确"}
+u_admin_or11_2 | {"username": "admin' OR '1'='1'--", "password": "x"} | 401 0.21 | {"error":"用户名或密码不正确"}
+u_or11 | {"username": "' OR 1=1 --", "password": "x"} | 401 0.58 | {"error":"用户名或密码不正确"}
+u_or_or11 | {"username": "' OR '1'='1' --", "password": "x"} | 401 0.21 | {"error":"用户名或密码不正确"}
+u_or_or11c | {"username": "' OR '1'='1' -- ", "password": "x"} | 401 0.6 | {"error":"用户名或密码不正确"}
+u_dq_or | {"username": "\" OR \"1\"=\"1\" --", "password": "x"} | 401 0.33 | {"error":"用户名或密码不正确"}
+u_admin_comment | {"username": "admin'/*", "password": "x"} | 401 0.54 | {"error":"用户名或密码不正确"}
+u_admin_paren | {"username": "admin') --", "password": "x"} | 401 0.62 | {"error":"用户名或密码不正确"}
+u_admin_paren2 | {"username": "admin')) --", "password": "x"} | 401 0.58 | {"error":"用户名或密码不正确"}
+u_admin_semi | {"username": "admin'; --", "password": "x"} | 401 0.22 | {"error":"用户名或密码不正确"}
+u_opsbot_or | {"username": "ops_sync_bot' OR '1'='1' --", "password": "x"} | 401 0.23 | {"error":"用户名或密码不正确"}
+u_sqlite_taut1 | {"username": "admin' AND '1'='1' --", "password": "x"} | 401 0.44 | {"error":"用户名或密码不正确"}
+u_sqlite_false | {"username": "admin' AND '1'='2' --", "password": "x"} | 401 0.22 | {"error":"用户名或密码不正确"}
+u_sqlite_orpipe | {"username": "admin'||'1'=='1' --", "password": "x"} | 401 0.21 | {"error":"用户名或密码不正确"}
+u_or_line | {"username": "' OR 1=1/*", "password": "x"} | 401 0.23 | {"error":"用户名或密码不正确"}
+p_admin_or11 | {"username": "admin", "password": "' OR '1'='1' --"} | 401 0.8 | {"error":"用户名或密码不正确，或账号已停用"}
+p_admin_or11b | {"username": "admin", "password": "' OR '1'='1"} | 401 0.44 | {"error":"用户名或密码不正确，或账号已停用"}
+p_admin_or11c | {"username": "admin", "password": "x' OR '1'='1' --"} | 401 0.79 | {"error":"用户名或密码不正确，或账号已停用"}
+p_opsbot_or11 | {"username": "ops_sync_bot", "password": "' OR '1'='1' --"} | 401 0.47 | {"error":"用户名或密码不正确，或账号已停用"}
+nosql_ne_obj | {"username": {"$ne": null}, "password": {"$ne": null}} | 401 0.24 | {"error":"用户名或密码不正确"}
+nosql_gt_obj | {"username": {"$gt": ""}, "password": {"$gt": ""}} | 401 0.21 | {"error":"用户名或密码不正确"}
+timing_base | {"username": "admin", "password": "x"} | 401 0.76 | {"error":"用户名或密码不正确，或账号已停用"}
+timing_sleep | {"username": "admin' AND 1=randomblob(500000000)--", "password": "x"} | 401 0.23 | {"error":"用户名或密码不正确"}
+timing_sleep2 | {"username": "admin' AND 1=randomblob(500000000) AND '1'='1", "password": "x"} | 401 0.57 | {"error":"用户名或密码不正确"}
+/home/runner/work/docs-snippets-4817/docs-snippets-4817/prov245816.py:85: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  print("END", datetime.datetime.utcnow().isoformat(), flush=True)
+END 2027-01-02T00:10:06.258215
