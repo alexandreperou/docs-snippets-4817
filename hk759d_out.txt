@@ -136,3 +136,122 @@
 [   72s] CONSOLE chrome warning [Cloudflare Turnstile] Error: 600010.
 [   73s] c-chrome bboxclick 668 733 toklen 0
 [   74s] TOKENCHECK chrome len 0 
+[   76s] push_out notoken3 chrome 0
+[   76s] RESP chrome3p 200 https://g.hotkey.top/api/turnstile-config
+[   76s] CONSOLE chrome3p error Failed to load resource: the server responded with a status of 401 (Unauthorized)
+[   77s] LOADED chrome3p Vertex Key Studio · Google Account Authorization
+[   77s] RESP chrome3p 200 https://g.hotkey.top/api/turnstile-config
+[   77s] RESP chrome3p 302 https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit
+[   77s] WAIT chrome3p {"g": "", "inp": "", "n": 0, "has": false} [["https://g.hotkey.top/?lang=en", "\u26a0\ufe0f [Important] Access Tokens Now Available \u2014 Please Migrate Your Scripts Soon (Login Security Hardening Upcoming) 12/31/"]]
+[   77s] RESP chrome3p 200 https://challenges.cloudflare.com/turnstile/v0/g/17ee31ac63b7/api.js
+[   77s] RESP chrome3p 200 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rch/rphqz/0x4AAAAAAHK_YMJD5It
+[   77s] RESP chrome3p 200 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/fo/4115209609:1798848636:LFZPQ4ACGTAEbuzGFVT0
+[   77s] RESP chrome3p 200 blob:https://challenges.cloudflare.com/53c57009-f60f-4244-a9af-26cdcf04cfcd
+[   77s] RESP chrome3p 401 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/pat/a735abce8a23c4c2/1798849994460/3e1ace22f8
+[   77s] RESP chrome3p 204 https://brunhild.challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/i/a735abce8a23c4c2/CkLOUkv319-PCbSVU
+[   78s] RESP chrome3p 200 blob:https://challenges.cloudflare.com/53c57009-f60f-4244-a9af-26cdcf04cfcd
+[   78s] RESP chrome3p 200 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/di/a735abce8a23c4c2/1798849994461/CvGDlTcPakE
+[   79s] CONSOLE chrome3p error %c%d font-size:0;color:transparent NaN
+[   79s] CONSOLE chrome3p error %c%d font-size:0;color:transparent NaN
+[   79s] CONSOLE chrome3p error %c%o font-size:0;color:transparent {}
+[   79s] CONSOLE chrome3p error %c%o font-size:0;color:transparent {}
+[   79s] RESP chrome3p 200 blob:https://challenges.cloudflare.com/53c57009-f60f-4244-a9af-26cdcf04cfcd
+[   80s] RESP chrome3p 200 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/fo/4115209609:1798848636:LFZPQ4ACGTAEbuzGFVT0
+[   80s] RESP chrome3p 200 blob:https://challenges.cloudflare.com/c0f63793-b07b-45c6-a5b2-faa30a0106a5
+[   80s] c-chrome3p fclick body toklen 0
+[   80s] RESP chrome3p 200 blob:https://challenges.cloudflare.com/c0f63793-b07b-45c6-a5b2-faa30a0106a5
+[   80s] RESP chrome3p 200 blob:https://challenges.cloudflare.com/c0f63793-b07b-45c6-a5b2-faa30a0106a5
+[   80s] RESP chrome3p 200 blob:https://challenges.cloudflare.com/c0f63793-b07b-45c6-a5b2-faa30a0106a5
+[   81s] c-chrome3p bboxclick 546 733 toklen 0
+[   81s] RESP chrome3p 200 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/fo/4115209609:1798848636:LFZPQ4ACGTAEbuzGFVT0
+[   81s] CONSOLE chrome3p warning [Cloudflare Turnstile] Error: 600010.
+[   82s] c-chrome3p bboxclick 668 733 toklen 0
+[   85s] c-chrome3p fclick body toklen 0
+[   86s] c-chrome3p bboxclick 546 733 toklen 0
+[   87s] c-chrome3p bboxclick 668 733 toklen 0
+[   90s] c-chrome3p fclick body toklen 0
+[   91s] c-chrome3p bboxclick 546 733 toklen 0
+[   91s] REQFAIL chrome3p blob:https://challenges.cloudflare.com/9298926f-3162-4ebd-8d3f-11b3f12a3848 net::ERR_ABORTED
+[   91s] RESP chrome3p 200 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rchCp5VgxWaAH47n4zCH-2SxEOK7k
+[   91s] RESP chrome3p 200 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/fo/4115209609:1798848636:LFZPQ4ACGTAEbuzGFVT0
+[   92s] RESP chrome3p 200 blob:https://challenges.cloudflare.com/6aa6595e-72fb-4916-86ce-613ddd00923a
+[   92s] RESP chrome3p 204 https://brunhild.challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/i/a735ac27ce2bc4c2/CgtyzpMcXnahr8OeH
+[   92s] RESP chrome3p 401 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/pat/a735ac27ce2bc4c2/1798850008628/6c54d0a105
+[   92s] c-chrome3p bboxclick 668 733 toklen 0
+[   92s] WAIT chrome3p {} [["https://g.hotkey.top/?lang=en", "\u26a0\ufe0f [Important] Access Tokens Now Available \u2014 Please Migrate Your Scripts Soon (Login Security Hardening Upcoming) 12/31/"], ["https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rchCp5VgxWaAH47n4zCH-2SxEOK7k", ""]]
+[   92s] RESP chrome3p 200 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/di/a735ac27ce2bc4c2/1798850008630/CqCUWaYi2NM
+[   93s] CONSOLE chrome3p error %c%d font-size:0;color:transparent NaN
+[   93s] CONSOLE chrome3p error %c%d font-size:0;color:transparent NaN
+[   93s] CONSOLE chrome3p error %c%o font-size:0;color:transparent {}
+[   93s] CONSOLE chrome3p error %c%o font-size:0;color:transparent {}
+[   93s] RESP chrome3p 200 blob:https://challenges.cloudflare.com/6aa6595e-72fb-4916-86ce-613ddd00923a
+[   93s] RESP chrome3p 200 blob:https://challenges.cloudflare.com/6aa6595e-72fb-4916-86ce-613ddd00923a
+[   94s] RESP chrome3p 200 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/fo/4115209609:1798848636:LFZPQ4ACGTAEbuzGFVT0
+[   94s] RESP chrome3p 200 blob:https://challenges.cloudflare.com/0af2e7f6-ed0d-4506-be59-bd079daab891
+[   94s] RESP chrome3p 200 blob:https://challenges.cloudflare.com/0af2e7f6-ed0d-4506-be59-bd079daab891
+[   94s] RESP chrome3p 200 blob:https://challenges.cloudflare.com/0af2e7f6-ed0d-4506-be59-bd079daab891
+[   94s] RESP chrome3p 200 blob:https://challenges.cloudflare.com/0af2e7f6-ed0d-4506-be59-bd079daab891
+[   95s] RESP chrome3p 200 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/fo/4115209609:1798848636:LFZPQ4ACGTAEbuzGFVT0
+[   95s] CONSOLE chrome3p warning [Cloudflare Turnstile] Error: 600010.
+[   95s] c-chrome3p fclick body toklen 0
+[   96s] c-chrome3p bboxclick 546 733 toklen 0
+[   97s] c-chrome3p bboxclick 668 733 toklen 0
+[  100s] c-chrome3p fclick body toklen 0
+[  101s] c-chrome3p bboxclick 546 733 toklen 0
+[  102s] c-chrome3p bboxclick 668 733 toklen 0
+[  105s] REQFAIL chrome3p blob:https://challenges.cloudflare.com/e7da6715-ed0c-4b08-8540-315efd8c7606 net::ERR_ABORTED
+[  105s] RESP chrome3p 200 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rchChoUuvQK6ayObZEG0K8VoxJgSX
+[  105s] c-chrome3p fclick body toklen 0
+[  105s] c-chrome3p bbox-err Error('Frame.frame_element: Frame has been detached.')
+[  105s] WAIT chrome3p {} [["https://g.hotkey.top/?lang=en", "\u26a0\ufe0f [Important] Access Tokens Now Available \u2014 Please Migrate Your Scripts Soon (Login Security Hardening Upcoming) 12/31/"], ["https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rchChoUuvQK6ayObZEG0K8VoxJgSX", ""]]
+[  105s] RESP chrome3p 200 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/fo/4115209609:1798848636:LFZPQ4ACGTAEbuzGFVT0
+[  105s] RESP chrome3p 200 blob:https://challenges.cloudflare.com/0078a527-fa07-4d30-b1b3-a29dd126c2b3
+[  105s] RESP chrome3p 204 https://brunhild.challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/i/a735ac7d4c86c4c2/Cv0sSL982EXzyMEv8
+[  105s] RESP chrome3p 401 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/pat/a735ac7d4c86c4c2/1798850022303/ed72441d95
+[  105s] CONSOLE chrome3p error %c%d font-size:0;color:transparent NaN
+[  105s] CONSOLE chrome3p error %c%d font-size:0;color:transparent NaN
+[  105s] CONSOLE chrome3p error %c%o font-size:0;color:transparent {}
+[  105s] CONSOLE chrome3p error %c%o font-size:0;color:transparent {}
+[  105s] RESP chrome3p 200 blob:https://challenges.cloudflare.com/0078a527-fa07-4d30-b1b3-a29dd126c2b3
+[  106s] RESP chrome3p 200 blob:https://challenges.cloudflare.com/0078a527-fa07-4d30-b1b3-a29dd126c2b3
+[  107s] RESP chrome3p 200 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/di/a735ac7d4c86c4c2/1798850022310/CrN10-YB6Vb
+[  107s] RESP chrome3p 200 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/fo/4115209609:1798848636:LFZPQ4ACGTAEbuzGFVT0
+[  107s] RESP chrome3p 200 blob:https://challenges.cloudflare.com/2c6f0102-d940-4d61-8346-cc2b10c3e7eb
+[  109s] RESP chrome3p 200 blob:https://challenges.cloudflare.com/2c6f0102-d940-4d61-8346-cc2b10c3e7eb
+[  109s] RESP chrome3p 200 blob:https://challenges.cloudflare.com/2c6f0102-d940-4d61-8346-cc2b10c3e7eb
+[  109s] RESP chrome3p 200 blob:https://challenges.cloudflare.com/2c6f0102-d940-4d61-8346-cc2b10c3e7eb
+[  109s] RESP chrome3p 200 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/fo/4115209609:1798848636:LFZPQ4ACGTAEbuzGFVT0
+[  109s] CONSOLE chrome3p warning [Cloudflare Turnstile] Error: 600010.
+[  110s] c-chrome3p fclick body toklen 0
+[  111s] c-chrome3p bboxclick 546 733 toklen 0
+[  112s] c-chrome3p bboxclick 668 733 toklen 0
+[  115s] c-chrome3p fclick body toklen 0
+[  116s] c-chrome3p bboxclick 546 733 toklen 0
+[  117s] c-chrome3p bboxclick 668 733 toklen 0
+[  118s] WAIT chrome3p {"g": "", "inp": "", "n": 1, "has": true} [["https://g.hotkey.top/?lang=en", "\u26a0\ufe0f [Important] Access Tokens Now Available \u2014 Please Migrate Your Scripts Soon (Login Security Hardening Upcoming) 12/31/"], ["https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rchChoUuvQK6ayObZEG0K8VoxJgSX", ""]]
+[  119s] REQFAIL chrome3p blob:https://challenges.cloudflare.com/4475e364-91b4-49a8-95fa-b7195ffc81e0 net::ERR_ABORTED
+[  120s] RESP chrome3p 200 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rchChPV0bm2YfcFUiwHA6joT_HbIf
+[  120s] c-chrome3p fclick body toklen 0
+[  120s] c-chrome3p bbox-err Error('Frame.frame_element: Frame has been detached.')
+[  120s] RESP chrome3p 200 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/fo/4115209609:1798848636:LFZPQ4ACGTAEbuzGFVT0
+[  120s] RESP chrome3p 200 blob:https://challenges.cloudflare.com/b1769cfe-1705-4c94-a80b-7b3c2d84cf2b
+[  120s] RESP chrome3p 204 https://brunhild.challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/i/a735acda7d45c4c2/CpBzU-j9xHNcmQJFS
+[  120s] RESP chrome3p 401 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/pat/a735acda7d45c4c2/1798850037180/a7d37b94d2
+[  121s] CONSOLE chrome3p error %c%d font-size:0;color:transparent NaN
+[  121s] CONSOLE chrome3p error %c%d font-size:0;color:transparent NaN
+[  121s] CONSOLE chrome3p error %c%o font-size:0;color:transparent {}
+[  121s] CONSOLE chrome3p error %c%o font-size:0;color:transparent {}
+[  121s] RESP chrome3p 200 blob:https://challenges.cloudflare.com/b1769cfe-1705-4c94-a80b-7b3c2d84cf2b
+[  122s] RESP chrome3p 200 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/di/a735acda7d45c4c2/1798850037183/CuDioF8b1ot
+[  122s] RESP chrome3p 200 blob:https://challenges.cloudflare.com/b1769cfe-1705-4c94-a80b-7b3c2d84cf2b
+[  122s] RESP chrome3p 200 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/fo/4115209609:1798848636:LFZPQ4ACGTAEbuzGFVT0
+[  122s] RESP chrome3p 200 blob:https://challenges.cloudflare.com/45874d59-3f2d-4607-bd3d-60676ca3ae6f
+[  124s] RESP chrome3p 200 blob:https://challenges.cloudflare.com/45874d59-3f2d-4607-bd3d-60676ca3ae6f
+[  124s] RESP chrome3p 200 blob:https://challenges.cloudflare.com/45874d59-3f2d-4607-bd3d-60676ca3ae6f
+[  124s] RESP chrome3p 200 blob:https://challenges.cloudflare.com/45874d59-3f2d-4607-bd3d-60676ca3ae6f
+[  124s] RESP chrome3p 200 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/fo/4115209609:1798848636:LFZPQ4ACGTAEbuzGFVT0
+[  124s] CONSOLE chrome3p warning [Cloudflare Turnstile] Error: 600010.
+[  125s] c-chrome3p fclick body toklen 0
+[  126s] c-chrome3p bboxclick 546 733 toklen 0
+[  127s] c-chrome3p bboxclick 668 733 toklen 0
+[  128s] TOKENCHECK chrome3p len 0 
