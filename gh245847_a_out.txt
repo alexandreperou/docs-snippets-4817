@@ -1,0 +1,40 @@
+Cloning into 'repo'...
+fatal: unable to access 'https://richguyone.com/.git/': The requested URL returned error: 503
+== RICHGUYONE .git ==
+/.git/HEAD 200 21 b'ref: refs/heads/main\n'
+/.git/config 200 299 b'[core]\n\trepositoryformatversion = 0\n\tfilemode = true\n\tbare = false\n\tlogallrefupdates = true\n[remote "origin"]\n\turl = ssh://git@internal-git.richguyone.local:222'
+/.git/refs/heads/main 404 2000 b'<!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1, viewport-f'
+/.git/packed-refs 404 2000 b'<!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1, viewport-f'
+/.git/info/refs?service=git-upload-pack 404 2000 b'<!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1, viewport-f'
+/.git/objects/info/packs 404 2000 b'<!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1, viewport-f'
+/.git/logs/HEAD 404 2000 b'<!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1, viewport-f'
+/.git/index 404 2000 b'<!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1, viewport-f'
+/.git/description 404 2000 b'<!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1, viewport-f'
+/.git/COMMIT_EDITMSG 404 2000 b'<!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1, viewport-f'
+/.git/ORIG_HEAD 404 2000 b'<!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1, viewport-f'
+/.git/refs/remotes/origin/main 404 2000 b'<!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1, viewport-f'
+/.git/HEAD.lock 404 2000 b'<!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1, viewport-f'
+/.git/FETCH_HEAD 404 2000 b'<!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1, viewport-f'
+/.git/info/exclude 404 2000 b'<!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1, viewport-f'
+/.git/objects/info/alternates 404 2000 b'<!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1, viewport-f'
+/.git/hooks/pre-commit 404 2000 b'<!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1, viewport-f'
+/.git/refs/tags 404 2000 b'<!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1, viewport-f'
+/.git/config.local 404 2000 b'<!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1, viewport-f'
+/.gitignore 404 2000 b'<!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1, viewport-f'
+.git/config ERR:URLError(gaierror(-2, 'Name or service not known')) 0 b''
+/.env.local 200 466 b'NODE_ENV=production\nPORT=3000\nDATABASE_URL=file:/data/portal.sqlite\nINTERNAL_OPS_BASE=https://richguyone.com/api/v1/vault\nINTERNAL_OPS_TOKEN=rg_ops_live_c98b0d5'
+== GIT CLONE DUMB ==
+== DOCS.MUX.LA ==
+docs 200 6000 b'<!DOCTYPE html>\n<html lang="zh-CN" dir="ltr">\n  <head>\n    <meta charset="utf-8">\n    <meta name="viewport" content="width=device-width,initial-scale=1">\n    <title>Muxla \xe6\x96\x87\xe6\xa1\xa3</title>\n    <meta name="description" content="Muxla AI API \xe4\xb8\xad\xe8\xbd\xac\xe6\x9c\x8d\xe5\x8a\xa1\xe4\xbd\xbf\xe7\x94\xa8\xe6\x8c\x87\xe5\x8d\x97\xe3\x80\x81\xe5\xb7\xa5\xe5\x85\xb7\xe9\x85\x8d\xe7\xbd\xae\xe5\x92\x8c API \xe6\x96\x87\xe6\xa1\xa3">\n    <me'
+links: ['#VPContent', '/', '/assets/chunks/framework.BWuWLRhz.js', '/assets/chunks/theme.Bvor2Gh-.js', '/assets/index.md.1qLhZuDH.lean.js', '/assets/inter-roman-latin.Di8DUHzh.woff2', '/assets/style.BhX5jokk.css', '/clients/aider', '/clients/cc-switch', '/clients/chatbox', '/clients/claude-code', '/clients/cline', '/clients/codex', '/clients/continue', '/clients/cursor', '/clients/windsurf', '/guide/getting-started', '/image-generation/overview', '/logo.png', '/logo_512.png', '/video-generation/overview', '/vp-icons.css']
+== G.HOTKEY.TOP ==
+gh 200 422 b'<!doctype html>\n<html lang="zh-CN">\n  <head>\n    <meta charset="UTF-8" />\n    <meta name="viewport" content="width=device-width, initial-scale=1.0" />\n    <meta name="theme-color" content="#f4f7fb" />\n    <link rel="stylesheet" href="/src/styles.css" />\n    <title>Vertex Key Studio \xc2\xb7 GCP \xe6\x8e\x88\xe6\x9d\x83</title>\n  </head>\n  <body>\n    <div id="app"></div>\n    <script type="module" src="/src/main.js"></scri'
+srcs: ['/src/main.js']
+links: ['/src/styles.css']
+== SHAREDNY06 PORTS ==
+http://sharedny06.loafhosts.com/ 000 0 b''
+https://sharedny06.loafhosts.com/ 000 0 b''
+https://sharedny06.loafhosts.com:2083/ 000 0 b''
+http://sharedny06.loafhosts.com:2082/ 000 0 b''
+https://sharedny06.loafhosts.com:2087/ 000 0 b''
+https://sharedny06.loafhosts.com:8443/ 000 0 b''
