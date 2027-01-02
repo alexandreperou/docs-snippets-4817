@@ -1,0 +1,31 @@
+name: opsmuxb
+on:
+  workflow_dispatch:
+    inputs:
+      batch:
+        description: batch name
+        required: true
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: run
+        env:
+          BATCH: ${{ inputs.batch }}
+        run: python3 opsmux_batch.py > opsmuxb_${{ inputs.batch }}.txt 2>&1 || true
+      - name: commit
+        run: |
+          git config user.email "ci@users.noreply.github.com"
+          git config user.name "ci"
+          git add "opsmuxb_${{ inputs.batch }}.txt" || true
+          git commit -m "opsmuxb ${{ inputs.batch }}" || true
+          for i in 1 2 3 4 5; do
+            git pull --rebase origin main || true
+            git push && break
+            sleep 4
+          done
