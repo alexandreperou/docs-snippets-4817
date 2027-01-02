@@ -1,0 +1,59 @@
+### PART 1 richguyone signed ops -> alert-settings & candidate paths
+SIGNED GET /api/alert-settings -> 403 {"error":"需要管理员权限"}
+BEARER GET https://richguyone.com/api/alert-settings -> 403 33 | {"error":"需要管理员权限"}
+SIGNED GET /api/v1/alert-settings -> 404 | <!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/><link rel="stylesheet" href="
+SIGNED GET /api/v1/alerts -> 503 | {"error":"Service temporarily unavailable. Please retry shortly.","request_id":"req_f08c5a3c354daa"}
+SIGNED GET /api/v1/ops/alert-settings -> 503 | {"error":"Service temporarily unavailable. Please retry shortly.","request_id":"req_8d23ff35966b94"}
+SIGNED GET /api/v1/notifications -> 503 | {"error":"Service temporarily unavailable. Please retry shortly.","request_id":"req_83d655157e7794"}
+SIGNED GET /api/v1/telegram -> 503 | {"error":"Service temporarily unavailable. Please retry shortly.","request_id":"req_0b4ab1a13780ba"}
+SIGNED GET /api/v1/ops/settings -> 503 | {"error":"Service temporarily unavailable. Please retry shortly.","request_id":"req_030fc0779931f3"}
+SIGNED GET /api/v1/vault/alert-settings -> 503 | {"error":"Service temporarily unavailable. Please retry shortly.","request_id":"req_ba14bc2818c9c3"}
+SIGNED GET /api/v1/alert -> 503 | {"error":"Service temporarily unavailable. Please retry shortly.","request_id":"req_1a519d6d7f5c38"}
+SIGNED GET /api/v1/config -> 503 | {"error":"Service temporarily unavailable. Please retry shortly.","request_id":"req_207df8a2aed207"}
+SIGNED GET /api/v1/ops/users -> 503 | {"error":"Service temporarily unavailable. Please retry shortly.","request_id":"req_17ab2d883c7d6c"}
+SIGNED GET /api/v1/users -> 503 | {"error":"Service temporarily unavailable. Please retry shortly.","request_id":"req_09bb0aa63c6db8"}
+SIGNED GET /api/v1/ops/alert -> 503 | {"error":"Service temporarily unavailable. Please retry shortly.","request_id":"req_ef057a65e944f5"}
+SIGNED GET /api/v1/notify -> 503 | {"error":"Service temporarily unavailable. Please retry shortly.","request_id":"req_03f42c42ffbbf4"}
+SIGNED GET /api/v1/webhook-settings -> 503 | {"error":"Service temporarily unavailable. Please retry shortly.","request_id":"req_c087452efceb28"}
+SIGNED GET /api/v1/settings/alerts -> 503 | {"error":"Service temporarily unavailable. Please retry shortly.","request_id":"req_c124d18d86b4fa"}
+SIGNED POST /api/alert-settings {"action": "test"} -> 503 | {"error":"Service temporarily unavailable. Please retry shortly.","request_id":"req_83e644cafcd144"}
+SIGNED+BEARER POST /api/alert-settings {"action": "test"} -> 503 | {"error":"Service temporarily unavailable. Please retry shortly.","request_id":"req_cf4d48ed11d384"}
+SIGNED POST /api/alert-settings {"action": "checkNow"} -> 503 | {"error":"Service temporarily unavailable. Please retry shortly.","request_id":"req_793cef7b23e156"}
+SIGNED+BEARER POST /api/alert-settings {"action": "checkNow"} -> 503 | {"error":"Service temporarily unavailable. Please retry shortly.","request_id":"req_50dd970e90cb67"}
+### PART 2 nonoai.ai /api/auth/login spray
+LOGIN admin / nonoai -> 429 60 | {"detail":"Too many login attempts, please try again later"}
+LOGIN admin / nonoai123 -> 429 60 | {"detail":"Too many login attempts, please try again later"}
+LOGIN admin / nonosupply -> 429 60 | {"detail":"Too many login attempts, please try again later"}
+LOGIN admin / nonosupply123 -> 429 60 | {"detail":"Too many login attempts, please try again later"}
+LOGIN admin / nonoai2026 -> 429 60 | {"detail":"Too many login attempts, please try again later"}
+LOGIN admin / nonoai2027 -> 429 60 | {"detail":"Too many login attempts, please try again later"}
+LOGIN admin / admin@123 -> 429 564 | <html> <head><title>429 Too Many Requests</title></head> <body> <center><h1>429 Too Many Requests</h1></center> <hr><center>nginx</center> </body> </html> <!-- a padding to disable MSIE and Chr
+LOGIN admin / admin123456 -> 429 60 | {"detail":"Too many login attempts, please try again later"}
+LOGIN admin / 12345678 -> 429 564 | <html> <head><title>429 Too Many Requests</title></head> <body> <center><h1>429 Too Many Requests</h1></center> <hr><center>nginx</center> </body> </html> <!-- a padding to disable MSIE and Chr
+LOGIN admin / admin888 -> 429 564 | <html> <head><title>429 Too Many Requests</title></head> <body> <center><h1>429 Too Many Requests</h1></center> <hr><center>nginx</center> </body> </html> <!-- a padding to disable MSIE and Chr
+LOGIN admin / 67524a954c8ced652e43cd8475eaeada -> 429 564 | <html> <head><title>429 Too Many Requests</title></head> <body> <center><h1>429 Too Many Requests</h1></center> <hr><center>nginx</center> </body> </html> <!-- a padding to disable MSIE and Chr
+LOGIN admin / sk-rg-relay-90b1ddfa21e60a96de18f3990cc6 -> 429 564 | <html> <head><title>429 Too Many Requests</title></head> <body> <center><h1>429 Too Many Requests</h1></center> <hr><center>nginx</center> </body> </html> <!-- a padding to disable MSIE and Chr
+### PART 2b nonoai static/env guesses
+NONO GET https://nonoai.ai/.env -> 404 548 | <html>  <head><title>404 Not Found</title></head>  <body>  <center><h1>404 Not Found</h1></center>  <hr><center>nginx</center>  </body>  </html>  <!-- a padding
+NONO GET https://nonoai.ai/api/.env -> 404 548 | <html>  <head><title>404 Not Found</title></head>  <body>  <center><h1>404 Not Found</h1></center>  <hr><center>nginx</center>  </body>  </html>  <!-- a padding
+NONO GET https://nonoai.ai.env.local -> 000 0 | <html>  <head><title>404 Not Found</title></head>  <body>  <center><h1>404 Not Found</h1></center>  <hr><center>nginx</center>  </body>  </html>  <!-- a padding
+NONO GET https://nonoai.ai/api/openapi.json -> 404 548 | <html>  <head><title>404 Not Found</title></head>  <body>  <center><h1>404 Not Found</h1></center>  <hr><center>nginx</center>  </body>  </html>  <!-- a padding
+NONO GET https://nonoai.ai/docs -> 404 548 | <html>  <head><title>404 Not Found</title></head>  <body>  <center><h1>404 Not Found</h1></center>  <hr><center>nginx</center>  </body>  </html>  <!-- a padding
+NONO GET https://nonoai.ai/redoc -> 404 548 | <html>  <head><title>404 Not Found</title></head>  <body>  <center><h1>404 Not Found</h1></center>  <hr><center>nginx</center>  </body>  </html>  <!-- a padding
+NONO GET https://nonoai.ai/api/docs -> 404 548 | <html>  <head><title>404 Not Found</title></head>  <body>  <center><h1>404 Not Found</h1></center>  <hr><center>nginx</center>  </body>  </html>  <!-- a padding
+### PART 3 k.hotkey.top auth surface
+K GET https://k.hotkey.top/api/auth/register -> 404 22 | {"detail":"Not Found"}
+K GET https://k.hotkey.top/api/auth/signup -> 404 22 | {"detail":"Not Found"}
+K GET https://k.hotkey.top/api/auth/forgot-password -> 404 22 | {"detail":"Not Found"}
+K GET https://k.hotkey.top/api/auth/forgot -> 404 22 | {"detail":"Not Found"}
+K GET https://k.hotkey.top/api/auth/reset-password -> 404 22 | {"detail":"Not Found"}
+K GET https://k.hotkey.top/api/health -> 200 24 | {"ok":true,"mode":"api"}
+K GET https://k.hotkey.top/api/settings/notifications -> 401 22 | {"detail":"未登录"}
+K POST https://k.hotkey.top/api/auth/login -> 400 76 | {"detail":"该账号已开启真人验证，请完成真人验证后登录"}
+K POST https://k.hotkey.top/api/auth/login -> 422 121 | {"detail":[{"type":"missing","loc":["body","username"],"msg":"Field required","input":{"email":"admin","password":"x"}}]}
+### PART 4 g.hotkey.top
+G GET https://g.hotkey.top/api/health -> 200 16 | {"status":"ok"} 
+G GET https://g.hotkey.top/api/turnstile-config -> 200 99 | {"enabled":true,"site_key":"0x4AAAAAAHK_YMJD5It-MwD_","require_all_scopes":false,"action":"login"} 
+G GET https://g.hotkey.top/api/webhook-settings -> 401 47 | {"error":"请先登录","login_required":true} 
+G GET https://g.hotkey.top/api/webhook-settings/logs -> 401 47 | {"error":"请先登录","login_required":true} 
+DONE
