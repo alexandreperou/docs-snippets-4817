@@ -1,0 +1,19 @@
+name: ssti280
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  ssti280:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: run
+        run: timeout 420 python3 ssti280.py > ssti280_out.txt 2>&1 || true
+      - name: commit
+        run: |
+          git config user.email "ci@users.noreply.github.com"
+          git config user.name "ci"
+          git add ssti280_out.txt g_*.out k_help_openapi.out 2>/dev/null || true
+          git commit -m "ssti280 out" || true
+          git push origin HEAD:ssti280 || true
