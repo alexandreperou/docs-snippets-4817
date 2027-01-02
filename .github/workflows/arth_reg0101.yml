@@ -1,5 +1,8 @@
 name: arth_reg0101
 on:
+  push:
+    paths:
+      - '.github/workflows/arth_reg0101.yml'
   workflow_dispatch:
 jobs:
   run:
