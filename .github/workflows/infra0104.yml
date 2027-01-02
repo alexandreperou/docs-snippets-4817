@@ -1,0 +1,10 @@
+name: infra0104
+on:
+  workflow_dispatch:
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 infra0104.py > infra0104_out.txt 2>&1
+      - run: python3 gh_upload.py infra0104_out.txt
