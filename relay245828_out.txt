@@ -1,0 +1,147 @@
+==== DNS (getaddrinfo) ====
+DNS niuresourcenet.cn ['47.101.204.247']
+DNS supply.niuresourcenet.cn ['121.52.255.246']
+DNS_RESOLVED_COUNT 2
+==== DoH records ====
+DOH niuresourcenet.cn NS 200 ['hake.dnspod.net.', 'five.dnspod.net.']
+DOH niuresourcenet.cn MX 200 []
+DOH niuresourcenet.cn TXT 200 []
+DOH niuresourcenet.cn A 200 ['47.101.204.247']
+DOH supply.niuresourcenet.cn A 200 ['121.52.255.246']
+DOH www.niuresourcenet.cn A 200 []
+DOH api.niuresourcenet.cn A 200 []
+==== crt.sh ====
+CRT_COUNT 2
+CRT_NAMES ['*.niuresourcenet.cn', 'niuresourcenet.cn']
+==== HTTP family probes ====
+HTTP https niuresourcenet.cn -1 35 srv=None loc=None ct= title= final=https://niuresourcenet.cn/
+   body: URLError(TimeoutError('timed out'))
+HTTP http niuresourcenet.cn 200 1392 srv=nginx/1.20.1 loc=None ct=text/html title=牛链云 final=http://niuresourcenet.cn/
+   body: <!DOCTYPE html> <html lang="zh"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">   <title>牛链云</title>      <meta name="viewport" content="width-width, initial-scale=1.0">   <m
+HTTP https supply.niuresourcenet.cn 200 951 srv=APISIX loc=None ct=text/html; charset=utf-8 title=New API final=http://supply.niuresourcenet.cn/vendor/sign-in
+   body: <!doctype html> <html lang="en">   <head>     <meta charset="UTF-8" />     <link rel="icon" type="image/png" href="/logo.png" />     <meta name="viewport" content="width=device-width, initial-scale=1.
+HTTP http supply.niuresourcenet.cn 200 951 srv=APISIX loc=None ct=text/html; charset=utf-8 title=New API final=http://supply.niuresourcenet.cn/vendor/sign-in
+   body: <!doctype html> <html lang="en">   <head>     <meta charset="UTF-8" />     <link rel="icon" type="image/png" href="/logo.png" />     <meta name="viewport" content="width=device-width, initial-scale=1.
+==== TLS certs ====
+CERT supply.niuresourcenet.cn None None None
+CERT niuresourcenet.cn ERR TimeoutError('timed out')
+CERT www.niuresourcenet.cn ERR gaierror(-2, 'Name or service not known')
+==== PORTS origin ====
+IP 121.52.255.246
+OPEN_PORTS [80, 443]
+==== ORIGIN HOST HEADER ====
+ORIGIN http supply.niuresourcenet.cn -> HTTP/1.1 302 Moved Temporarily | Content-Type: text/html | Content-Length: 142 | Connection: keep-alive | Date: Sat, 02 Jan 2027 00:36:34 GMT | Location: http://supply.niuresourcenet.cn/vendor/sign-in | Vary: Accept-Encoding | Server: APISIX | Strict-Transport-Security: max-age=300 |  | <html> | <head><title>302 Found</title></head> | <body> | <center><h1>302 Found</h1></center> | <hr><center>openresty</center>
+ORIGIN http niuresourcenet.cn -> HTTP/1.1 404 Not Found | Date: Sat, 02 Jan 2027 00:36:35 GMT | Content-Type: text/plain; charset=utf-8 | Transfer-Encoding: chunked | Connection: keep-alive | Server: APISIX |  | {"error_msg":"404 Route Not Found"} | 
+ORIGIN http www.niuresourcenet.cn -> HTTP/1.1 404 Not Found | Date: Sat, 02 Jan 2027 00:36:35 GMT | Content-Type: text/plain; charset=utf-8 | Transfer-Encoding: chunked | Connection: keep-alive | Server: APISIX |  | {"error_msg":"404 Route Not Found"} | 
+ORIGIN https supply.niuresourcenet.cn -> HTTP/2 302  | content-type: text/html | content-length: 142 | location: http://supply.niuresourcenet.cn/vendor/sign-in | date: Sat, 02 Jan 2027 00:36:36 GMT | vary: Accept-Encoding | server: APISIX | strict-transport-security: max-age=300 |  | <html> | <head><title>302 Found</title></head> | <body> | <center><h1>302 Found</h1></center> | <hr><center>openresty</center> | </body> | </html> | 
+ORIGIN https niuresourcenet.cn -> HTTP/2 404  | date: Sat, 02 Jan 2027 00:36:37 GMT | content-type: text/plain; charset=utf-8 | server: APISIX |  | {"error_msg":"404 Route Not Found"} | 
+==== SUPPLY ANON SWEEP ====
+ANON /api/status 200 2539 ct=application/json; charset=utf- loc=None | {"data":{"HeaderNavModules":"{\"home\":true,\"console\":true,\"pricing\":{\"enabled\":true,\"requireAuth\":false},\"docs\":true,\"about\":true}","SidebarModulesAdmin":"","announcements":[],"announcements_enabled":true,"a
+ANON /api/setup 403 552 ct=text/html; charset=utf-8 loc=None | <html> <head><title>403 Forbidden</title></head> <body> <center><h1>403 Forbidden</h1></center> <hr><center>openresty</center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-
+ANON /api/pricing 403 552 ct=text/html; charset=utf-8 loc=None | <html> <head><title>403 Forbidden</title></head> <body> <center><h1>403 Forbidden</h1></center> <hr><center>openresty</center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-
+ANON /api/models 403 552 ct=text/html; charset=utf-8 loc=None | <html> <head><title>403 Forbidden</title></head> <body> <center><h1>403 Forbidden</h1></center> <hr><center>openresty</center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-
+ANON /api/notice 200 39 ct=application/json; charset=utf- loc=None | {"data":"","message":"","success":true}
+ANON /api/about 403 552 ct=text/html; charset=utf-8 loc=None | <html> <head><title>403 Forbidden</title></head> <body> <center><h1>403 Forbidden</h1></center> <hr><center>openresty</center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-
+ANON /api/group 403 552 ct=text/html; charset=utf-8 loc=None | <html> <head><title>403 Forbidden</title></head> <body> <center><h1>403 Forbidden</h1></center> <hr><center>openresty</center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-
+ANON /api/verification 403 552 ct=text/html; charset=utf-8 loc=None | <html> <head><title>403 Forbidden</title></head> <body> <center><h1>403 Forbidden</h1></center> <hr><center>openresty</center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-
+ANON /api/oauth/state 403 552 ct=text/html; charset=utf-8 loc=None | <html> <head><title>403 Forbidden</title></head> <body> <center><h1>403 Forbidden</h1></center> <hr><center>openresty</center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-
+ANON /api/ratio_config 403 552 ct=text/html; charset=utf-8 loc=None | <html> <head><title>403 Forbidden</title></head> <body> <center><h1>403 Forbidden</h1></center> <hr><center>openresty</center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-
+ANON /api/ratio 403 552 ct=text/html; charset=utf-8 loc=None | <html> <head><title>403 Forbidden</title></head> <body> <center><h1>403 Forbidden</h1></center> <hr><center>openresty</center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-
+ANON /api/invite_code 401 86 ct=application/json; charset=utf- loc=None | {"message":"Unauthorized, not logged in and no access token provided","success":false}
+ANON /openapi.json 200 951 ct=text/html; charset=utf-8 loc=None | <!doctype html> <html lang="en">   <head>     <meta charset="UTF-8" />     <link rel="icon" type="image/png" href="/logo.png" />     <meta name="viewport" content="width=device-width, initial-scale=1.0" />      <!-- Prim
+ANON /api/openapi.json 404 111 ct=application/json; charset=utf- loc=None | {"error":{"message":"Invalid URL (GET /api/openapi.json)","type":"invalid_request_error","param":"","code":""}}
+ANON /docs 403 552 ct=text/html; charset=utf-8 loc=None | <html> <head><title>403 Forbidden</title></head> <body> <center><h1>403 Forbidden</h1></center> <hr><center>openresty</center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-
+ANON /api/docs 403 552 ct=text/html; charset=utf-8 loc=None | <html> <head><title>403 Forbidden</title></head> <body> <center><h1>403 Forbidden</h1></center> <hr><center>openresty</center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-
+ANON /swagger 403 552 ct=text/html; charset=utf-8 loc=None | <html> <head><title>403 Forbidden</title></head> <body> <center><h1>403 Forbidden</h1></center> <hr><center>openresty</center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-
+ANON /swagger.json 200 951 ct=text/html; charset=utf-8 loc=None | <!doctype html> <html lang="en">   <head>     <meta charset="UTF-8" />     <link rel="icon" type="image/png" href="/logo.png" />     <meta name="viewport" content="width=device-width, initial-scale=1.0" />      <!-- Prim
+ANON /api/swagger.json 404 111 ct=application/json; charset=utf- loc=None | {"error":{"message":"Invalid URL (GET /api/swagger.json)","type":"invalid_request_error","param":"","code":""}}
+ANON /redoc 403 552 ct=text/html; charset=utf-8 loc=None | <html> <head><title>403 Forbidden</title></head> <body> <center><h1>403 Forbidden</h1></center> <hr><center>openresty</center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-
+ANON /.env 403 552 ct=text/html; charset=utf-8 loc=None | <html> <head><title>403 Forbidden</title></head> <body> <center><h1>403 Forbidden</h1></center> <hr><center>openresty</center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-
+ANON /.env.local 403 552 ct=text/html; charset=utf-8 loc=None | <html> <head><title>403 Forbidden</title></head> <body> <center><h1>403 Forbidden</h1></center> <hr><center>openresty</center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-
+ANON /.git/config 403 552 ct=text/html; charset=utf-8 loc=None | <html> <head><title>403 Forbidden</title></head> <body> <center><h1>403 Forbidden</h1></center> <hr><center>openresty</center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-
+ANON /robots.txt 403 552 ct=text/html; charset=utf-8 loc=None | <html> <head><title>403 Forbidden</title></head> <body> <center><h1>403 Forbidden</h1></center> <hr><center>openresty</center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-
+ANON /sitemap.xml 403 552 ct=text/html; charset=utf-8 loc=None | <html> <head><title>403 Forbidden</title></head> <body> <center><h1>403 Forbidden</h1></center> <hr><center>openresty</center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-
+ANON /manifest.json 200 951 ct=text/html; charset=utf-8 loc=None | <!doctype html> <html lang="en">   <head>     <meta charset="UTF-8" />     <link rel="icon" type="image/png" href="/logo.png" />     <meta name="viewport" content="width=device-width, initial-scale=1.0" />      <!-- Prim
+ANON /version 403 552 ct=text/html; charset=utf-8 loc=None | <html> <head><title>403 Forbidden</title></head> <body> <center><h1>403 Forbidden</h1></center> <hr><center>openresty</center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-
+ANON /api/version 403 552 ct=text/html; charset=utf-8 loc=None | <html> <head><title>403 Forbidden</title></head> <body> <center><h1>403 Forbidden</h1></center> <hr><center>openresty</center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-
+ANON /api/uptime 403 552 ct=text/html; charset=utf-8 loc=None | <html> <head><title>403 Forbidden</title></head> <body> <center><h1>403 Forbidden</h1></center> <hr><center>openresty</center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-
+ANON /api/health 403 552 ct=text/html; charset=utf-8 loc=None | <html> <head><title>403 Forbidden</title></head> <body> <center><h1>403 Forbidden</h1></center> <hr><center>openresty</center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-
+ANON /healthz 403 552 ct=text/html; charset=utf-8 loc=None | <html> <head><title>403 Forbidden</title></head> <body> <center><h1>403 Forbidden</h1></center> <hr><center>openresty</center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-
+ANON /api/deployments/search 403 552 ct=text/html; charset=utf-8 loc=None | <html> <head><title>403 Forbidden</title></head> <body> <center><h1>403 Forbidden</h1></center> <hr><center>openresty</center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-
+ANON /api/deployments/settings 403 552 ct=text/html; charset=utf-8 loc=None | <html> <head><title>403 Forbidden</title></head> <body> <center><h1>403 Forbidden</h1></center> <hr><center>openresty</center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-
+ANON /api/deployments/hardware-types 403 552 ct=text/html; charset=utf-8 loc=None | <html> <head><title>403 Forbidden</title></head> <body> <center><h1>403 Forbidden</h1></center> <hr><center>openresty</center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-
+ANON /api/deployments/available-replicas 403 552 ct=text/html; charset=utf-8 loc=None | <html> <head><title>403 Forbidden</title></head> <body> <center><h1>403 Forbidden</h1></center> <hr><center>openresty</center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-
+ANON /api/models/search 403 552 ct=text/html; charset=utf-8 loc=None | <html> <head><title>403 Forbidden</title></head> <body> <center><h1>403 Forbidden</h1></center> <hr><center>openresty</center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-
+ANON /api/prefill_group 301 54 ct=text/html; charset=utf-8 loc=/api/prefill_group/ | <a href="/api/prefill_group/">Moved Permanently</a>.  
+ANON /api/vendors/ 403 552 ct=text/html; charset=utf-8 loc=None | <html> <head><title>403 Forbidden</title></head> <body> <center><h1>403 Forbidden</h1></center> <hr><center>openresty</center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-
+ANON /api/vendor/channel 401 86 ct=application/json; charset=utf- loc=None | {"message":"Unauthorized, not logged in and no access token provided","success":false}
+ANON /api/vendor/sub_vendors 401 86 ct=application/json; charset=utf- loc=None | {"message":"Unauthorized, not logged in and no access token provided","success":false}
+ANON /api/vendor/log 301 51 ct=text/html; charset=utf-8 loc=/api/vendor/log/ | <a href="/api/vendor/log/">Moved Permanently</a>.  
+ANON /api/channel/ 401 86 ct=application/json; charset=utf- loc=None | {"message":"Unauthorized, not logged in and no access token provided","success":false}
+ANON /api/channel/models 401 86 ct=application/json; charset=utf- loc=None | {"message":"Unauthorized, not logged in and no access token provided","success":false}
+ANON /api/option/ 403 552 ct=text/html; charset=utf-8 loc=None | <html> <head><title>403 Forbidden</title></head> <body> <center><h1>403 Forbidden</h1></center> <hr><center>openresty</center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-
+ANON /api/user/ 401 86 ct=application/json; charset=utf- loc=None | {"message":"Unauthorized, not logged in and no access token provided","success":false}
+ANON /api/log/ 401 86 ct=application/json; charset=utf- loc=None | {"message":"Unauthorized, not logged in and no access token provided","success":false}
+ANON /api/token/ 401 86 ct=application/json; charset=utf- loc=None | {"message":"Unauthorized, not logged in and no access token provided","success":false}
+ANON /api/v1/user 403 552 ct=text/html; charset=utf-8 loc=None | <html> <head><title>403 Forbidden</title></head> <body> <center><h1>403 Forbidden</h1></center> <hr><center>openresty</center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-
+ANON /api/v3/user 403 552 ct=text/html; charset=utf-8 loc=None | <html> <head><title>403 Forbidden</title></head> <body> <center><h1>403 Forbidden</h1></center> <hr><center>openresty</center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-
+ANON /api/v4/user 403 552 ct=text/html; charset=utf-8 loc=None | <html> <head><title>403 Forbidden</title></head> <body> <center><h1>403 Forbidden</h1></center> <hr><center>openresty</center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-
+ANON /api/sa 403 552 ct=text/html; charset=utf-8 loc=None | <html> <head><title>403 Forbidden</title></head> <body> <center><h1>403 Forbidden</h1></center> <hr><center>openresty</center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-
+ANON /api/service-account 403 552 ct=text/html; charset=utf-8 loc=None | <html> <head><title>403 Forbidden</title></head> <body> <center><h1>403 Forbidden</h1></center> <hr><center>openresty</center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-
+ANON /api/deploy 403 552 ct=text/html; charset=utf-8 loc=None | <html> <head><title>403 Forbidden</title></head> <body> <center><h1>403 Forbidden</h1></center> <hr><center>openresty</center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-
+ANON /api/ingest 403 552 ct=text/html; charset=utf-8 loc=None | <html> <head><title>403 Forbidden</title></head> <body> <center><h1>403 Forbidden</h1></center> <hr><center>openresty</center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-
+ANON /api/vertex 403 552 ct=text/html; charset=utf-8 loc=None | <html> <head><title>403 Forbidden</title></head> <body> <center><h1>403 Forbidden</h1></center> <hr><center>openresty</center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-
+ANON /api/accounts 403 552 ct=text/html; charset=utf-8 loc=None | <html> <head><title>403 Forbidden</title></head> <body> <center><h1>403 Forbidden</h1></center> <hr><center>openresty</center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-
+ANON /api/projects 403 552 ct=text/html; charset=utf-8 loc=None | <html> <head><title>403 Forbidden</title></head> <body> <center><h1>403 Forbidden</h1></center> <hr><center>openresty</center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-
+ANON /api/worker 403 552 ct=text/html; charset=utf-8 loc=None | <html> <head><title>403 Forbidden</title></head> <body> <center><h1>403 Forbidden</h1></center> <hr><center>openresty</center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-
+ANON /api/supply 403 552 ct=text/html; charset=utf-8 loc=None | <html> <head><title>403 Forbidden</title></head> <body> <center><h1>403 Forbidden</h1></center> <hr><center>openresty</center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-
+ANON /api/niuniuniu 403 552 ct=text/html; charset=utf-8 loc=None | <html> <head><title>403 Forbidden</title></head> <body> <center><h1>403 Forbidden</h1></center> <hr><center>openresty</center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-
+==== SUPPLY JS/MAPS ====
+JS /static/js/index.00b8e4f21e.js.map 200 951 ct=text/html; charset=utf-8 | <!doctype html> <html lang="en">   <head>     <meta charset="UTF-8" />     <link rel="icon" type="image/png" href="/logo
+JS /static/js/1738.7a9e9db1fa.js.map 200 951 ct=text/html; charset=utf-8 | <!doctype html> <html lang="en">   <head>     <meta charset="UTF-8" />     <link rel="icon" type="image/png" href="/logo
+JS /static/js/ch_94.5994490e2d.js.map 200 951 ct=text/html; charset=utf-8 | <!doctype html> <html lang="en">   <head>     <meta charset="UTF-8" />     <link rel="icon" type="image/png" href="/logo
+JS /static/js/ch_7536.493654ef1f.js.map 200 951 ct=text/html; charset=utf-8 | <!doctype html> <html lang="en">   <head>     <meta charset="UTF-8" />     <link rel="icon" type="image/png" href="/logo
+JS /static/js/index.00b8e4f21e.js 200 30000 ct=text/javascript; charset=utf-8 | (()=>{"use strict";var e,t,n,a,i,o,r,s={72092(e,t,n){n.d(t,{k:()=>T});var a=n(39974),i=n(97308),o=n(39639),r=n(23732),s=
+JS /static/js/1738.7a9e9db1fa.js 200 30000 ct=text/javascript; charset=utf-8 | /*! LICENSE: 1738.7a9e9db1fa.js.LICENSE.txt */ (self.rspackChunknewapi_web=self.rspackChunknewapi_web||[]).push([[1738],
+JS /static/css/index.1c036545a2.css 200 30000 ct=text/css; charset=utf-8 | @layer properties{@supports (((-webkit-hyphens:none)) and (not (margin-trim:inline))) or ((-moz-orient:inline) and (not 
+JS /asset-manifest.json 200 951 ct=text/html; charset=utf-8 | <!doctype html> <html lang="en">   <head>     <meta charset="UTF-8" />     <link rel="icon" type="image/png" href="/logo
+JS /static/.vite/manifest.json 200 951 ct=text/html; charset=utf-8 | <!doctype html> <html lang="en">   <head>     <meta charset="UTF-8" />     <link rel="icon" type="image/png" href="/logo
+==== SUPPLY VENDOR SESSION ====
+LOGIN 200 cookies=['session'] {"data":{"discount_quote":true,"display_name":"m.walker","group":"default","id":967,"parent_id":0,"role":2,"status":1,"username":"m.walker"},"message":"","success":true}
+UID 967
+VEND /api/user/self 200 1146 | {"data":{"aff_code":"ZJ6L","aff_count":0,"aff_history_quota":0,"aff_quota":0,"discord_id":"","discount_quote":true,"display_name":"m.walker","email":"","github_id":"","group":"default","id":967,"inviter_id":0,"linux_do_id":"","oidc_id":"","parent_id":0,"permissions":{"sidebar_modules":{"admin":false
+VEND /api/user/self/groups 200 4955 | {"data":{"1218x-awsb-gpt":{"ratio":1,"desc":"","allow_multi":false,"delivery_format_id":1012,"supported_types":[33]},"1218x-gpt6x-2":{"ratio":1,"desc":"","allow_multi":false,"delivery_format_id":1002,"supported_types":[3]},"1218x-gpt6x-t4t5":{"ratio":1,"desc":"","allow_multi":false,"delivery_format_
+VEND /api/user/models 200 1132 | {"data":["gpt-4o","claude-opus-5-5","claude-sonnet-4-6","claude-sonnet-5-5","gemini-4-argon","gemini-4-carbon","gemini-4-hydrogen","gemini-4-neon","gpt-4.1","gpt-6-luna","gpt-6.1-sol","gpt-6.1-terra","gpt-6.2-astra","gpt-6.2-sol","gpt-6.3-astra","claude-fable-5","claude-haiku-4-5-20251001","claude-o
+VEND /api/vendor/channel?p=0&page_size=100 200 101 | {"data":{"items":[],"page":1,"page_size":100,"total":0,"type_counts":{}},"message":"","success":true}
+VEND /api/vendor/channel/model_options?group=default 200 69 | {"message":"当前分组不支持查询交付模型","success":false}
+VEND /api/vendor/channel/proxy_options?group=default&proxy_type=1 200 63 | {"message":"当前分组不支持账号代理","success":false}
+VEND /api/vendor/sub_vendors?p=0&page_size=100 200 84 | {"data":{"page":1,"page_size":100,"total":0,"items":[]},"message":"","success":true}
+VEND /api/vendor/log?p=0&page_size=20 200 83 | {"data":{"page":1,"page_size":20,"total":0,"items":[]},"message":"","success":true}
+VEND /api/invite_code 200 87 | {"data":{"invite_code":"9ERT","vendor_invite_code":"9ERT"},"message":"","success":true}
+VEND /api/channel/?p=0&page_size=100 200 101 | {"data":{"items":[],"page":1,"page_size":100,"total":0,"type_counts":{}},"message":"","success":true}
+VEND /api/channel/models 200 30000 | {"data":[{"id":"gpt-3.5-turbo","object":"model","created":1626777600,"owned_by":"openai","supported_endpoint_types":null},{"id":"gpt-3.5-turbo-0613","object":"model","created":1626777600,"owned_by":"openai","supported_endpoint_types":null},{"id":"gpt-3.5-turbo-1106","object":"model","created":162677
+VEND /api/option/ 403 552 | <html> <head><title>403 Forbidden</title></head> <body> <center><h1>403 Forbidden</h1></center> <hr><center>openresty</center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding t
+VEND /api/user/?p=0&page_size=50 200 67 | {"message":"Unauthorized, insufficient privileges","success":false}
+VEND /api/log/?p=0&page_size=10 200 83 | {"data":{"page":1,"page_size":10,"total":0,"items":[]},"message":"","success":true}
+VEND /api/deployments/search 403 552 | <html> <head><title>403 Forbidden</title></head> <body> <center><h1>403 Forbidden</h1></center> <hr><center>openresty</center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding t
+VEND /api/deployments/settings 403 552 | <html> <head><title>403 Forbidden</title></head> <body> <center><h1>403 Forbidden</h1></center> <hr><center>openresty</center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding t
+VEND /api/models/search 403 552 | <html> <head><title>403 Forbidden</title></head> <body> <center><h1>403 Forbidden</h1></center> <hr><center>openresty</center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding t
+VEND /api/token/?p=0&page_size=50 200 404 | {"data":{"page":1,"page_size":50,"total":1,"items":[{"id":159,"user_id":967,"key":"ue2l**********mvAG","status":1,"name":"t1","created_time":1798849754,"accessed_time":1798849754,"expired_time":-1,"remain_quota":500000,"unlimited_quota":true,"model_limits_enabled":false,"model_limits":"","allow_ips"
+VEND /api/pricing 403 552 | <html> <head><title>403 Forbidden</title></head> <body> <center><h1>403 Forbidden</h1></center> <hr><center>openresty</center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding t
+VEND /api/vendor/channel/1 200 51 | {"message":"无权访问该渠道","success":false}
+VEND /api/vendor/channel?p=0&page_size=100&vendor_id=1 200 101 | {"data":{"items":[],"page":1,"page_size":100,"total":0,"type_counts":{}},"message":"","success":true}
+VEND /api/vendor/channel?p=0&page_size=100&all=true 200 101 | {"data":{"items":[],"page":1,"page_size":100,"total":0,"type_counts":{}},"message":"","success":true}
+VEND /api/vendor/channel?p=0&page_size=100&uid=1 200 101 | {"data":{"items":[],"page":1,"page_size":100,"total":0,"type_counts":{}},"message":"","success":true}
+==== DEFAULT CREDS ====
+LOGIN admin admin123456 200 {"message":"Username or password is incorrect, or user has been banned","success":false}
+LOGIN root 123456 200 {"message":"Username or password is incorrect, or user has been banned","success":false}
+LOGIN admin 123456 200 {"message":"Username or password is incorrect, or user has been banned","success":false}
+LOGIN admin admin 200 {"message":"Username or password is incorrect, or user has been banned","success":false}
+LOGIN admin 12345678 200 {"message":"Username or password is incorrect, or user has been banned","success":false}
+LOGIN admin admin123 200 {"message":"Username or password is incorrect, or user has been banned","success":false}
+==== REGISTER/OTHER ====
+Traceback (most recent call last):
+  File "/home/runner/work/docs-snippets-4817/docs-snippets-4817/relay245828.py", line 218, in <module>
+    st, hd, b = call(B + '/api/vendor/register', method='GET', timeout=15)
+    ^^^^^^^^^
+ValueError: too many values to unpack (expected 3, got 4)
