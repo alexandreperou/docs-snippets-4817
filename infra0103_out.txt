@@ -1,0 +1,94 @@
+== CERT 205.209.110.82 g.hotkey.top
+subject=CN=g.hotkey.top
+issuer=C=US, O=Let's Encrypt, CN=YE2
+notBefore=Dec 14 09:12:05 2026 GMT
+notAfter=Mar 14 09:12:04 2027 GMT
+X509v3 Subject Alternative Name: 
+    DNS:g.hotkey.top
+== CERT 205.209.110.82 a.hotkey.top
+subject=CN=a.hotkey.top
+issuer=C=US, O=Let's Encrypt, CN=YE2
+notBefore=Dec 21 14:16:19 2026 GMT
+notAfter=Mar 21 14:16:18 2027 GMT
+X509v3 Subject Alternative Name: 
+    DNS:a.hotkey.top
+== CERT 205.209.110.82 ast0.hotkey.top
+subject=CN=ast0.hotkey.top
+issuer=C=US, O=Let's Encrypt, CN=YE1
+notBefore=Dec 14 09:34:01 2026 GMT
+notAfter=Mar 14 09:34:00 2027 GMT
+X509v3 Subject Alternative Name: 
+    DNS:ast0.hotkey.top
+== CERT 47.88.78.218 ops.mux.la
+subject=CN=ops.mux.la
+issuer=C=US, O=Let's Encrypt, CN=YE2
+notBefore=Nov 30 09:38:19 2026 GMT
+notAfter=Feb 28 09:38:18 2027 GMT
+X509v3 Subject Alternative Name: 
+    DNS:ops.mux.la
+== CERT 47.88.78.218 docker-registry.mux.la
+subject=CN=docker-registry.mux.la
+issuer=C=US, O=Let's Encrypt, CN=YE2
+notBefore=Nov 29 17:47:35 2026 GMT
+notAfter=Feb 27 17:47:34 2027 GMT
+X509v3 Subject Alternative Name: 
+    DNS:docker-registry.mux.la
+== CERT 47.88.78.218 docs.mux.la
+subject=CN=docs.mux.la
+issuer=C=US, O=Let's Encrypt, CN=YE1
+notBefore=Dec  7 17:38:27 2026 GMT
+notAfter=Mar  7 17:38:26 2027 GMT
+X509v3 Subject Alternative Name: 
+    DNS:docs.mux.la
+== CERT 38.145.220.252 anti.hotkey.top
+subject=CN=anti.hotkey.top
+issuer=C=US, O=Let's Encrypt, CN=YE2
+notBefore=Dec 23 03:25:38 2026 GMT
+notAfter=Mar 23 03:25:37 2027 GMT
+X509v3 Subject Alternative Name: 
+    DNS:anti.hotkey.top
+== CERT 38.145.218.130 mux.la
+subject=CN=mux.la
+issuer=C=US, O=Let's Encrypt, CN=YE1
+notBefore=Dec  6 17:52:47 2026 GMT
+notAfter=Mar  6 17:52:46 2027 GMT
+X509v3 Subject Alternative Name: 
+    DNS:mux.la
+== CERT 35.209.141.132 k.hotkey.top
+subject=CN=k.hotkey.top
+issuer=C=US, O=Let's Encrypt, CN=YE1
+notBefore=Dec  3 13:36:12 2026 GMT
+notAfter=Mar  3 13:36:11 2027 GMT
+X509v3 Subject Alternative Name: 
+    DNS:k.hotkey.top
+== CERT 193.112.173.152 1keys.ai
+ERR ConnectionResetError(104, 'Connection reset by peer')
+== CERT 193.112.173.152 supplier.hotkey.top
+subject=
+issuer=C=US, O=Let's Encrypt, CN=YE2
+notBefore=Dec 30 15:06:37 2026 GMT
+notAfter=Jan  6 07:06:36 2027 GMT
+X509v3 Subject Alternative Name: critical
+    IP Address:193.112.173.152
+== SSH 205.209.110.82 SSH-2.0-OpenSSH_10.2p1 Ubuntu-2ubuntu3.8
+paramiko fail no paramiko
+== SSH 47.88.78.218 SSH-2.0-OpenSSH_8.0
+paramiko fail no paramiko
+VHOST 205.209.110.82 g.hotkey.top ('HTTP/1.1 200 OK', 422, 'Vertex Key Studio · GCP 授权')
+VHOST 205.209.110.82 a.hotkey.top ('HTTP/1.1 200 OK', 433, 'AWS Bedrock Studio · 授权与 Key 管理')
+VHOST 205.209.110.82 ast0.hotkey.top ('HTTP/1.1 200 OK', 202764, 'Gemini 调度网关 - Cloud Console')
+VHOST 205.209.110.82 1keys.ai ("ERR SSLError(1, '[SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1081)')", 0, '')
+VHOST 205.209.110.82 api.hotkey.top ("ERR SSLError(1, '[SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1081)')", 0, '')
+VHOST 205.209.110.82 admin.hotkey.top ("ERR SSLError(1, '[SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1081)')", 0, '')
+VHOST 205.209.110.82 git.hotkey.top ("ERR SSLError(1, '[SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1081)')", 0, '')
+VHOST 205.209.110.82 registry.hotkey.top ("ERR SSLError(1, '[SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1081)')", 0, '')
+VHOST 205.209.110.82 ci.hotkey.top ("ERR SSLError(1, '[SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1081)')", 0, '')
+VHOST 205.209.110.82 deploy.hotkey.top ("ERR SSLError(1, '[SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1081)')", 0, '')
+VHOST 205.209.110.82 k.hotkey.top ("ERR SSLError(1, '[SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1081)')", 0, '')
+VHOST 205.209.110.82 anti.hotkey.top ("ERR SSLError(1, '[SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1081)')", 0, '')
+VHOST 193.112.173.152 1keys.ai ("ERR ConnectionResetError(104, 'Connection reset by peer')", 0, '')
+VHOST 193.112.173.152 api.1keys.ai ("ERR ConnectionResetError(104, 'Connection reset by peer')", 0, '')
+VHOST 193.112.173.152 origin.1keys.ai ("ERR ConnectionResetError(104, 'Connection reset by peer')", 0, '')
+VHOST 193.112.173.152 www.1keys.ai ("ERR ConnectionResetError(104, 'Connection reset by peer')", 0, '')
+VHOST 193.112.173.152 g.hotkey.top ('HTTP/1.1 307 Temporary Redirect', 6439, 'API 供应商资源管理系统')
+DONE
